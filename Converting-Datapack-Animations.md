@@ -2,6 +2,13 @@ Converting animations created from [https://block-display.com](https://block-dis
 
 **Steps**
 1. Navigate to the DisplayEntityUtils Plugin folder and place your zipped animation file in the _**"bdenginedatapacks"**_ folder
- > This folder should have been automatically created after plugin installation
+> This folder should have been automatically created after plugin installation
 
-2.
+2. While in-game find an open area large enough to fit the animated model, this will not have an effect on the conversion but it does allow you to see any errors that may occur during conversion.
+
+3. Run the command "/mdis convert datapack <datapack-name> <desired-group-file-name> <desired-animation-file-name>".
+> Do not enter the command with brackets (<>).
+
+4. Allow the conversion process to complete, then your animation and model will be saved in their respective folders in the DisplayEntityUtils plugin folder.
+
+5.
