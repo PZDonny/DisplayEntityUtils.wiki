@@ -2,3 +2,7 @@ Converting animations created from [https://block-display.com](https://block-dis
 
 **Steps**
 1. Navigate to the DisplayEntityUtils Plugin folder and place your zipped animation file in the _**"bdenginedatapacks"**_ folder
+
+***
+
+2.
