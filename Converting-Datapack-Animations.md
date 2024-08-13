@@ -6,7 +6,7 @@ Converting animations created from [https://block-display.com](https://block-dis
 
 2. While in-game find an open area large enough to fit the animated model, this will not have an effect on the conversion but it does allow you to see any errors that may occur during conversion.
 
-3. Run the command "/mdis convert datapack <datapack-name> <desired-group-file-name> <desired-animation-file-name>".
-> Do not enter the command with brackets (<>).
+3. Run the command "/mdis convert datapack [datapack-name] [desired-group-file-name] [desired-animation-file-name]".
+> Do not enter the command with brackets ([]).
 
 4. Allow the conversion process to complete, then your animation and model will be saved in their respective folders in the DisplayEntityUtils plugin folder.
