@@ -2,6 +2,8 @@
 
 * [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
 
-*[Getting Started]()
+* [Getting Started]()
 
-*[Converting Datapack Animations]()
+* [Command Permissions]()
+
+* [Converting Datapack Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-Datapack-Animations)
