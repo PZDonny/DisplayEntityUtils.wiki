@@ -5,7 +5,7 @@ To get a understanding of all of the commands, run "/mdis" in game and a descrip
 *Maven Dependency*
 ```
 <dependency>
-  <groupId>com.pzdonny</groupId>
+  <groupId>net.donnypz</groupId>
   <artifactId>displayentityutils</artifactId>
   <version>VERSION</version>
   <scope>provided</scope>
