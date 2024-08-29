@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
 
-* [Getting Started]()
+* [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
 * [Command Permissions]()
 
