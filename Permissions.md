@@ -69,3 +69,24 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis interaction pivot → deu.interaction.pivot
 - /mdis interaction pivotselection → deu.interaction.pivot
 
+## Animation Commands
+- /mdis anim new → deu.anim.new
+- /mdis anim save → deu.anim.save
+- /mdis anim delete → deu.anim.delete
+- /mdis anim info → deu.anim.info
+- /mdis anim frameinfo → deu.anim.info
+- /mdis anim addframe → deu.anim.addframe
+- /mdis anim addframeafter → deu.anim.addframe
+- /mdis anim removeframe → deu.anim.removeframe
+- /mdis anim overwriteframe → deu.anim.overwriteframe
+- /mdis anim editframe → deu.anim.editframe
+- /mdis anim editallframes → deu.anim.editframe
+- /mdis anim showframe → deu.anim.showframe
+- /mdis anim addsound → deu.anim.addsound
+- /mdis anim removesound → deu.anim.removesound
+- /mdis anim reverse →  deu.anim.reverse
+- /mdis anim togglescalerespect → deu.anim.scale
+- /mdis anim settag → deu.anim.settag
+- /mdis anim setframetag → deu.anim.setframetag
+- /mdis anim play → deu.anim.play
+- /mdis anim select → deu.anim.select
