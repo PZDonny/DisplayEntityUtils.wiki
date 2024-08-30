@@ -52,3 +52,20 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis parts seeduuid → deu.parts.seed
 - /mdis parts setblock → deu.parts.setblock
 
+## Text Display Commands
+- /mdis text set → deu.text.settext
+- /mdis text setfont → deu.text.setfont
+- /mdis text shadow → deu.text.shadow
+- /mdis text seethrough → deu.text.seethrough
+- /mdis text align → deu.text.align
+- /mdis text linewidth → deu.text.linewidth
+
+## Interaction Entity Commands
+- /mdis interaction addcmd → deu.interaction.addcmd
+- /mdis interaction listcmd → deu.interaction.listcmd
+> - To remove listed commands → deu.interaction.removecmd
+- /mdis interaction setheight → deu.interaction.dim
+- /mdis interaction setwidth → deu.interaction.dim
+- /mdis interaction pivot → deu.interaction.pivot
+- /mdis interaction pivotselection → deu.interaction.pivot
+
