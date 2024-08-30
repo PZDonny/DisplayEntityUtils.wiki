@@ -13,7 +13,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 ## Conversion Commands
 - /mdis convert datapack → deu.convert.datapack
 
-## Group Commnads
+## Group Commands
 - /mdis group info → deu.group.info
 - /mdis group spawn → deu.group.spawn
 - /mdis group despawn → deu.group.despawn
@@ -37,6 +37,18 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group setglowcolor → deu.group.glow.set
 - /mdis group copypose → deu.group.copy
 
-## Parts Command
-- /mdis parts 
+## Part Commands
+- /mdis parts cycle → deu.parts.cycle
+- /mdis parts glow → deu.parts.glow
+- /mdis parts setglowcolor → deu.parts.parts.glow.set
+- /mdis parts select → deu.parts.select
+- /mdis parts deselect → deu.parts.select
+- /mdis parts adapttags → deu.parts.tag
+- /mdis parts addtag → deu.parts.tag
+- /mdis parts removetag → deu.parts.tag
+- /mdis parts listtags → deu.parts.tag.list
+- /mdis parts remove → deu.parts.remove
+- /mdis parts translate → deu.parts.translate
+- /mdis parts seeduuid → deu.parts.seed
+- /mdis parts setblock → deu.parts.setblock
 
