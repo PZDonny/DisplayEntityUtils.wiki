@@ -5,7 +5,7 @@ To get a understanding of all of the commands, run "/mdis" in game and a descrip
 You can also navigate throughout the wiki's sidebar for additional help.
 
 ## IMPORTANT
-> _Fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work._
+> _Bug fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work._
 
 <br>
 <hr>
