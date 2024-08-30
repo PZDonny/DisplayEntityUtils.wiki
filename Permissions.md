@@ -38,5 +38,5 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group copypose → deu.group.copy
 
 ## Parts Command
-
+- /mdis parts 
 
