@@ -1,4 +1,4 @@
-## Getting saved DisplayEntityGroups (Models)
+## Getting saved DisplayEntityGroups (Saved Models)
 
 ```java
 //Get a DisplayEntityGroup from an InputStream
