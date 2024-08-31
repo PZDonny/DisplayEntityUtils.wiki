@@ -16,8 +16,7 @@ DisplayEntityGroup groupFromResources = DisplayGroupManager.retrieveFromResource
 
 ## Spawning DisplayEntityGroups (Get a SpawnedDisplayEntityGroup)
 ```java
-//After getting your DisplayEntityGroup spawn it at a specified location (respects location direction)
-DisplayEntityGroup savedGroup = DisplayGroupManager.retrieve(LoadMethod.MYSQL, "groupTag");
+//After getting your saved DisplayEntityGroup spawn it at a specified location (respects location direction)
 SpawnedDisplayEntityGroup spawnedGroup = savedGroup.spawn(Location, GroupSpawnedEvent.SpawnReason.CUSTOM);
 
 //Now the SpawnedDisplayEntityGroup can be used for animations, used as entity equipment, or in whatever way you see fit
