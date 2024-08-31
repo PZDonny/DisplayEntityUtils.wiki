@@ -8,7 +8,7 @@ You can also navigate throughout the wiki's sidebar for additional help.
 > _Bug fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work._
 
 <br>
-<hr>
+<br>
 
 ## *Maven Dependency*
 ```
