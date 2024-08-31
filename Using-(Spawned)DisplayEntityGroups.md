@@ -1,4 +1,4 @@
-## Getting saved DisplayEntityGroups
+## Getting saved DisplayEntityGroups (Models)
 
 ```java
 //Get a DisplayEntityGroup from an InputStream
@@ -14,7 +14,7 @@ DisplayEntityGroup groupFromStorage = DisplayGroupManager.retrieve(LoadMethod.LO
 DisplayEntityGroup groupFromResources = DisplayGroupManager.retrieveFromResources(MyPlugin.getInstance(), "groupTag")
 ```
 
-## Spawning DisplayEntityGroups (Get a SpawnedDisplayEntityGroup)
+## Spawning DisplayEntityGroups (Get a SpawnedDisplayEntityGroup / Model loaded in game world)
 ```java
 //After getting your saved DisplayEntityGroup spawn it at a specified location (respects location direction)
 SpawnedDisplayEntityGroup spawnedGroup = savedGroup.spawn(Location, GroupSpawnedEvent.SpawnReason.CUSTOM);
