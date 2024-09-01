@@ -6,7 +6,7 @@ Converting animations created from [https://block-display.com](https://block-dis
 
 2. While in-game find an open area large enough to fit the animated model, this will not have an effect on the conversion but it does allow you to see any errors that may occur during conversion.
 
-3. Run the command "/mdis convert datapack [datapack-name] [desired-group-file-name] [desired-animation-file-name]".
+3. Run the command "/mdis convert datapack [datapack-file-name] [desired-group-file-name] [desired-animation-file-name]".
 > The desired group file name can be entered as a "-" if you do not wish to save a group file. This is useful if you're saving multiple animations for the same model
 > Do not enter the command with brackets ([]).
 
