@@ -8,6 +8,6 @@ Converting animations created from [https://block-display.com](https://block-dis
 
 3. Run the command "/mdis convert datapack [datapack-file] [desired-group-file-name] [desired-animation-file-name]".
 > The desired group file name can be entered as a "-" if you do not wish to save a group file. This is useful if you're saving multiple animations for the same model
-> Do not enter the command with brackets ([]).
+> Do not enter the command with brackets [].
 
 4. Allow the conversion process to complete, then your animation and model will be saved in their respective folders in the DisplayEntityUtils plugin folder.
