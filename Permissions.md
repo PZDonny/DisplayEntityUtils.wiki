@@ -10,8 +10,9 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis listgroups → deu.list
 - /mdis listanims → deu.list
 
-## Conversion Commands
-- /mdis convert datapack → deu.convert.datapack
+## BDEngine Commands
+- /mdis bdengine convertanim → deu.bdengine.convertanim
+- /mdis bdengine importmodel → deu.bdengine.spawnmodel
 
 ## Group Commands
 - /mdis group info → deu.group.info
