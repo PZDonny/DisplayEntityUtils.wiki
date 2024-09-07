@@ -15,7 +15,7 @@ You can also navigate throughout the wiki's sidebar for additional help.
 <dependency>
   <groupId>net.donnypz</groupId>
   <artifactId>displayentityutils</artifactId>
-  <version>2.3.1</version>
+  <version>2.3.2</version>
   <scope>provided</scope>
 </dependency>
 ```
