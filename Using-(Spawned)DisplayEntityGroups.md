@@ -2,16 +2,16 @@
 
 ```java
 //Get a DisplayEntityGroup from an InputStream
-DisplayEntityGroup groupFromStream = DisplayGroupManager.retrieve(InputStream);
+DisplayEntityGroup groupFromStream = DisplayGroupManager.getGroup(InputStream);
 
 //Get a DisplayEntityGroup from a File
-DisplayEntityGroup groupFromFile = DisplayGroupManager.retrieve(File);
+DisplayEntityGroup groupFromFile = DisplayGroupManager.getGroup(File);
 
 //Get a DisplayEntityGroup from a storage location (LOCAL, MONGODB, or MYSQL)
-DisplayEntityGroup groupFromStorage = DisplayGroupManager.retrieve(LoadMethod.LOCAL, "groupTag");
+DisplayEntityGroup groupFromStorage = DisplayGroupManager.getGroup(LoadMethod.LOCAL, "groupTag");
 
 //Get a DisplayEntityGroup stored in a plugin's resources
-DisplayEntityGroup groupFromResources = DisplayGroupManager.retrieveFromResources(MyPlugin.getInstance(), "groupTag")
+DisplayEntityGroup groupFromResources = DisplayGroupManager.getGroup(MyPlugin.getInstance(), "groupTag")
 ```
 
 ## Spawning DisplayEntityGroups (Get a SpawnedDisplayEntityGroup / Model loaded in game world)
