@@ -11,7 +11,7 @@ You can also navigate throughout the wiki's sidebar for additional help.
 <br>
 
 ## *Maven Dependency*
-```
+```xml
 <dependency>
   <groupId>net.donnypz</groupId>
   <artifactId>displayentityutils</artifactId>
