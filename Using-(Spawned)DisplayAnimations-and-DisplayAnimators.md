@@ -11,7 +11,7 @@ DisplayAnimation animationFromFile = DisplayAnimationManager.getAnimation(File);
 DisplayAnimation animationFromStorage = DisplayAnimationManager.getAnimation(LoadMethod.LOCAL, "animationTag");
 
 //Get a DisplayAnimation stored in a plugin's resources
-DisplayAnimation animationFromResources = DisplayAnimationManager.getAnimation(MyPlugin.getInstance(), animationTag")
+DisplayAnimation animationFromResources = DisplayAnimationManager.getAnimation(MyPlugin.getInstance(), animationTag");
 ```
 
 ## Converting into usable animations (SpawnedDisplayAnimations)
