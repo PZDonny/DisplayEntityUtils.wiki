@@ -5,7 +5,7 @@
 DisplayAnimation animationFromStream = DisplayAnimationManager.getAnimation(InputStream);
 
 //Get a DisplayAnimation from a File
-DisplayAnimation animationFromFile = DisplayAnimationManager.retrieve(File);
+DisplayAnimation animationFromFile = DisplayAnimationManager.getAnimation(File);
 
 //Get a DisplayAnimation from a storage location (LOCAL, MONGODB, or MYSQL)
 DisplayAnimation animationFromStorage = DisplayAnimationManager.getAnimation(LoadMethod.LOCAL, "animationTag");
