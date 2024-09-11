@@ -28,6 +28,12 @@ SpawnedDisplayAnimation spawnedAnimation = savedAnimation.toSpawnedDisplayAnimat
 ```java
 //This is a quick way to start an animation on a SpawnedDisplayEntityGroup
 spawnedDisplayEntityGroup.animate(spawnedAnimation);
+
+//Starts a looping animation on a SpawnedDisplayEntityGroup
+spawnedDisplayEntityGroup.animateLooping(spawnedAnimation);
+
+//Do this to stop animations (and don't remove it from a state machine if it is part of one)
+spawnedDisplayEntityGroup.stopAnimation(false);
 ```
 
 ## Apply Animations with DisplayAnimators
