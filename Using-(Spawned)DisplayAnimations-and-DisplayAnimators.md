@@ -2,16 +2,16 @@
 
 ```java
 //Get a DisplayAnimation from an InputStream
-DisplayAnimation animationFromStream = DisplayAnimationManager.retrieve(InputStream);
+DisplayAnimation animationFromStream = DisplayAnimationManager.getAnimation(InputStream);
 
 //Get a DisplayAnimation from a File
 DisplayAnimation animationFromFile = DisplayAnimationManager.retrieve(File);
 
 //Get a DisplayAnimation from a storage location (LOCAL, MONGODB, or MYSQL)
-DisplayAnimation animationFromStorage = DisplayAnimationManager.retrieve(LoadMethod.LOCAL, "animationTag");
+DisplayAnimation animationFromStorage = DisplayAnimationManager.getAnimation(LoadMethod.LOCAL, "animationTag");
 
 //Get a DisplayAnimation stored in a plugin's resources
-DisplayAnimation animationFromResources = DisplayAnimationManager.retrieveFromResources(MyPlugin.getInstance(), animationTag")
+DisplayAnimation animationFromResources = DisplayAnimationManager.getAnimation(MyPlugin.getInstance(), animationTag")
 ```
 
 ## Converting into usable animations (SpawnedDisplayAnimations)
