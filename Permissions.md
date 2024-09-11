@@ -37,6 +37,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group glow → deu.group.glow
 - /mdis group setglowcolor → deu.group.glow.set
 - /mdis group copypose → deu.group.copy
+- /mdis group setspawnanim → deu.group.spawnanim
 
 ## Part Commands
 - /mdis parts cycle → deu.parts.cycle
@@ -90,4 +91,5 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis anim settag → deu.anim.settag
 - /mdis anim setframetag → deu.anim.setframetag
 - /mdis anim play → deu.anim.play
+- /mdis anim stop → deu.anim.stop
 - /mdis anim select → deu.anim.select
