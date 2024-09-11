@@ -41,3 +41,25 @@ spawnedGroup.unregister(true);
 //Unregister a SpawnedDisplayEntityGroup without despawning it
 spawnedGroup.unregister(false);
 ```
+
+## Moving a SpawnedDisplayEntityGroup (Teleport/Translate)
+```java
+//Teleport a SpawnedDisplayEntityGroup to a location and respect the location's pitch and yaw, not the group's
+spawnedGroup.teleport(Location, false);
+
+//Teleport a SpawnedDisplayEntityGroup to a location and respect the group's pitch and yaw, not the location's
+spawnedGroup.teleport(Location, true);
+
+//Teleport a SpawnedDisplayEntityGroup to a location and respect the location's pitch and yaw, not the group's
+spawnedGroup.teleport(Location, false);
+
+//Translate a SpawnedDisplayEntityGroup in any direction
+int distance = 10; //blocks to travel
+int translationDuration = 2; //in ticks
+int delayBeforeTranslation = 5 //in ticks
+spawnedDisplayEntityGroup.translate(Direciton, distance, translationDuration, delayBeforeTranslation);
+
+//Translate a SpawnedDisplayEntityGroup with a Vector
+spawnedDisplayEntityGroup.translate(Vector, distance, translationDuration, delayBeforeTranslation);
+
+```
