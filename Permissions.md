@@ -1,4 +1,5 @@
 This plugin has **PLENTY** of permissions and they are all listed below.
+**TIP: If you want to quickly find a permission, use "CTRL + F" then type the command you are looking for**
 <hr>
 
 ## Main Plugin Commands
