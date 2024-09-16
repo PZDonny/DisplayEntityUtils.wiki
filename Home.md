@@ -11,11 +11,19 @@ You can also navigate throughout the wiki's sidebar for additional help.
 <br>
 
 ## *Maven Dependency*
+[![](https://jitpack.io/v/PZDonny/DisplayEntityUtils.svg)](https://jitpack.io/#PZDonny/DisplayEntityUtils)
 ```xml
+<repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+
 <dependency>
   <groupId>net.donnypz</groupId>
   <artifactId>displayentityutils</artifactId>
-  <version>2.4.0</version>
+  <version>2.4.1</version>
   <scope>provided</scope>
 </dependency>
 ```
