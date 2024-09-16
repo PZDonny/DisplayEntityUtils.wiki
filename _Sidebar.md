@@ -4,10 +4,11 @@
 
 * [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
-* [Command Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
-
 * [Converting Datapack Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-Datapack-Animations)
 
+* Command Help / Examples
+  * [Command Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
+  * []
 
 * API Help / Examples
   * [Using (Spawned)DisplayEntityGroups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
