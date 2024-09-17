@@ -1,13 +1,21 @@
 # Getting Started
+With **DisplayEntityUtils** you can easily manipulate, save and load the models you create through [BDEngine](https://block-display.com/bdengine/).
+<br>
 
-With DisplayEntityUtils you can easily manipulate, save and load the models you create through [BDEngine](https://block-display.com/bdengine/).
+### 1. Spawning your model
+  - **Method One** | Follow the steps provided by [BDEngine](https://block-display.com/bdengine/) to spawn your model in your world. This can be done by click **Export to Minecraft** then entering the commands into command blocks
+  - **Method Two** | [Spawning a model from BDEngine's Catalog (BDPlace)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Spawning-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
 
-<br><br>
-## Spawning and selecting your model *(SpawnedDisplayEntityGroup)*
-1. Follow the steps provided by [BDEngine](https://block-display.com/bdengine/) to spawn your model in your world. This can be done by click **Export to Minecraft** then entering the commands into command blocks.
-> Automatic conversion of .bdengine files may come at a later time, but for now this is the way to manipulate models with this plugin
+<hr>
 
-2. Standing near the model's **true** location *(Meaning the location of the actual entity and not where the display entity is translated)*, run the command */mdis group selectnearest <interaction-distance>*. If all went well, you've selected your first SpawnedDisplayEntityGroup!
-> For now, you can input 0 for the interaction distance
+### 2. Selecting your model
+  - Stand near the model's **true** location *(Meaning the location of the actual entity and not where the display entity is translated)*
+  - Run the command **"/mdis group selectnearest <interaction-distance>"**
+  - If you don't have any interaction entities you want to add to your model, or you don't want to add additional interactions to your group, you can set the *interaction distance* to 0
+  - If all went well, you've selected your first model! (*Or in this plugin, they're called SpawnedDisplayEntityGroups!*)
 
-3. Use subcommands within */mdis group* to manipulate or save your model in whatever way you wish
+<hr>
+
+### 3. Manipulating your model
+  - Use subcommands within **"/mdis group"** to manipulate or save your model in whatever way you wish
+  - Using subcommands within **"/mdis parts"** manipulates a part (or an individual entity within your model)
