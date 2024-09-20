@@ -9,10 +9,10 @@ With **DisplayEntityUtils** you can easily manipulate, save and load the models 
 <hr>
 
 ### 2. Selecting your model
-  - Stand near the model's **true** location *(Meaning the location of the actual entity and not where the display entity is translated)*
-  - Run the command **"/mdis group selectnearest <interaction-distance>"**
-  - If you don't have any interaction entities you want to add to your model, or you don't want to add additional interactions to your group, you can set the *interaction distance* to 0
-  - If all went well, you've selected your first model! (*Or in this plugin, they're called SpawnedDisplayEntityGroups!*)
+  * Stand near the model's **true** location *(Meaning the location of the actual entity and not where the display entity is translated)*
+  * Run the command **"/mdis group selectnearest <interaction-distance>"**
+    * > *If you don't have any interaction entities you want to add to your model, or you don't want to add additional interactions to your group, you can set the *interaction distance* to 0*
+  * If all went well, you've selected your first model! (*Or in this plugin, they're called SpawnedDisplayEntityGroups!*)
 
 <hr>
 
