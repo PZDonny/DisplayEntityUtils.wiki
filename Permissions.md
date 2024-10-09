@@ -68,8 +68,9 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis interaction addcmd → deu.interaction.addcmd
 - /mdis interaction listcmd → deu.interaction.listcmd
 > - To remove listed commands → deu.interaction.removecmd
-- /mdis interaction setheight → deu.interaction.dim
-- /mdis interaction setwidth → deu.interaction.dim
+- /mdis interaction height → deu.interaction.dim
+- /mdis interaction width → deu.interaction.dim
+- /mdis interaction scale → deu.interaction.dim
 - /mdis interaction pivot → deu.interaction.pivot
 - /mdis interaction pivotselection → deu.interaction.pivot
 
