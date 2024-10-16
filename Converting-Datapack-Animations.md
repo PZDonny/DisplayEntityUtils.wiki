@@ -12,6 +12,6 @@ Converting animations created from [https://block-display.com](https://block-dis
 
 4. Allow the conversion process to complete, then your animation and model will be saved in their respective folders in the DisplayEntityUtils plugin folder.
 
-5. You can spawn your group by doing "/mdis group spawn <group-tag> local"
+5. You can spawn your group by doing "/mdis group spawn \<group-tag> local"
 
-6. You can select your animation by doing "/mdis anim select <animation-tag> local"
+6. You can select your animation by doing "/mdis anim select \<animation-tag> local"
