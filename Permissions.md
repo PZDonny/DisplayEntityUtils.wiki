@@ -80,6 +80,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis anim delete → deu.anim.delete
 - /mdis anim info → deu.anim.info
 - /mdis anim frameinfo → deu.anim.info
+> - To remove particles from an animation → deu.anim.removeparticle
 - /mdis anim addframe → deu.anim.addframe
 - /mdis anim addframeafter → deu.anim.addframe
 - /mdis anim removeframe → deu.anim.removeframe
@@ -89,6 +90,8 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis anim showframe → deu.anim.showframe
 - /mdis anim addsound → deu.anim.addsound
 - /mdis anim removesound → deu.anim.removesound
+- /mdis anim addparticle → deu.anim.addparticle
+- /mdis anim cancelparticles → deu.anim.info
 - /mdis anim reverse →  deu.anim.reverse
 - /mdis anim togglescalerespect → deu.anim.scale
 - /mdis anim settag → deu.anim.settag
