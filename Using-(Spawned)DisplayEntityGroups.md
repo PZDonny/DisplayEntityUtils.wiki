@@ -50,11 +50,15 @@ spawnedGroup.teleport(Location, false);
 //Teleport a SpawnedDisplayEntityGroup to a location and respect the group's pitch and yaw, not the location's
 spawnedGroup.teleport(Location, true);
 
-//Teleport a SpawnedDisplayEntityGroup to a location and respect the location's pitch and yaw, not the group's
-spawnedGroup.teleport(Location, false);
+//Teleport a SpawnedDisplayEntityGroup in a direction over time
+double distance = 5;
+int teleportDuration = 2; //in ticks
+spawnedGroup.teleportMove(Direction, distance, teleportDuration);
+
+//Teleport in a direction over time with a Vector
+spawnedGroup.teleportMove(Vector, distance, teleportDuration);
 
 //Translate a SpawnedDisplayEntityGroup in any direction
-int distance = 10; //blocks to travel
 int translationDuration = 2; //in ticks
 int delayBeforeTranslation = 5 //in ticks
 spawnedDisplayEntityGroup.translate(Direciton, distance, translationDuration, delayBeforeTranslation);
