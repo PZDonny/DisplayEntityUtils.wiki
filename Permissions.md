@@ -25,9 +25,10 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group selectnearest → deu.group.select
 - /mdis group deselect → deu.group.deselect
 - /mdis group settag → deu.group.settag
-- /mdis group setyaw → deu.group.transform
-- /mdis group setpitch → deu.group.transform
-- /mdis group setscale → deu.group.transform
+- /mdis group yaw → deu.group.transform
+- /mdis group pitch → deu.group.transform
+- /mdis group scale → deu.group.transform
+- /mdis group brightness → deu.group.brightness
 - /mdis group movehere → deu.group.transform
 - /mdis group move → deu.group.transform
 - /mdis group translate → deu.group.transform
