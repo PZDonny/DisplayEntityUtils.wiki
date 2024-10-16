@@ -1,6 +1,6 @@
 # First Steps
 - Before you spawn your model, you need to know which one you want to use from BDPlace (BDEngine's Catalog) and how to spawn it in.
-- For this example we'll use the model Bamboo Bike by **DaftCraftYT** on BDPlace. The model can be found [here](https://block-display.com/bd/920/)
+- For this example we'll use the model "Bamboo Bike" by **DaftCraftYT** on BDPlace. The model can be found [here](https://block-display.com/bd/920/)
 ![image](https://github.com/user-attachments/assets/0e9e5424-4937-499b-9c2a-d5b77bd58ec2)
 
 # Spawning the model
