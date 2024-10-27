@@ -23,7 +23,7 @@ You can also navigate throughout the wiki's sidebar for additional help.
 <dependency>
   <groupId>com.github.PZDonny</groupId>
   <artifactId>DisplayEntityUtils</artifactId>
-  <version>2.5.0</version>
+  <version>2.5.1</version>
   <scope>provided</scope>
 </dependency>
 ```
