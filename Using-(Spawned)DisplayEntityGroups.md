@@ -19,7 +19,14 @@ DisplayEntityGroup groupFromResources = DisplayGroupManager.getGroup(MyPlugin.ge
 //After getting your saved DisplayEntityGroup spawn it at a specified location (respects location direction)
 SpawnedDisplayEntityGroup spawnedGroup = savedGroup.spawn(Location, GroupSpawnedEvent.SpawnReason.CUSTOM);
 
-//Now the SpawnedDisplayEntityGroup can be used for animations, used as entity equipment, or in whatever way you see fit
+//Now the SpawnedDisplayEntityGroup can be used for animations, used as entity equipment, 
+//or in whatever way you see fit
+
+//Spawn a Group with GroupSpawnSettings to apply properties to a group before it is spawned
+GroupSpawnSettings settings = new GroupSpawnSettings();
+settings.setTeleportationDuration(2)
+            .hideInteractions(true);
+SpawnedDisplayEntityGroup spawnedGroup = savedGroup.spawn(Location, GroupSpawnedEvent.SpawnReason.CUSTOM, settings);
 ```
 ## Get a spawned SpawnedDisplayEntityGroup near a location
 ```java
@@ -35,11 +42,14 @@ boolean wasAlreadyLoaded = result.alreadyLoaded();
 
 ## Unregister a SpawnedDisplayEntityGroup
 ```java
-//Unregister a SpawnedDisplayEntityGroup and despawn it
-spawnedGroup.unregister(true);
+//Unregister a SpawnedDisplayEntityGroup and despawn, forcing chunk loading to ensure entity removal
+spawnedGroup.unregister(true, true);
+
+//Unregister a SpawnedDisplayEntityGroup and despawn, unforced
+spawnedGroup.unregister(true, false);
 
 //Unregister a SpawnedDisplayEntityGroup without despawning it
-spawnedGroup.unregister(false);
+spawnedGroup.unregister(false, false);
 ```
 
 ## Moving a SpawnedDisplayEntityGroup (Teleport/Translate)
