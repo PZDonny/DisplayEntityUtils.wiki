@@ -41,6 +41,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group setglowcolor → deu.group.glow.set
 - /mdis group copypose → deu.group.copy
 - /mdis group setspawnanim → deu.group.spawnanim
+- /mdis group togglepersist → deu.group.persist
 
 ## Part Commands
 - /mdis parts cycle → deu.parts.cycle
