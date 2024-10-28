@@ -75,5 +75,10 @@ spawnedDisplayEntityGroup.translate(Direction, distance, translationDuration, de
 
 //Translate a SpawnedDisplayEntityGroup with a Vector
 spawnedDisplayEntityGroup.translate(Vector, distance, translationDuration, delayBeforeTranslation);
+```
 
+## Serialize and Save a SpawnedDisplayEntityGroup
+```java
+//Convert a SpawnedDisplayEntityGroup into a DisplayEntityGroup, which is serializable
+spawnedDisplayEntityGroup.toDisplayEntityGroup();
 ```
