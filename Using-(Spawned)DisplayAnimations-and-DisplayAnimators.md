@@ -14,6 +14,7 @@ DisplayAnimation animationFromStorage = DisplayAnimationManager.getAnimation(Loa
 DisplayAnimation animationFromResources = DisplayAnimationManager.getAnimation(MyPlugin.getInstance(), animationTag");
 ```
 
+
 ## Converting into usable animations (SpawnedDisplayAnimations)
 **If you want to use an animation for multiple SpawnedDisplayEntityGroups, you only have to convert a DisplayAnimation to a SpawnedDisplayAnimation ONCE and it can be used repeatedly**
 
@@ -55,5 +56,22 @@ linearAnimator.stop(spawnedGroup)
 
 //Create a looping animator (Plays repeatedly after DisplayAnimator#start() and runs until DisplayAnimator#stop() is called)
 DisplayAnimator loopingAnimator = new DisplayAnimator(savedAnimation, DisplayAnimator.AnimationType.LOOP)
+```
 
+## Reverse SpawnedDisplayAnimations
+```java
+SpawnedDisplayAnimation spawnedAnimation = yourMethodToGetASpawnedDisplayAnimation();
+
+//Reverses the order of frames in a SpawnedDisplayAnimation
+spawnedAnimation.reverse();
+
+//Get a copy of a SpawnedDisplayAnimation with reversed frames
+spawnedAnimation.getReversedAnimation();
+```
+
+## Serialize SpawnedDisplayAnimations
+```java
+//Convert a SpawnedDisplayAnimation into a DisplayAnimation, which is serializable
+SpawnedDisplayAnimation spawnedAnimation = yourMethodToGetASpawnedDisplayAnimation();
+spawnedAnimation.toDisplayAnimation();
 ```
