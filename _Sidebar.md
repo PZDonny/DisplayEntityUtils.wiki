@@ -13,6 +13,7 @@
 
 * API Help / Examples
   * [Using (Spawned)DisplayEntityGroups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
+  * [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
 
   * [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
 
