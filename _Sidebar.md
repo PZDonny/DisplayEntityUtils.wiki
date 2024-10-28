@@ -7,7 +7,7 @@
 * Command Help / Examples
   * [Command Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
-  * [Converting Datapack Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-Datapack-Animations)
+  * [Converting BDEngine Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-BDEngine-Animations)
 
   * [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
 
