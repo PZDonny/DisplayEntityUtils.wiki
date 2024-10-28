@@ -5,9 +5,9 @@
 
 # Spawning the model
 - To import the model make sure you are in your server, as the model will be spawned at your location when you run the command
-- Enter the command "/mdis bdengine importmodel \<model-id\>"
+- Enter the command `/mdis bdengine importmodel <model-id>`
 - The model ID can be found on the page of a model in BDPlace. (Look at the red circled area in the image below)
-- In this case, you would type **"/mdis bdengine importmodel 920"**
+- In this case, you would type `/mdis bdengine importmodel 920`
 <br>
 
 - **! It is recommended to save the model to a storage location (Local, MySQL, or MongoDB) instead of constantly making requests to spawn a model !**
