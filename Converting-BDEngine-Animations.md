@@ -2,9 +2,6 @@ Converting animations created from [BDEngine](https://block-display.com) is very
 
 ### Make sure you have downloaded your animation from BDEngine before proceeding!
 
-## Conversion Video
-
-
 ## 1. Prepare Conversion
 Navigate to the DisplayEntityUtils Plugin folder and place your **zipped** animation file in the _**"bdenginedatapacks"**_ folder.
 <br><br>
