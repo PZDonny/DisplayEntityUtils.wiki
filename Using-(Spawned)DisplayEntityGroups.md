@@ -71,7 +71,7 @@ spawnedGroup.teleportMove(Vector, distance, teleportDuration);
 //Translate a SpawnedDisplayEntityGroup in any direction
 int translationDuration = 2; //in ticks
 int delayBeforeTranslation = 5 //in ticks
-spawnedDisplayEntityGroup.translate(Direciton, distance, translationDuration, delayBeforeTranslation);
+spawnedDisplayEntityGroup.translate(Direction, distance, translationDuration, delayBeforeTranslation);
 
 //Translate a SpawnedDisplayEntityGroup with a Vector
 spawnedDisplayEntityGroup.translate(Vector, distance, translationDuration, delayBeforeTranslation);
