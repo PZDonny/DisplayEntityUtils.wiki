@@ -6,6 +6,8 @@ Parts come in 4 types
 - ``TEXT`` *(Text Display)*
 - ``INTERACTION`` *(Interaction Entity)*
 
+### There are MANY methods within a SpawnedDisplayEntityPart, but these are just a few examples to get comfortable with using it
+
 ## Getting the Parts of a SpawnedDisplayEntityGroup
 ```java
 SpawnedDisplayEntityGroup group = yourMethodToGetAGroup();
@@ -50,10 +52,32 @@ group.addSpawnedDisplayEntityPart(part);
 ```java
 SpawnedDisplayEntityPart part = yourMethodToGetAPart();
 
-//Translate a part in a direction
+float distance = 12;
+int durationInTicks = 15;
+int delayInTicks = 2;
+Direction direction = Direction.UP;
+Vector vector = new Vector(1, 2, 1);
+
+//SAFELY Translate a part in a direction
+//In this case, the translation will be upwards from the part's current translation
+part.translate(distance, durationInTicks, delayInTicks, direction);
+
+//SAFELY Translate a part along a vector
+part.translate(distance, durationInTicks, delayInTicks, vector);
 
 
+//UNSAFELY translate a part without checking if it's in an unloaded chunk
+DisplayUtils.translate(part, distance, durationInTicks, delayInTicks, direction);
+DisplayUtils.translate(part, distance, durationInTicks, delayInTicks, vector);
 
+//Set the billboard of a part
+//This only works for parts that are Display Entities, but will NOT throw an error if used on an Interaction entity part
+part.setBillboard(Display.Billboard.VERTICAL);
+
+
+//Set the view range of a part
+//This only works for parts that are Display Entities, but will NOT throw an error if used on an Interaction entity part
+part.setViewRange(15);
 ```
 
 
