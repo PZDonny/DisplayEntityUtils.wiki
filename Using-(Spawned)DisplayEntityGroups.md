@@ -77,6 +77,13 @@ spawnedDisplayEntityGroup.translate(Direction, distance, translationDuration, de
 spawnedDisplayEntityGroup.translate(Vector, distance, translationDuration, delayBeforeTranslation);
 ```
 
+## Copy a SpawnedDisplayEntityGroup
+```java
+//Create a clone of a SpawnedDisplayEntityGroup
+Location cloningLocation;
+SpawnedDisplayEntityGroup clonedGroup = spawnedDisplayEntityGroup.clone(cloningLocation)
+```
+
 ## Serialize and Save a SpawnedDisplayEntityGroup
 ```java
 //Convert a SpawnedDisplayEntityGroup into a DisplayEntityGroup, which is serializable
