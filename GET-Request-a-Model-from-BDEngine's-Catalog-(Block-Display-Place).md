@@ -20,7 +20,9 @@ try{
 
     //Get your model as a SpawnedDisplayEntityGroup, if needed
     float searchRange = 0.001f;
-    if (result.getCommandCount() > 1){ //Has more than one model group
+
+    //The number of commands determine how many SpawnedDisplayEntityGroups will be created
+    if (result.getCommandCount() > 1){ //Will create more than one SpawnedDisplayEntityGroup
 
         //Get GroupResults of SpawnedDisplayEntityGroups within 0.001 blocks of the location (Which should be just the models just spawned
         //unless theres groups at the same location)
@@ -41,9 +43,10 @@ try{
         
         //Other groups will be merged into a single group and the model is now functional
         //as a SpawnedDisplayEntityGroup
-        
     }
-    else{ //Only one model group
+
+
+    else{ //Only one group
         GroupResult result = DisplayGroupManager.getSpawnedGroupNearLocation(location, searchRange, null);
         if (result == null || result.alreadyLoaded()){ //Group not found or group was already created (Not the group we're looking for)
             return;
