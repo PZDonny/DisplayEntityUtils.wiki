@@ -8,13 +8,14 @@
 ### ***This method is somewhat hacky and is subject to change in the future, with a better implementation***
 
 ```java
-int modelID = 920; //The ID of the model on BDPlace (This will be a Bamboo Bike)
+int modelID = 920; //The ID of the model on BDPlace (This will be the model "Bamboo Bike" by DaftCraftYT)
 Location location = yourMethodToGetALocation();
 try{
     //GET request the model using BDEngine's API
     BDEngineModelResult result = BDEngineUtils.requestModel(modelID);
 
     //Spawn the model at a location NOT as a SpawnedDisplayEntityGroup
+    //This should be called in loaded chunks to ensure the model spawns correctly
     result.spawn(location);
 
     //Get your model as a SpawnedDisplayEntityGroup, if needed
@@ -26,7 +27,7 @@ try{
         List<GroupResult> results = DisplayGroupManager.getSpawnedGroupsNearLocation(location, searchRange, null);
 
         int resultCount = results.size();
-        if (resultCount == 0){ //No groups not found or no need to merge
+        if (resultCount == 0){ //No groups found (Should not be possible)
             return;
         }
 
@@ -37,6 +38,9 @@ try{
             GroupResult result = results.get(i);
             group.merge(result.group); //Merge
         }
+        
+        //Other groups will be merged into a single group and the model is now functional
+        //as a SpawnedDisplayEntityGroup
         
     }
     else{ //Only one model group
