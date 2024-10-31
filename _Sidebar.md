@@ -12,9 +12,10 @@
   * [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
 
 * API Help / Examples
-  * [Using (Spawned)DisplayEntityGroups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
+  * [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
   * [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
 
   * [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
+  * [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
 
   * [Using DisplayAnimatorStateMachines](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines)
