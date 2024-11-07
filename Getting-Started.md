@@ -3,7 +3,7 @@ With **DisplayEntityUtils** you can easily manipulate, save and load the models 
 <br>
 
 ### 1. Spawning your model
-  - **Method One** | Follow the steps provided by [BDEngine](https://block-display.com/bdengine/) to spawn your model in your world. This can be done by click **Export to Minecraft** then entering the commands into command blocks
+  - **Method One** | Follow the steps provided by [BDEngine](https://block-display.com/bdengine/) to spawn your model in your world. This can be done by clicking **Export to Minecraft** then entering the commands into command blocks
   - **Method Two** | [Importing models from BDEngine's Catalog (BDPlace)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
 
 <hr>
