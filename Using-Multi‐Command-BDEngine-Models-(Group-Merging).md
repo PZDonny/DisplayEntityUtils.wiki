@@ -3,7 +3,7 @@ When wanting to use a model from BDEngine in game you will typically use the `/m
 ## ❗ Disclaimer ❗
 - If you want to use a merged group **AND** use animations on it, unexpected results may occur
 
-## Realizing when to merge
+## Understanding when to merge
 - For this example, we'll be using the model "Black Version of Truck" by **[_Azoreq_](https://block-display.com/author/c06e44d80013c8fad1210a88a4941de5/)** on BDPlace. The model can be found [here](https://block-display.com/bd/22672/)
 ![image](https://github.com/user-attachments/assets/6dc98b96-12a1-4b5d-841f-cff07da82114)
 
