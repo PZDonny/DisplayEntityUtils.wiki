@@ -10,7 +10,9 @@ When wanting to use a model from BDEngine in game you will typically use the `/m
 <br>
 
 - If multiple commands are present after attempting to get the command for the model, you _**will**_ have to utilize merging
+
 ![image](https://github.com/user-attachments/assets/475fcfc9-9293-4fab-9572-4caf06ed2534)
+> If there's only one summon command, merging does not have to be utilized and you can simply use `/mdis group selectnearest <interaction-distance>`
 
 ## Using the commands
 - Before merging the group, the commands should be ran in a command block at the **SAME** location. Using a command block at the same location will reduce errors from presenting and reduces the chances of unintentionally merging with other groups
