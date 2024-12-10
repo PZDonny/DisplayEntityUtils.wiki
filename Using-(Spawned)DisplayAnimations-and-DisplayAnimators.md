@@ -34,7 +34,8 @@ spawnedDisplayEntityGroup.animate(spawnedAnimation);
 spawnedDisplayEntityGroup.animateLooping(spawnedAnimation);
 
 //Do this to stop animations (and don't remove it from a state machine if it is part of one)
-spawnedDisplayEntityGroup.stopAnimation(false);
+boolean removeFromStateMachine = false;
+spawnedDisplayEntityGroup.stopAnimation(removeFromStateMachine);
 ```
 
 ## Apply Animations with DisplayAnimators
