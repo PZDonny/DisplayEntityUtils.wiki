@@ -11,8 +11,9 @@ While in-game, find an open area large enough to fit the animated model.
 
 ## 2. Start Conversion
 Run the command `/mdis bdengine convertanim <datapack-file> <desired-group-tag> <desired-animation-tag>`
+> *Animations Datapacks created before BDEngine v1.13 (Dec. 8th 2024) must use the command `/mdis bdengine convertanimleg` instead of `/mdis bdengine convertanim`*
+
 > The desired group tag can be entered as a "-" if you do not wish to save a group along with the animation. This is useful if you're saving multiple animations for the same model. <br>
-> Do not enter the command with brackets \<>.
 
 Allow the conversion process to complete, then your animation and model will be saved in their respective folders in the DisplayEntityUtils plugin folder.
 
