@@ -50,7 +50,7 @@ DisplayAnimator linearAnimator = new DisplayAnimator(savedAnimation, DisplayAnim
 linearAnimator.play(spawnedGroup)
 
 //Start an animation at frame 6 on a group
-linearAnimator.play(spawnedGroup, 5); //5 is the frame index, but it is the 6th frame of the group
+linearAnimator.play(spawnedGroup, 5); //5 is the frame index, but it is the 6th frame of the animation
 
 //Stop an animation on a group
 linearAnimator.stop(spawnedGroup)
