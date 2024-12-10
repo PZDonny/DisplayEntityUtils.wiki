@@ -14,6 +14,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 
 ## BDEngine Commands
 - /mdis bdengine convertanim → deu.bdengine.convertanim
+- /mdis bdengine convertanimleg → deu.bdengine.convertanim
 - /mdis bdengine importmodel → deu.bdengine.spawnmodel
 
 ## Group Commands
@@ -57,6 +58,11 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis parts translate → deu.parts.translate
 - /mdis parts seeduuid → deu.parts.seed
 - /mdis parts setblock → deu.parts.setblock
+
+## Item Display Commands
+- /mdis item set → deu.text.setitem
+- /mdis item settransform → deu.text.settransform
+- /mdis item toggleglint → deu.item.glint
 
 ## Text Display Commands
 - /mdis text set → deu.text.settext
