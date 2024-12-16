@@ -39,15 +39,15 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group clone → deu.group.clone
 - /mdis group clonehere → deu.group.clone
 - /mdis group glow → deu.group.glow
-- /mdis group setglowcolor → deu.group.glow.set
+- /mdis group unglow → deu.group.glow
+- /mdis group glowcolor → deu.group.glow.set
+- /mdis group billboard → deu.group.billboard
 - /mdis group copypose → deu.group.copy
 - /mdis group setspawnanim → deu.group.spawnanim
 - /mdis group togglepersist → deu.group.persist
 
 ## Part Commands
 - /mdis parts cycle → deu.parts.cycle
-- /mdis parts glow → deu.parts.glow
-- /mdis parts setglowcolor → deu.parts.parts.glow.set
 - /mdis parts select → deu.parts.select
 - /mdis parts deselect → deu.parts.select
 - /mdis parts adapttags → deu.parts.tag
@@ -55,18 +55,22 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis parts removetag → deu.parts.tag
 - /mdis parts listtags → deu.parts.tag.list
 - /mdis parts remove → deu.parts.remove
+- /mdis parts glow → deu.parts.glow
+- /mdis parts unglow → deu.parts.glow
+- /mdis parts glowcolor → deu.parts.parts.glow.set
+- /mdis parts billboard → deu.parts.billboard
 - /mdis parts translate → deu.parts.translate
 - /mdis parts seeduuid → deu.parts.seed
 - /mdis parts setblock → deu.parts.setblock
 
 ## Item Display Commands
 - /mdis item set → deu.text.setitem
-- /mdis item settransform → deu.text.settransform
+- /mdis item transform → deu.text.transform
 - /mdis item toggleglint → deu.item.glint
 
 ## Text Display Commands
-- /mdis text set → deu.text.settext
-- /mdis text setfont → deu.text.setfont
+- /mdis text set → deu.text.set
+- /mdis text setfont → deu.text.font
 - /mdis text shadow → deu.text.shadow
 - /mdis text seethrough → deu.text.seethrough
 - /mdis text align → deu.text.align
