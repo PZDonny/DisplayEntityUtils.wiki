@@ -1,7 +1,7 @@
 With **DisplayEntityUtils** you can easily manipulate Interaction entities with your model/group
 
 ## Adding an Interaction Entity to a Group/Model
-###### *Make sure that your group/model has been selected*
+##### *Make sure that your group/model has been selected*
 
 While looking at your desired Interaction entity run the command ```/mdis group addtarget```
 
@@ -15,7 +15,8 @@ If not already added, the Interaction entity should now be added to your selecte
 ## Manipulating your Interaction Entity
 You can manipulate Interaction entities by either looking at the entity **OR** by cycling through group parts and selecting it
 
-Parts can be individually manipulated by using ```/mdis parts``` subcommands
+- Parts can be individually manipulated by using ```/mdis parts``` subcommands
+- Interaction entities have their own distinct commands by using ```/mdis interaction``` subcommands
 
 
 
