@@ -25,7 +25,7 @@ You can also navigate throughout the wiki's sidebar for additional help.
 <dependency>
   <groupId>com.github.PZDonny</groupId>
   <artifactId>DisplayEntityUtils</artifactId>
-  <version>2.5.4</version>
+  <version>2.5.5</version>
   <scope>provided</scope>
 </dependency>
 ```
