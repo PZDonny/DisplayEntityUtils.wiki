@@ -52,7 +52,7 @@ stateMachine.addState("dead", deathAnimation, false);
 ```java
 //Set the condition for each state in the state machine
 //These conditions will apply to every SpawnedDisplayEntityGroup that is using this state machine
-stateMachine.setStateTransitionTask(model -> {
+stateMachine.setStateTransitionTask(model -> { //"model" represents a SpawnedDisplayEntityGroup within this lambda
     Entity vehicle = model.getVehicle();
     if (!(vehicle instanceof Chicken c)) {
         return;
