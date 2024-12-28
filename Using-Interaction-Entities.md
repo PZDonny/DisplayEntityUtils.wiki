@@ -16,7 +16,7 @@ If not already added, the Interaction entity should now be added to your selecte
 You can manipulate Interaction entities by either looking at the entity **OR** by cycling through group parts and selecting it
 
 - Parts can be individually manipulated by using ```/mdis parts``` subcommands
-- Interaction entities have their own distinct commands by using ```/mdis interaction``` subcommands
+- Interaction entities have their own distinct commands accessible with ```/mdis interaction``` subcommands
 
 
 
