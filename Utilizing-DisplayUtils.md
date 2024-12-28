@@ -29,6 +29,9 @@ boolean isGroupTag = DisplayUtils.isGroupTag(entity, groupTag);
 
 ### Check if SpawnedDisplayEntityPart is within a loaded chunk
 ```java
+
+//Transformations cannot be applied to Display Entities outside of unloaded chunks without the potential for errors to occur. While this is handled internally within DisplayEntityUtils, this is still good to know when using methods ouside of DisplayEntityUtils that changes Display Entity transformations
+
 SpawnedDisplayEntityPart part = yourMethodToGetASpawnedDisplayEntityPart();
 boolean isChunkLoaded = DisplayUtils.isInLoadedChunk(part);
 ```
