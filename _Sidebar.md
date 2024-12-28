@@ -22,3 +22,5 @@
   * [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
 
   * [Using DisplayAnimatorStateMachines](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines)
+
+  * [Utilizing DisplayUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/Utilizing-DisplayUtils)
