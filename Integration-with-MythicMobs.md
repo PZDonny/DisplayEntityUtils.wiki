@@ -16,11 +16,17 @@ With **DisplayEntityUtils**, you can give MythicMobs their own unique look using
 #### Example Template
 ```yml
 ExampleMythicMob:
+#This is the tag of the DisplayEntityGroup you want to associate with your mythic mob
   groupTag: exampleTag
+#This is where the group is stored (LOCAL, MONGODB, or MYSQL)
   groupStorageLocation: LOCAL
+#This is how the group will respect the mythic mob's looking direction (PITCH_AND_YAW, PITCH, YAW, BODY)
   entityFollowType: BODY
+#How long in ticks until the group will be removed after the mythic mob dies. A value of -1 will not despawn the group
   deathDespawnDelay: 20
+#The teleportation of all display entities in the group
   teleportationDuration: 2
+#If interaction entities should be pivoted while following the group's direction
   pivotInteractions: false
 ```
 
@@ -38,6 +44,8 @@ ZombieKnight:
 
 ## Spawning the mob
 - You can now spawn your MythicMob through that plugin and your DisplayEntityGroup should be spawned along with it!
+> I used `/mm mobs spawn ZombieKnight`
 
 ![image](https://github.com/user-attachments/assets/d3f5f5ff-2c40-450e-915a-3654948057f8)
 
+![ezgif-1-873ca90c95 (1)](https://github.com/user-attachments/assets/ee189856-3459-49b8-b75c-4c18d1b43818)
