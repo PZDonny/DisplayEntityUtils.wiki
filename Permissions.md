@@ -59,6 +59,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis parts unglow → deu.parts.glow
 - /mdis parts glowcolor → deu.parts.parts.glow.set
 - /mdis parts billboard → deu.parts.billboard
+- /mdis parts brightness → deu.parts.brightness
 - /mdis parts translate → deu.parts.translate
 - /mdis parts seeduuid → deu.parts.seed
 - /mdis parts setblock → deu.parts.setblock
