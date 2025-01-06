@@ -80,7 +80,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 ## Interaction Entity Commands
 - /mdis interaction addcmd → deu.interaction.addcmd
 - /mdis interaction listcmd → deu.interaction.listcmd
-> - To remove listed commands → deu.interaction.removecmd
+  - `To remove listed commands → deu.interaction.removecmd`
 - /mdis interaction height → deu.interaction.dim
 - /mdis interaction width → deu.interaction.dim
 - /mdis interaction scale → deu.interaction.dim
@@ -93,7 +93,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis anim delete → deu.anim.delete
 - /mdis anim info → deu.anim.info
 - /mdis anim frameinfo → deu.anim.info
-> - To remove particles from an animation → deu.anim.removeparticle
+  - `To remove particles from an animation → deu.anim.removeparticle`
 - /mdis anim addframe → deu.anim.addframe
 - /mdis anim addframeafter → deu.anim.addframe
 - /mdis anim removeframe → deu.anim.removeframe
