@@ -1,6 +1,6 @@
 When wanting to use a model from BDEngine in game you will typically use the `/mdis group selectnearest <interaction-distance>` command after putting in command block commands. But sometimes, BDEngine may provide you with multiple commands if just one command is too much for a command block. With multiple commands you cannot get one group for your entire model without using the `/mdis group merge <merge-range>` command.
 
-## ❗ Disclaimer ❗
+## ❗ DISCLAIMER - READ BEFORE PROCEEDING ❗
 - If you want to use a merged group (a model with many commands) **AND** use animations on it, using this method way result in unexpected results. Instead, you can refer to [this](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-BDEngine-Animations) to import your model and its animations with BDEngine's provided datapack
 
 ## Understanding when to merge
