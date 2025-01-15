@@ -4,7 +4,7 @@
 
 * [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
-* Command Help / Examples
+* General Help / Examples
   * [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
   * [Converting BDEngine Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-BDEngine-Animations)
