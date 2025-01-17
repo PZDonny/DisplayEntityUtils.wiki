@@ -14,7 +14,7 @@
 
   * [Using Multi‐Command BDEngine Models (Group Merging)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Multi‐Command-BDEngine-Models-(Group-Merging))
 
-  * [Integration with MythicMobs](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs)
+  * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
 * API Help / Examples
   * [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
