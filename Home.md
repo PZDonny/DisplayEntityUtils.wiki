@@ -7,7 +7,7 @@ You can also navigate throughout the wiki's sidebar for additional help.
 [![](https://dcbadge.limes.pink/api/server/k3wtdG5fRZ)](https://discord.gg/k3wtdG5fRZ)
 
 ## IMPORTANT
-> _Bug fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work. Rolling back to an older plugin version, after using a newer one may results in errors_
+> _Bug fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work. Rolling back to an older plugin version, after using a newer one may results in errors._
 
 <br>
 <br>
