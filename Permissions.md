@@ -44,12 +44,13 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group billboard → deu.group.billboard
 - /mdis group copypose → deu.group.copy
 - /mdis group setspawnanim → deu.group.spawnanim
+- /mdis group unsetspawnanim → deu.group.spawnanim
 - /mdis group togglepersist → deu.group.persist
 
 ## Part Commands
 - /mdis parts cycle → deu.parts.cycle
 - /mdis parts select → deu.parts.select
-- /mdis parts deselect → deu.parts.select
+- /mdis parts reselect → deu.parts.select
 - /mdis parts adapttags → deu.parts.tag
 - /mdis parts addtag → deu.parts.tag
 - /mdis parts removetag → deu.parts.tag
@@ -76,8 +77,13 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis text seethrough → deu.text.seethrough
 - /mdis text align → deu.text.align
 - /mdis text linewidth → deu.text.linewidth
+- /mdis text opacity → deu.text.opacity
+- /mdis text background → deu.text.background
 
 ## Interaction Entity Commands
+- /mdus interaction spawn → deu.interaction.spawn
+- /mdus interaction spawnhere → deu.interaction.spawn
+- /mdis interaction info → deu.interaction.info
 - /mdis interaction addcmd → deu.interaction.addcmd
 - /mdis interaction listcmd → deu.interaction.listcmd
   - `To remove listed commands → deu.interaction.removecmd`
