@@ -14,6 +14,8 @@
 
   * [Using Multi‐Command BDEngine Models (Group Merging)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Multi‐Command-BDEngine-Models-(Group-Merging))
 
+  * [Using Display Controllers (Animation State Machines and Mythic Mobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-(Animation-State-Machines-w--or-w-o-MythicMobs))
+
   * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
 * API Help / Examples
