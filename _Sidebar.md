@@ -7,7 +7,7 @@
 * General Help / Examples
   * [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
-  * [Converting BDEngine Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-BDEngine-Animations)
+  * [Converting and Using BDEngine Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-BDEngine-Animations)
 
   * [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
   * [Using Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
