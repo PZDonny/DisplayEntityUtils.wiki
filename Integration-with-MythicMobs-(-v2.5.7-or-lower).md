@@ -1,6 +1,8 @@
 ### ❗ NOTICE ❗
 If you're using version 2.6.0 or higher, refer to [this guide](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-(Animation-State-Machines-w--or-w-o-MythicMobs))
 
+<hr>
+
 With **DisplayEntityUtils**, you can give MythicMobs their own unique look using groups/models. Paired with the plugin API, you can create fully custom looking mobs without the usage of resource packs!
 
 ## Setting up the "mythicgroups.yml" file
