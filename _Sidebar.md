@@ -7,6 +7,8 @@
 * General Help / Examples
   * [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
+  * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
+
   * [Converting and Using BDEngine Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-BDEngine-Animations)
 
   * [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
@@ -18,7 +20,6 @@
 
   * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
-  * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
 
 * API Help / Examples
   * [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
