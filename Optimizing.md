@@ -43,7 +43,9 @@ The animations are initially retrieved from their storage location, then kept in
 ![image](https://github.com/user-attachments/assets/929914e8-f6e4-4c72-8bac-3385c59922f9)
 
 
+<br>
 <hr>
+<br>
 
 # 2. `entity-tracking-range` (Server (and potentially FPS) performance)
 
