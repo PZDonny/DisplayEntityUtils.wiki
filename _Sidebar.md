@@ -18,6 +18,8 @@
 
   * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
+  * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
+
 * API Help / Examples
   * [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
   * [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
