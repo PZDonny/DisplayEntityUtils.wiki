@@ -22,6 +22,7 @@ Allow the conversion process to complete, then your animation and model will be 
 *A message will be sent in chat, with the tags of all created animations and the tag of the group, if a group was created and saved.*
 
 ## 3. Using Converted Animation (And Optionally Converted Group)
-Select a converted animation by doing `/mdis anim select <animation-tag> local`
 
-Spawn your converted group by doing `/mdis group spawn <group-tag> local`
+#### Select Converted Animation: `/mdis anim select <animation-tag> local`
+
+#### Select Converted Group: `/mdis group spawn <group-tag> local`
