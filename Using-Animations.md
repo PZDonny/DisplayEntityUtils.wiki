@@ -32,6 +32,10 @@ Allow the conversion process to complete, then your animation and model will be 
 
 # Using Animations
 
+Below are a few primary commands for animating that may commonly be used
+
+#### View Animation Commands (By Page): `/mdis anim help [page-number]`
+
 #### Select Group (Sometimes necessary depending on the command): `/mdis group spawn <group-tag> local`
 
 #### Select Animation: `/mdis anim select <animation-tag> local`
