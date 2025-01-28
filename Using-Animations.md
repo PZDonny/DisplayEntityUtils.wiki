@@ -1,10 +1,19 @@
+### **DisplayEntityUtils** can animate SpawnedDisplayEntityGroups! You can easily create animations with [BDEngine](https://block-display.com) and convert them to a usable format for the plugin.
+
+<br>
+
+**This animation guide has two sections:**
+- **Animation Conversion from BDEngine**
+- **Using Animations**
+
+# Animation Conversion from BDEngine
+
 Converting animations created from [BDEngine](https://block-display.com) is very simple! Animations can be converted into both a model and animation that can be used by this plugin.
 
-### Make sure you have downloaded your animation from BDEngine before proceeding!
+> ***Make sure you have downloaded your animation from BDEngine before proceeding!***
 
-#Animation Conversion from BDEngine
 ## 1. Prepare Conversion
-Navigate to the DisplayEntityUtils Plugin folder and place your **zipped** animation file in the _**"bdenginedatapacks"**_ folder.
+Navigate to the **DisplayEntityUtils** Plugin folder and place your **zipped** animation file in the _**"bdenginedatapacks"**_ folder.
 <br><br>
 
 While in-game, find an open area large enough to fit the animated model. While
@@ -16,14 +25,21 @@ Run the command `/mdis bdengine convertanim <datapack-file> <desired-group-tag> 
 > *Format: `/mdis bdengine convertanimleg <datapack-file> <desired-group-tag> <desired-animation-tag>`*
 
 > The desired group tag can be entered as a "-" if you do not wish to save a group along with the animation. This is useful if you're saving multiple animations for the same / an existing model. <br>
-> 
 
 Allow the conversion process to complete, then your animation and model will be saved in their respective folders in the DisplayEntityUtils plugin folder.
-<br><br>
+
 *A message will be sent in chat, with the tags of all created animations and the tag of the group, if a group was created and saved.*
 
-## 3. Using Converted Animation (And Optionally Converted Group)
+# Using Animations
 
-#### Select Converted Animation: `/mdis anim select <animation-tag> local`
+#### Select Group (Sometimes necessary depending on the command): `/mdis group spawn <group-tag> local`
 
-#### Select Converted Group: `/mdis group spawn <group-tag> local`
+#### Select Animation: `/mdis anim select <animation-tag> local`
+
+#### Animation Information: `/mdis anim info`
+
+#### Play Animation (Optional Looping): `/mdis anim play [-loop]`
+
+#### Stop Animation: `/mdis anim stop`
+
+#### Toggle Scale Respect (Respect Group's Scale Multiplier): `/mdis anim togglescalerespect`
