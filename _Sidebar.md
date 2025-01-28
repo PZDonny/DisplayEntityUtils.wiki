@@ -9,7 +9,7 @@
 
   * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
 
-  * [Converting and Using BDEngine Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Converting-BDEngine-Animations)
+  * [Using Animations and/or Converting from BDEngine](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
 
   * [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
   * [Using Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
