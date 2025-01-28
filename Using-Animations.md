@@ -32,18 +32,25 @@ Allow the conversion process to complete, then your animation and model will be 
 
 # Using Animations
 
-Below are a few primary commands for animating that may commonly be used
+Below are a few primary animation commands that will commonly be used
 
-#### View Animation Commands (By Page): `/mdis anim help [page-number]`
+#### View Animation Commands (By Page): 
+- `/mdis anim help [page-number]`
 
-#### Select Group (Sometimes necessary depending on the command): `/mdis group spawn <group-tag> local`
+#### Select Group (Sometimes necessary depending on the command): 
+- `/mdis group spawn <group-tag> local`
 
-#### Select Animation: `/mdis anim select <animation-tag> local`
+#### Select Animation: 
+- `/mdis anim select <animation-tag> local`
 
-#### Animation Information: `/mdis anim info`
+#### Animation Information: 
+- `/mdis anim info`
 
-#### Play Animation (Optional Looping): `/mdis anim play [-loop]`
+#### Play Animation (Optional Looping):
+- `/mdis anim play [-loop]`
 
-#### Stop Animation: `/mdis anim stop`
+#### Stop Animation: 
+- `/mdis anim stop`
 
-#### Toggle Scale Respect (Respect Group's Scale Multiplier): `/mdis anim togglescalerespect`
+#### Toggle Scale Respect (Respect Group's Scale Multiplier): 
+- `/mdis anim togglescalerespect`
