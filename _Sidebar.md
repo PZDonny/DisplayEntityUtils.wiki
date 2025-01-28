@@ -28,6 +28,6 @@
   * [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
   * [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
 
-  * [Using DisplayAnimatorStateMachines (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines)
+  * [Using DisplayAnimatorStateMachines (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
 
   * [Utilizing DisplayUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/Utilizing-DisplayUtils)
