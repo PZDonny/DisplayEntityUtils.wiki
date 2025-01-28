@@ -6,7 +6,7 @@ Converting animations created from [BDEngine](https://block-display.com) is very
 Navigate to the DisplayEntityUtils Plugin folder and place your **zipped** animation file in the _**"bdenginedatapacks"**_ folder.
 <br><br>
 
-While in-game, find an open area large enough to fit the animated model.
+While in-game, find an open area large enough to fit the animated model. While
 > This will not have an effect on the conversion but it does allow you to see any errors that may occur during conversion.
 
 ## 2. Start Conversion
