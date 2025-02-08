@@ -24,6 +24,7 @@
 * API Help / Examples
   * [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
   * [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
+  * [SpawnedPartSelections and Filtering Parts (v2.6.2+)](https://github.com/PZDonny/DisplayEntityUtils/wiki/SpawnedPartSelection-(Part-Filtering-%7C-2.6.2))
 
   * [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
   * [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
