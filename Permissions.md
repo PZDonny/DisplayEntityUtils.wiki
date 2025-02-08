@@ -46,11 +46,17 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group setspawnanim → deu.group.spawnanim
 - /mdis group unsetspawnanim → deu.group.spawnanim
 - /mdis group togglepersist → deu.group.persist
+- /mdis group ride → deu.group.ride
+- /mdis group dismount → deu.group.dismount
 
 ## Part Commands
 - /mdis parts cycle → deu.parts.cycle
-- /mdis parts select → deu.parts.select
-- /mdis parts reselect → deu.parts.select
+- /mdis parts filtertags → deu.parts.select
+- /mdis parts filtertypes → deu.parts.select
+- /mdis parts filterblocks → deu.parts.select
+- /mdis parts filteritems → deu.parts.select
+- /mdis parts refresh → deu.parts.select
+- /mdis parts reset → deu.parts.select
 - /mdis parts adapttags → deu.parts.tag
 - /mdis parts addtag → deu.parts.tag
 - /mdis parts removetag → deu.parts.tag
@@ -90,6 +96,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis interaction height → deu.interaction.dim
 - /mdis interaction width → deu.interaction.dim
 - /mdis interaction scale → deu.interaction.dim
+- /mdis interaction responsive → deu.interaction.responsive
 - /mdis interaction pivot → deu.interaction.pivot
 - /mdis interaction pivotselection → deu.interaction.pivot
 
@@ -100,6 +107,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis anim info → deu.anim.info
 - /mdis anim frameinfo → deu.anim.info
   - `To remove particles from an animation → deu.anim.removeparticle`
+- /mdis anim usefilter → deu.anim.usefilter
 - /mdis anim addframe → deu.anim.addframe
 - /mdis anim addframeafter → deu.anim.addframe
 - /mdis anim removeframe → deu.anim.removeframe
