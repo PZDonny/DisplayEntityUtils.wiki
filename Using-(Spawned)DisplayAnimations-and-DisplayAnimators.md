@@ -59,7 +59,7 @@ spawnedDisplayEntityGroup.stopAnimation(removeFromStateMachine);
 spawnedDisplayEntityGroup.stopAnimations(removeFromStateMachine);
 
 //Stop Single Animation (2.6.2 or later)
-//This stops the animation being controller by a DisplayAnimator
+//This stops the animation being controlled by a DisplayAnimator
 spawnedDisplayEntityGroup.stopAnimation(displayAnimator);
 ```
 
