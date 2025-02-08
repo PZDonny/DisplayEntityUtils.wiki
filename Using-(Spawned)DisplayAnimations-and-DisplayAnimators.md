@@ -15,12 +15,19 @@ DisplayAnimation animationFromResources = DisplayAnimationManager.getAnimation(M
 ```
 
 
-## Converting into usable animations (SpawnedDisplayAnimations)
+## Getting SpawnedDisplayAnimations (Conversion from DisplayAnimation or get from cache)
 **If you want to use an animation for multiple SpawnedDisplayEntityGroups, you only have to convert a DisplayAnimation to a SpawnedDisplayAnimation ONCE and it can be used repeatedly**
 
 ```java
 //After getting your saved DisplayAnimation convert it into a SpawnedDisplayAnimation
 SpawnedDisplayAnimation spawnedAnimation = savedAnimation.toSpawnedDisplayAnimation();
+
+//Get a SpawnedDisplayAnimation from cache or storage (cache prioritized)
+SpawnedDisplayAnimation cacheOrStorage = DisplayAnimationManager.getSpawnedDisplayAnimation("animationTag", LoadMethod.LOCAL);
+
+//Get a SpawnedDisplayAnimation ONLY if cached
+SpawnedDisplayAnimation cachedOnlyAnimation = DisplayAnimationManager.getCachedAnimation("animationTag");
+
 
 //Now the SpawnedDisplayAnimation can applied to SpawnedDisplayEntityGroups or be used in DisplayAnimators and/or DisplayAnimatorStateMachines
 ```
@@ -33,9 +40,27 @@ spawnedDisplayEntityGroup.animate(spawnedAnimation);
 //Starts a looping animation on a SpawnedDisplayEntityGroup
 spawnedDisplayEntityGroup.animateLooping(spawnedAnimation);
 
-//Do this to stop animations (and don't remove it from a state machine if it is part of one)
+//Both #animate() and #animateLooping() return a DisplayAnimator (discussed further in the next section)
+//DisplayAnimators are the object that actually control the animation
+DisplayAnimator displayAnimator = spawnedDisplayEntityGroup.animate(spawnedAnimation);
+
+//Display an animation frame on a group
+//Frame 6
+int frameID = 5; //5 is the frame index, but it is the 6th frame of the animation
+boolean showAsync = false;
+SpawnedDisplayAnimationFrame frame = spawnedAnimation.getFrames().get(frameID);
+spawnedDisplayEntityGroup.setToFrame(spawnedAnimation, frame, showAsync)
+
+//Stop animation (2.6.1 or earlier)
 boolean removeFromStateMachine = false;
 spawnedDisplayEntityGroup.stopAnimation(removeFromStateMachine);
+
+//Stop ALL Animations (2.6.2 or later)
+spawnedDisplayEntityGroup.stopAnimations(removeFromStateMachine);
+
+//Stop Single Animation (2.6.2 or later)
+//This stops the animation being controller by a DisplayAnimator
+spawnedDisplayEntityGroup.stopAnimation(displayAnimator);
 ```
 
 ## Apply Animations with DisplayAnimators
@@ -54,6 +79,7 @@ linearAnimator.play(spawnedGroup, 5); //5 is the frame index, but it is the 6th 
 
 //Stop an animation on a group
 linearAnimator.stop(spawnedGroup)
+
 
 //Create a looping animator (Plays repeatedly after DisplayAnimator#start() and runs until DisplayAnimator#stop() is called)
 DisplayAnimator loopingAnimator = new DisplayAnimator(savedAnimation, DisplayAnimator.AnimationType.LOOP)
