@@ -9,12 +9,15 @@
 
   * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
 
-  * [Using Animations and/or Converting from BDEngine](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
-
   * [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
-  * [Using Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
 
   * [Using Multi‐Command BDEngine Models (Group Merging)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Multi‐Command-BDEngine-Models-(Group-Merging))
+
+  * [Selecting Parts and Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
+
+  * [Using Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
+
+  * [Using Animations and/or Converting from BDEngine](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
 
   * [Using Display Controllers (Animation State Machines and Mythic Mobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-(Animation-State-Machines-w--or-w-o-MythicMobs))
 
