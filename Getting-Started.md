@@ -1,4 +1,3 @@
-# Getting Started
 With **DisplayEntityUtils** you can easily manipulate, save and load the models you create through [BDEngine](https://block-display.com/bdengine/).
 <br>
 
@@ -23,6 +22,7 @@ With **DisplayEntityUtils** you can easily manipulate, save and load the models 
 ### 3. Manipulating your model / SpawnedDisplayEntityGroup
   - Use subcommands within `/mdis group` to manipulate or save your model in whatever way you wish
   - Using subcommands within `/mdis parts` manipulates a part (or an individual entity within your model)
+    - > See how to select and filter parts [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
 
 <hr>
 
