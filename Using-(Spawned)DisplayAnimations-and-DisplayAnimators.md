@@ -46,7 +46,7 @@ DisplayAnimator displayAnimator = spawnedDisplayEntityGroup.animate(spawnedAnima
 
 //Display an animation frame on a group
 //Frame 6
-int frameID = 5; //5 is the frame index, but it is the 6th frame of the animation
+int frameID = 5; //5 is the frame ID (index), but it is the 6th frame of the animation
 boolean showAsync = false;
 SpawnedDisplayAnimationFrame frame = spawnedAnimation.getFrames().get(frameID);
 spawnedDisplayEntityGroup.setToFrame(spawnedAnimation, frame, showAsync)
@@ -75,7 +75,7 @@ DisplayAnimator linearAnimator = new DisplayAnimator(savedAnimation, DisplayAnim
 linearAnimator.play(spawnedGroup)
 
 //Start an animation at frame 6 on a group
-linearAnimator.play(spawnedGroup, 5); //5 is the frame index, but it is the 6th frame of the animation
+linearAnimator.play(spawnedGroup, 5); //5 is the frame ID (index), but it is the 6th frame of the animation
 
 //Stop an animation on a group
 linearAnimator.stop(spawnedGroup)
