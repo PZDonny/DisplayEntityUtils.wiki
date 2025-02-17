@@ -67,6 +67,8 @@ Part follow properties use the same logic as default follow properties, but inst
 
 `stateFilter` works the same as in the `defaultFollowProperties`, but if a state disables the property, parts in the part follow property will fallback to the default follow properties
 
+<hr>
+
 ### 6. Setting Animation States With and Without MythicMobs (Optional)
 
 #### 6.1: Config States
