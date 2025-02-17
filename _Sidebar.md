@@ -19,7 +19,7 @@
 
   * [Using Animations and/or Converting from BDEngine](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
 
-  * [Using Display Controllers (Animation State Machines and Mythic Mobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-(Animation-State-Machines-w--or-w-o-MythicMobs))
+  * [Using Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
 
   * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
