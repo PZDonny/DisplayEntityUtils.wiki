@@ -3,8 +3,8 @@ With **DisplayControllers** you can give entities and your group/model a sort of
 ## What can it do?
 - Groups can respect the looking direction of an entity and rotate with it
 - Groups can be given AnimationStateMachines based on the actions of an entity (idling, walking, etc.)
-- DisplayControllers can be automatically associated with a MythicMob, when a mob is spawned
-- Animation can be performed directly through MythicMobs using custom mechanics
+- (OPTIONAL) DisplayControllers can be automatically associated with a MythicMob, when a mob is spawned
+- (OPTIONAL) Animation can be performed directly through MythicMobs using custom mechanics
 
 
 ## ❗ Before starting ❗
