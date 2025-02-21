@@ -20,7 +20,7 @@ Every controller you create should have its own unique ID.
 ![image](https://github.com/user-attachments/assets/fdb78112-e178-47e6-990a-1cbe367ec273)
 <hr>
 
-### 2. Set the MythicMobs that should utilize this DisplayController
+### 2. Set the MythicMobs that should utilize this DisplayController (Optional)
 
 ![image](https://github.com/user-attachments/assets/196c7f33-3cd7-44e8-88d4-7578cb72b307)
 
