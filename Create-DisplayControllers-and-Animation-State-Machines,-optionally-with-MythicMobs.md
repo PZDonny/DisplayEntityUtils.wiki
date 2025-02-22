@@ -1,14 +1,14 @@
-With **DisplayControllers** you can give entities and your group/model a sort of associatation
+With **DisplayControllers** you can create an association with entities and your groups/models
 
 ## What can it do?
-- Groups can respect the looking direction of an entity and rotate with it
+- Groups can respect the looking direction of an entity and rotate/pivot with it
 - Groups can be given AnimationStateMachines based on the actions of an entity (idling, walking, etc.)
 - (OPTIONAL) DisplayControllers can be automatically associated with a MythicMob, when a mob is spawned
 - (OPTIONAL) Animation can be performed directly through MythicMobs using custom mechanics
 
 
 ## ❗ Before starting ❗
-- Before editing your controller file, you must first copy the `examplecontroller` file found in the plugin's `displaycontrollers` folder and rename it to your liking.
+- Before editing your controller file, you must first copy the `examplecontroller.ynk` file found in the plugin's `displaycontrollers` folder and rename it to your liking.
 
 <br>
 
@@ -27,7 +27,7 @@ Every controller you create should have its own unique ID.
 - *If you do not want MythicMobs to use this controller, and instead want to manualy set which mobs use it, set `mythicMobs` to [] and use the controller internally with the API.*
 <hr>
 
-### 3. Set your group properties
+### 3. Set your group properties (OPTIONAL if using API or Skript)
 Determine what group should be used by its group-tag as well as where its located (`LOCAL, MYSQL, MONGODB, or NULL`. A storage type of `NULL` will call the `NullGroupLoaderEvent` and will require the group to be set with the API).
 
 `flip` will rotate the group horizontally 180° and invert the its pitch. This is useful a group is modeled/animated backwards and you don't want to redo the animations and modeling.
@@ -40,17 +40,22 @@ Determine what group should be used by its group-tag as well as where its locate
 ### 4. Set your DEFAULT follow properties (Optional)
 
 The default properties are the properties that will applied to every part within a group. 
-![image](https://github.com/user-attachments/assets/36e171e0-d6fd-461b-9387-5e93db391fe3)
+![image](https://github.com/user-attachments/assets/50aca946-1ab4-4930-8a27-be70d62eebfa)
 
-`entityFollowType` determines how the group will respect an entity's looking direction. 
+`entityFollowType` - determines how the group will respect an entity's looking direction. 
 
-`deathDespawnDelay` determines how long (in ticks) until this group should be despawned after an entity dies. Setting this value to -1 will disable despawning of the group. 
+`deathDespawnDelay` - determines how long (in ticks) until this group should be despawned after an entity dies. Setting this value to -1 will disable despawning of the group. 
 
-`teleportDuration` determines the smoothness of rotation when respecting an entity's looking direction. 
+`teleportDuration` - determines the smoothness of rotation when respecting an entity's looking direction. 
 
-`pivotInteractions` determines whether interaction entities should be pivoted around the entity, while respecting an entity's looking direction
+`pivotInteractions` - determines whether interaction entities should be pivoted horizontally around the entity, while respecting an entity's yaw
 
-`stateFilter` determines when this follow property should apply to a group. List the states you wish to filter in `states`, and determines if the states should blacklisted. 
+`pivotDisplays (v2.6.3+)` - determines if an additional vertical pivot should be applied to display entities, while respecting an entity's pitch
+> `yOffsetPercentage` - The Y (up/down) local translation offset multiplier
+
+> `zOffsetPercentage` - The Z (forward/back) local translation offset multiplier
+
+`stateFilter` - determines when this follow property should apply to a group. List the states you wish to filter in `states`, and determines if the states should blacklisted. 
 
 `blacklist`
   - If the states **ARE (true)** blacklist, the group will **NOT** use the follow property when any one of the listed states are the active state. 
@@ -61,9 +66,9 @@ The default properties are the properties that will applied to every part within
 Part follow properties use the same logic as default follow properties, but instead apply to parts with the given part tags.
 ![image](https://github.com/user-attachments/assets/994482fa-b23d-4e0f-a125-a95624a2ace9)
 
-`headProperty` is simply just an identifier for this part follow property. This identifier can be given any name, but should be unique
+`headProperty` - is simply just an identifier for this part follow property. This identifier can be given any name, but should be unique
 
-`partTags` determines the parts that will respect the part follow property
+`partTags` - determines the parts that will respect the part follow property
 
 `stateFilter` works the same as in the `defaultFollowProperties`, but if a state disables the property, parts in the part follow property will fallback to the default follow properties
 
@@ -77,22 +82,22 @@ This is what most animation states will look like.
 
 ![image](https://github.com/user-attachments/assets/e5aaf362-a74f-452b-ab8c-101a51c01866)
 
-`animation` should be set to the tag of the animation that will play when this state is triggered
+`animation` - should be set to the tag of the animation that will play when this state is triggered
 
-`storage` determines where the animation is located (`LOCAL, MYSQL, MONGODB, or NULL`. A storage type of `NULL` will call the `NullAnimationLoaderEvent` and will require the group to be set with the API).
+`storage` - determines where the animation is located (`LOCAL, MYSQL, MONGODB, or NULL`. A storage type of `NULL` will call the `NullAnimationLoaderEvent` and will require the group to be set with the API).
 
-`animationType` determines how the animation should be played (`LINEAR` or `LOOP`)
+`animationType` - determines how the animation should be played (`LINEAR` or `LOOP`)
 
-`lockTransition` determines whether the state prevents switching to another state before its animation completes. If the animationType is set to `LOOP` and `lockTransition` is enabled, the state will not change without API or MythicMobs intervention.
+`lockTransition` - determines whether the state prevents switching to another state before its animation completes. If the animationType is set to `LOOP` and `lockTransition` is enabled, the state will not change without API or MythicMobs intervention.
 
 <br><br>
 **The MELEE state however, has additional parameters.**
 
 ![image](https://github.com/user-attachments/assets/65441d04-bedc-488b-8e38-0393ad4efad7)
 
-`damageDelay` determines how much time in ticks should pass until the damage is applied
+`damageDelay` - determines how much time in ticks should pass until the damage is applied
 
-`maxRange` determines how close the damage victim has to be to receive the damage. This does nothing if `damageDelay` is 0
+`maxRange` - determines how close the damage victim has to be to receive the damage. This does nothing if `damageDelay` is 0
 
 
 #### 6.2: MythicMobs States w/ Skills (Custom Mechanics)
