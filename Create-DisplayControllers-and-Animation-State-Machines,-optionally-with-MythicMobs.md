@@ -64,7 +64,7 @@ The default properties are the properties that will applied to every part within
 
 ### 5. Set your PART follow properties (Optional)
 Part follow properties use the same logic as default follow properties, but instead apply to parts with the given part tags.
-![image](https://github.com/user-attachments/assets/994482fa-b23d-4e0f-a125-a95624a2ace9)
+![image](https://github.com/user-attachments/assets/7bd27e2e-f317-4ffb-becf-844e37c116b4)
 
 `headProperty` - is simply just an identifier for this part follow property. This identifier can be given any name, but should be unique
 
