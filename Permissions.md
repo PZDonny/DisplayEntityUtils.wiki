@@ -46,8 +46,10 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis group setspawnanim → deu.group.spawnanim
 - /mdis group unsetspawnanim → deu.group.spawnanim
 - /mdis group togglepersist → deu.group.persist
+- /mdis group togglepersistoverride → deu.group.persist
 - /mdis group ride → deu.group.ride
 - /mdis group dismount → deu.group.dismount
+- /mdis group viewrange → deu.group.viewrange
 
 ## Part Commands
 - /mdis parts cycle → deu.parts.cycle
@@ -70,6 +72,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis parts translate → deu.parts.translate
 - /mdis parts seeduuid → deu.parts.seed
 - /mdis parts setblock → deu.parts.setblock
+- /mdis parts viewrange → deu.parts.viewrange
 
 ## Item Display Commands
 - /mdis item set → deu.text.setitem
@@ -108,6 +111,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis anim frameinfo → deu.anim.info
   - `To remove particles from an animation → deu.anim.removeparticle`
 - /mdis anim usefilter → deu.anim.usefilter
+- /mdis anim unfilter → deu.anim.unfilter
 - /mdis anim addframe → deu.anim.addframe
 - /mdis anim addframeafter → deu.anim.addframe
 - /mdis anim removeframe → deu.anim.removeframe
@@ -121,6 +125,7 @@ This plugin has **PLENTY** of permissions and they are all listed below.
 - /mdis anim cancelparticles → deu.anim.info
 - /mdis anim reverse →  deu.anim.reverse
 - /mdis anim togglescalerespect → deu.anim.scale
+- /mdis anim toggledatachanges → deu.anim.datachanges
 - /mdis anim settag → deu.anim.settag
 - /mdis anim setframetag → deu.anim.setframetag
 - /mdis anim play → deu.anim.play
