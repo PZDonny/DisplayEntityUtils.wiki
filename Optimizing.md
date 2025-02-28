@@ -47,7 +47,7 @@ The animations are initially retrieved from their storage location, then kept in
 <hr>
 <br>
 
-# 2. `entity-tracking-range` (Server (and potentially FPS) performance)
+# 2. `entity-tracking-range` (FPS (and possibly Server) performance)
 
 Consider decreasing the `entity-tracking-range` value in your server's `spigot.yml` file. This may be beneficial for performance if the number of individual display entities exceeds several thousands.
 
