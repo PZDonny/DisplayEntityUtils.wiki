@@ -1,133 +1,163 @@
-This plugin has **PLENTY** of permissions and they are all listed below.
+### <u>Main Plugin Commands</u>
+<details>
+<summary>/mdis ...</summary>
 
-**TIP: If you want to quickly find a permission, use "CTRL + F" then type the command you are looking for**
-<hr>
+- help → `deu.help`
+- reload → `deu.reload`
+- listgroups → `deu.list`
+- listanims → `deu.list`
+</details>
 
-## Main Plugin Commands
 
-- /mdis help → deu.help
-- /mdis reload → deu.reload
+### <u>BDEngine Commands</u>
+<details>
+<summary>/mdis bdengine ...</summary>
 
-## Listing Commands
-- /mdis listgroups → deu.list
-- /mdis listanims → deu.list
+- convertanim → `deu.bdengine.convertanim`
+- convertanimleg → `deu.bdengine.convertanim`
+- importmodel → `deu.bdengine.spawnmodel`
+</details>
 
-## BDEngine Commands
-- /mdis bdengine convertanim → deu.bdengine.convertanim
-- /mdis bdengine convertanimleg → deu.bdengine.convertanim
-- /mdis bdengine importmodel → deu.bdengine.spawnmodel
 
-## Group Commands
-- /mdis group info → deu.group.info
-- /mdis group spawn → deu.group.spawn
-- /mdis group despawn → deu.group.despawn
-- /mdis group save → deu.group.save
-- /mdis group delete → deu.group.delete
-- /mdis group selectnearest → deu.group.select
-- /mdis group deselect → deu.group.deselect
-- /mdis group settag → deu.group.settag
-- /mdis group yaw → deu.group.transform
-- /mdis group pitch → deu.group.transform
-- /mdis group scale → deu.group.transform
-- /mdis group brightness → deu.group.brightness
-- /mdis group movehere → deu.group.transform
-- /mdis group move → deu.group.transform
-- /mdis group translate → deu.group.transform
-- /mdis group ungroupinteractions → deu.group.ungroupi
-- /mdis group merge → deu.group.merge
-- /mdis group addtarget → deu.group.addtarget
-- /mdis group clone → deu.group.clone
-- /mdis group clonehere → deu.group.clone
-- /mdis group glow → deu.group.glow
-- /mdis group unglow → deu.group.glow
-- /mdis group glowcolor → deu.group.glow.set
-- /mdis group billboard → deu.group.billboard
-- /mdis group copypose → deu.group.copy
-- /mdis group setspawnanim → deu.group.spawnanim
-- /mdis group unsetspawnanim → deu.group.spawnanim
-- /mdis group togglepersist → deu.group.persist
-- /mdis group togglepersistoverride → deu.group.persist
-- /mdis group ride → deu.group.ride
-- /mdis group dismount → deu.group.dismount
-- /mdis group viewrange → deu.group.viewrange
+### <u>Group Commands</u>
+<details>
+<summary>/mdis group ...</summary>
 
-## Part Commands
-- /mdis parts cycle → deu.parts.cycle
-- /mdis parts filtertags → deu.parts.select
-- /mdis parts filtertypes → deu.parts.select
-- /mdis parts filterblocks → deu.parts.select
-- /mdis parts filteritems → deu.parts.select
-- /mdis parts refresh → deu.parts.select
-- /mdis parts reset → deu.parts.select
-- /mdis parts adapttags → deu.parts.tag
-- /mdis parts addtag → deu.parts.tag
-- /mdis parts removetag → deu.parts.tag
-- /mdis parts listtags → deu.parts.tag.list
-- /mdis parts remove → deu.parts.remove
-- /mdis parts glow → deu.parts.glow
-- /mdis parts unglow → deu.parts.glow
-- /mdis parts glowcolor → deu.parts.parts.glow.set
-- /mdis parts billboard → deu.parts.billboard
-- /mdis parts brightness → deu.parts.brightness
-- /mdis parts translate → deu.parts.translate
-- /mdis parts seeduuid → deu.parts.seed
-- /mdis parts setblock → deu.parts.setblock
-- /mdis parts viewrange → deu.parts.viewrange
+- info → `deu.group.info`
+- spawn → `deu.group.spawn`
+- despawn → `deu.group.despawn`
+- save → `deu.group.save`
+- delete → `deu.group.delete`
+- selectnearest → deu.group.select
+- deselect → `deu.group.deselect`
+- settag → `deu.group.settag`
+- yaw → `deu.group.transform`
+- pitch → `deu.group.transform`
+- scale → `deu.group.transform`
+- brightness → `deu.group.brightness`
+- movehere → `deu.group.transform`
+- move → `deu.group.transform`
+- translate → `deu.group.transform`
+- ungroupinteractions → `deu.group.ungroupi`
+- merge → `deu.group.merge`
+- addtarget → `deu.group.addtarget`
+- clone → `deu.group.clone`
+- clonehere → `deu.group.clone`
+- glow → `deu.group.glow`
+- unglow → `deu.group.glow`
+- glowcolor → `deu.group.glow.set`
+- billboard → `deu.group.billboard`
+- copypose → `deu.group.copy`
+- setspawnanim → `deu.group.spawnanim`
+- unsetspawnanim → `deu.group.spawnanim`
+- togglepersist → `deu.group.persist`
+- togglepersistoverride →`deu.group.persist`
+- ride → `deu.group.ride`
+- dismount → `deu.group.dismount`
+- viewrange → `deu.group.viewrange`
+</details>
 
-## Item Display Commands
-- /mdis item set → deu.text.setitem
-- /mdis item transform → deu.text.transform
-- /mdis item toggleglint → deu.item.glint
 
-## Text Display Commands
-- /mdis text set → deu.text.set
-- /mdis text setfont → deu.text.font
-- /mdis text shadow → deu.text.shadow
-- /mdis text seethrough → deu.text.seethrough
-- /mdis text align → deu.text.align
-- /mdis text linewidth → deu.text.linewidth
-- /mdis text opacity → deu.text.opacity
-- /mdis text background → deu.text.background
+### <u>Part Commands</u>
+<details>
+<summary>/mdis parts ...</summary>
 
-## Interaction Entity Commands
-- /mdus interaction spawn → deu.interaction.spawn
-- /mdus interaction spawnhere → deu.interaction.spawn
-- /mdis interaction info → deu.interaction.info
-- /mdis interaction addcmd → deu.interaction.addcmd
-- /mdis interaction listcmd → deu.interaction.listcmd
+- cycle → `deu.parts.cycle`
+- filtertags → `deu.parts.select`
+- filtertypes → `deu.parts.select`
+- filterblocks → `deu.parts.select`
+- filteritems → `deu.parts.select`
+- refresh → `deu.parts.select`
+- reset → `deu.parts.select`
+- adapttags → `deu.parts.tag`
+- addtag → `deu.parts.tag`
+- removetag → `deu.parts.tag`
+- listtags → `deu.parts.tag.list`
+- remove → `deu.parts.remove`
+- glow → `deu.parts.glow`
+- unglow → `deu.parts.glow`
+- glowcolor → `deu.parts.parts.glow.set`
+- billboard → `deu.parts.billboard`
+- brightness → `deu.parts.brightness`
+- translate → `deu.parts.translate`
+- seeduuids → `deu.parts.seed`
+- setblock → `deu.parts.setblock`
+- viewrange → `deu.parts.viewrange`
+</details>
+
+### <u>Item Display Commands</u>
+<details>
+<summary>/mdis item ...</summary>
+
+- set → `deu.item.setitem`
+- transform → `deu.item.transform`
+- toggleglint → `deu.item.glint`
+</details>
+
+
+### <u>Text Display Commands</u>
+<details>
+<summary>/mdis text ...</summary>
+
+- set → `deu.text.set`
+- setfont → `deu.text.font`
+- shadow → `deu.text.shadow`
+- seethrough → `deu.text.seethrough`
+- align → `deu.text.align`
+- linewidth → `deu.text.linewidth`
+- opacity → `deu.text.opacity`
+- background → `deu.text.background`
+</details>
+
+
+### <u>Interaction Entity Commands</u>
+<details>
+<summary>/mdis interaction ...</summary>
+
+- spawn → `deu.interaction.spawn`
+- spawnhere → `deu.interaction.spawn`
+- info → `deu.interaction.info`
+- addcmd → `deu.interaction.addcmd`
+- listcmd → `deu.interaction.listcmd`
   - `To remove listed commands → deu.interaction.removecmd`
-- /mdis interaction height → deu.interaction.dim
-- /mdis interaction width → deu.interaction.dim
-- /mdis interaction scale → deu.interaction.dim
-- /mdis interaction responsive → deu.interaction.responsive
-- /mdis interaction pivot → deu.interaction.pivot
-- /mdis interaction pivotselection → deu.interaction.pivot
+- height → `deu.interaction.dim`
+- width → `deu.interaction.dim`
+- scale → `deu.interaction.dim`
+- responsive → `deu.interaction.responsive`
+- pivot → `deu.interaction.pivot`
+- pivotselection → `deu.interaction.pivot`
+</details>
 
-## Animation Commands
-- /mdis anim new → deu.anim.new
-- /mdis anim save → deu.anim.save
-- /mdis anim delete → deu.anim.delete
-- /mdis anim info → deu.anim.info
-- /mdis anim frameinfo → deu.anim.info
+### <u>Animation Commands</u>
+<details>
+<summary>/mdis anim ...</summary>
+
+- new → `deu.anim.new`
+- save → `deu.anim.save`
+- delete → `deu.anim.delete`
+- info → `deu.anim.info`
+- frameinfo → `deu.anim.info`
   - `To remove particles from an animation → deu.anim.removeparticle`
-- /mdis anim usefilter → deu.anim.usefilter
-- /mdis anim unfilter → deu.anim.unfilter
-- /mdis anim addframe → deu.anim.addframe
-- /mdis anim addframeafter → deu.anim.addframe
-- /mdis anim removeframe → deu.anim.removeframe
-- /mdis anim overwriteframe → deu.anim.overwriteframe
-- /mdis anim editframe → deu.anim.editframe
-- /mdis anim editallframes → deu.anim.editframe
-- /mdis anim showframe → deu.anim.showframe
-- /mdis anim addsound → deu.anim.addsound
-- /mdis anim removesound → deu.anim.removesound
-- /mdis anim addparticle → deu.anim.addparticle
-- /mdis anim cancelparticles → deu.anim.info
-- /mdis anim reverse →  deu.anim.reverse
-- /mdis anim togglescalerespect → deu.anim.scale
-- /mdis anim toggledatachanges → deu.anim.datachanges
-- /mdis anim settag → deu.anim.settag
-- /mdis anim setframetag → deu.anim.setframetag
-- /mdis anim play → deu.anim.play
-- /mdis anim stop → deu.anim.stop
-- /mdis anim select → deu.anim.select
+- usefilter → `deu.anim.usefilter`
+- unfilter → `deu.anim.unfilter`
+- addframe → `deu.anim.addframe`
+- addframeafter → `deu.anim.addframe`
+- removeframe → `deu.anim.removeframe`
+- overwriteframe → `deu.anim.overwriteframe`
+- editframe → `deu.anim.editframe`
+- editallframes → `deu.anim.editframe`
+- showframe → `deu.anim.showframe`
+- addsound → `deu.anim.addsound`
+- removesound → `deu.anim.removesound`
+- addparticle → `deu.anim.addparticle`
+- cancelparticles → `deu.anim.info`
+- reverse →  `deu.anim.reverse`
+- togglescalerespect → `deu.anim.scale`
+- toggledatachanges → `deu.anim.datachanges`
+- settag → `deu.anim.settag`
+- setframetag → `deu.anim.setframetag`
+- play → `deu.anim.play`
+- stop → `deu.anim.stop`
+- select → `deu.anim.select`
+</details>
+
