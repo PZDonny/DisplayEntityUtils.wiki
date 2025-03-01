@@ -1,4 +1,4 @@
-### **DisplayEntityUtils** can animate SpawnedDisplayEntityGroups! You can easily create animations with [BDEngine](https://block-display.com) and convert them to a usable format for the plugin.
+### **DisplayEntityUtils** can animate Models/Groups! You can easily create animations with [BDEngine](https://block-display.com) and convert them to a usable format for the plugin.
 
 <br>
 
