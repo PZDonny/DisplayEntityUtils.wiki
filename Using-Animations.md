@@ -3,10 +3,10 @@
 <br>
 
 **This animation guide has two sections:**
-- **Animation Conversion from BDEngine**
+- **Converting BDEngine Animation Datapacks**
 - **Using Animations**
 
-# <u>Animation Conversion from BDEngine</u>
+# <u>Converting BDEngine Animation Datapacks</u>
 
 #### Converting animations created from [BDEngine](https://block-display.com) is very simple! Animations can be converted into both a model and animation that can be used by this plugin.
 
