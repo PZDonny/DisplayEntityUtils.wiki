@@ -4,8 +4,9 @@
 
 * [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
+* [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
+
 * General Help / Examples
-  * [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
   * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
 
