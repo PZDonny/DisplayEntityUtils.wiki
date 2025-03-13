@@ -16,13 +16,11 @@
 
   * [Selecting Parts and Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
 
-  * [Using Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
+  * [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
 
   * [Using Animations and/or Converting from BDEngine](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
 
-  * [Using Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
-
-  * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
+  * [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
 
   * [Using Skript Syntax](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax)
 
@@ -34,6 +32,11 @@
   * [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
   * [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
 
-  * [Using DisplayAnimatorStateMachines (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
+  
 
   * [Utilizing DisplayUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/Utilizing-DisplayUtils)
+
+* Old Help / Examples
+  * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
+
+  * [Using DisplayAnimatorStateMachines (v2.5.7 or lower | API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
