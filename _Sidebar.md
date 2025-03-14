@@ -6,6 +6,8 @@
 
 * [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
+* [Plugin Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/config.yml)
+
 * General Help / Examples
 
   * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
