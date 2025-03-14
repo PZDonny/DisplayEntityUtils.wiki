@@ -1,4 +1,4 @@
-## DisplayEntityUtils Wiki
+# DisplayEntityUtils Wiki
 
 * [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
 
@@ -8,7 +8,7 @@
 
 * [Plugin Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/config.yml)
 
-* General Help / Examples
+## General Help / Examples
 
   * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
 
@@ -28,7 +28,7 @@
 
   * [Using Skript Syntax](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax)
 
-* API Help / Examples
+## API Help / Examples
   * [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
 
   * [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
@@ -41,7 +41,7 @@
 
   * [Utilizing DisplayUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/Utilizing-DisplayUtils)
 
-* Old Help / Examples
+## Old Help / Examples
   * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
   * [Using DisplayAnimatorStateMachines (v2.5.7 or lower | API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
