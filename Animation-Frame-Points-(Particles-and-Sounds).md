@@ -49,7 +49,9 @@
 - Run the command `/mdis anim addsound <sound> <volume> <pitch> <delay-in-ticks>`
   - > `delay-in-ticks` is how long until the sounds should played after the animation frame begins
 
-## <u>6. Playing Effects and Deleting Points</u>
+## <u>6. Saving, Playing Effects and Deleting Points</u>
+- The animation must be saved after adding all desired effect, or all additions/changes made will be lost.
+  - > Save animation: `/mdis anim save <storage-location>`
 - To play the effects added to your point, simply right click it
   - > A point does not need to be selected (left clicked) to play its effects
   - > The effects will also play when the animation is played
