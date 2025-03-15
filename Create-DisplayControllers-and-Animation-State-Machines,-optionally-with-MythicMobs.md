@@ -8,36 +8,35 @@ With **DisplayControllers** you can create an association with entities and your
 
 
 ## ❗ Before starting ❗
-- Before editing your controller file, you must first copy the `examplecontroller.ynk` file found in the plugin's `displaycontrollers` folder and rename it to your liking.
+- Before editing your controller file, you must first copy the `examplecontroller.yml` file found in the plugin's `displaycontrollers` folder and rename it to your liking.
 
-<br>
-
-## Personalizing your controller
-### 1. Give your controller an ID. 
+## <u>1. Give your controller an ID</u>
 Every controller you create should have its own unique ID.
 > This controller's ID is `example`
 
 ![image](https://github.com/user-attachments/assets/fdb78112-e178-47e6-990a-1cbe367ec273)
 <hr>
 
-### 2. Set the MythicMobs that should utilize this DisplayController (Optional)
+## <u>2. Set the MythicMobs that should utilize this DisplayController (Optional)</u>
 
 ![image](https://github.com/user-attachments/assets/196c7f33-3cd7-44e8-88d4-7578cb72b307)
 
 - *If you do not want MythicMobs to use this controller, and instead want to manualy set which mobs use it, set `mythicMobs` to [] and use the controller internally with the API.*
 <hr>
 
-### 3. Set your group properties (OPTIONAL if using API or Skript)
+## <u>3. Set your group properties (OPTIONAL if using API or Skript)</u>
 Determine what group should be used by its group-tag as well as where its located (`LOCAL, MYSQL, MONGODB, or NULL`. A storage type of `NULL` will call the `NullGroupLoaderEvent` and will require the group to be set with the API).
 
-`flip` will rotate the group horizontally 180° and invert the its pitch. This is useful a group is modeled/animated backwards and you don't want to redo the animations and modeling.
+`flip` - rotate the group horizontally 180° and invert the its pitch. This is useful a group is modeled/animated backwards and you don't want to redo the animations and modeling.
 
-`verticalOffset` sets the vertical offset a group should have, from the entity's passenger position. Since the group is riding the entity, this allows for the group to be offset from that location, in its desired position.
+`verticalOffset` - the vertical offset a group should have, from the entity's passenger position. Since the group is riding the entity, this allows for the group to be offset from that location, in its desired position.
 
-![image](https://github.com/user-attachments/assets/99121c91-2213-49b0-9933-435782ca12f3)
+`visibleByDefault` - determine if a group should be visible by default when spawned for a MythicMob
+
+![image](https://github.com/user-attachments/assets/9a34dd7b-c7b7-48b7-bdcc-52dc6065717f)
 <hr>
 
-### 4. Set your DEFAULT follow properties (Optional)
+## <u>4. Set your DEFAULT follow properties (Optional)</u>
 
 The default properties are the properties that will applied to every part within a group. 
 ![image](https://github.com/user-attachments/assets/50aca946-1ab4-4930-8a27-be70d62eebfa)
@@ -62,7 +61,7 @@ The default properties are the properties that will applied to every part within
   - If the states **ARE NOT (false)** blacklist, the group will use the follow property when the any one of the listed states are the active state.
 <hr>
 
-### 5. Set your PART follow properties (Optional)
+## <u>5. Set your PART follow properties (Optional)</u>
 Part follow properties use the same logic as default follow properties, but instead apply to parts with the given part tags.
 ![image](https://github.com/user-attachments/assets/7bd27e2e-f317-4ffb-becf-844e37c116b4)
 
@@ -74,7 +73,7 @@ Part follow properties use the same logic as default follow properties, but inst
 
 <hr>
 
-### 6. Setting Animation States With and Without MythicMobs (Optional)
+## <u>6. Setting Animation States With and Without MythicMobs (Optional)</u>
 
 #### 6.1: Config States
 
@@ -111,9 +110,17 @@ Skills:
   # By default, all animations played through this mechanic have `lockTransition` enabled by default, as well as override the `lockTransition` set by other states, playing regardless.
   - deuanimate{id=controller-id;anim=animation-tag;t=animation-type;s=storage-location} @self
 
-  # Switch to a different animation state by its id when this skill is triggered
+  # Switch to a different animation state by its id when this skill is triggered (v2.6.1+)
   - deustate{id=controller-id;newState="state-id} @self
 
-  # Stop an animation / Unset the current animation state
+  # Stop an animation / Unset the current animation state (v2.6.1+)
   - deustop @self
+
+  # Hide the group/model attached to a MythicMob from a player (v2.7.3+)
+  # (Any type of player targeter can be used, this just uses @PIR for this example)
+  - deuhide @PIR{r=12}
+
+  # Reveal the group/model attached to a MythicMob to a player (v2.7.3+)
+  # (Any type of player targeter can be used, this just uses @PIR for this example)
+  - deushow @PIR{r=12}
 ```
