@@ -152,6 +152,7 @@
 - addparticle → `deu.anim.addparticle`
 - addpoint → `deu.anim.addpoint`
 - copypoint → `deu.anim.copypoint`
+- movepoint → `deu.anim.movepoint`
 - cancelpoints → `deu.anim.info`
 - reverse →  `deu.anim.reverse`
 - togglescalerespect → `deu.anim.scale`
