@@ -52,8 +52,11 @@ set block filter of {_selection} with stone
 #Filter parts by item (Applies to Item Displays in selection)
 set item filter of {_selection} without stick and iron sword #Keeps all item displays, except ones showing sticks and iron swords
 
-#Filter parts by their type
-SYNTAX COMING SOON
+#Filter parts by their type (inclusive)
+set part type filter of {_selection} to parttype_text_display
+
+#Filter parts by their type (exclusive)
+set type filter of {_selection} to exclude parttype_block_display and parttype_item_display
 
 #Update selected parts in the selection if parts are manually removed/added from a spawned group
 refresh {_selection}
