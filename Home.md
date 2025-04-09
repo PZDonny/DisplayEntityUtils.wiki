@@ -5,7 +5,7 @@
 ## ❗ IMPORTANT ❗
 > _Bug fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work. Rolling back to an older plugin version, after using a newer one may results in errors._
 
-## Learning Commands
+## Getting Started
 - **Start [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)**
 - Run `/mdis` in-game to get a description for every command
 - Command permissions can be found [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
