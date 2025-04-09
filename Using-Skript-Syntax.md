@@ -1,15 +1,13 @@
-As of version **2.6.2** of DisplayEntityUtils, Skript Syntax can be used to use the plugin more efficiently through code.
-> **Skript** Version 2.10.0 or higher is required
+> ### ✔ v2.6.2+ of DisplayEntityUtils provides Skript Syntax
 
-<br>
-Assuming you're familiar with the plugin now and have read through other wiki pages, this page will include short examples of how the Skript syntax works and looks.
+> ### ❗ **Skript** Version 2.10.0 or higher is required
 
-### Skript Documentation for ALL Syntax
+> ### 📜 It is recommended to read through other wiki pages before exploring this page
 
-[![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=DisplayEntityUtils)
-<hr>
+> ### Skript Documentation for ALL Syntax
+> [![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=DisplayEntityUtils)
 
-# Below contains just SOME of the Skript syntax
+# Examples for SOME of the Skript syntax
 
 ## Getting/Spawning Groups (Models)
 ```yaml
