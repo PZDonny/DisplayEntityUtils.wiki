@@ -1,5 +1,5 @@
 ### ❗ DISCLAIMER ❗
-**Abuse of importing models from BDEngine's Model Catalog may lead to your requests being rate-limited or you potentially blacklisted from requesting in the future**
+**Abuse of importing models from BDEngine's Model Catalog may lead to your requests being rate-limited or a potential blacklist from your requests in the future**
 
 ## Ready your model
 - Before you spawn your model, you need to know which one you want to use from BDPlace (BDEngine's Catalog) and how to spawn it in.
