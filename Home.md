@@ -1,10 +1,12 @@
 # DisplayEntityUtils
-**DisplayEntityUtils** is a Paper 1.21+ Plugin made with the intent to be paired with models/animations created from [BDEngine](https://block-display.com). This wiki should help you get started with using this plugin and it's API.
+**DisplayEntityUtils** is a Paper 1.21+ Plugin made with the intent to mane manipulating display entities easier, especially when paired with models/animations created from [BDEngine](https://block-display.com). This wiki should help you get started with using this plugin and it's API.
+
 
 ## ❗ IMPORTANT ❗
 > _Bug fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work. Rolling back to an older plugin version, after using a newer one may results in errors._
 
 ## Learning Commands
+- **Start [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)**
 - Run `/mdis` in-game to get a description for every command
 - Command permissions can be found [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
