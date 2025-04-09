@@ -1,5 +1,3 @@
-With **DisplayEntityUtils** you can easily manipulate Interaction entities with your model/group
-
 ## Create an Interaction Entity for a Group/Model
 ##### *Make sure that your group/model has been selected*
 To create an Interaction Entity for your selected group, you can run the command `/mdis interaction spawn <height> <width>`
