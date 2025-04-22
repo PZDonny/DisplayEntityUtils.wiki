@@ -40,7 +40,7 @@ SpawnedDisplayEntityGroup group = result.group();
 boolean wasAlreadyLoaded = result.alreadyLoaded();
 ```
 
-## Unregister a SpawnedDisplayEntityGroup
+## Despawn/Unregister a SpawnedDisplayEntityGroup
 ```java
 //Unregister a SpawnedDisplayEntityGroup and despawn, forcing chunk loading to ensure entity removal
 spawnedGroup.unregister(true, true);
