@@ -14,13 +14,12 @@ DisplayEntityGroup groupFromStorage = DisplayGroupManager.getGroup(LoadMethod.LO
 DisplayEntityGroup groupFromResources = DisplayGroupManager.getGroup(MyPlugin.getInstance(), "groupTag")
 ```
 
-## Spawning DisplayEntityGroups (Get a SpawnedDisplayEntityGroup / Model loaded in game world)
+## Spawning DisplayEntityGroups (Load a DisplayEntityGroup / Model in the game world)
 ```java
 //After getting your saved DisplayEntityGroup spawn it at a specified location (respects location direction)
 SpawnedDisplayEntityGroup spawnedGroup = savedGroup.spawn(Location, GroupSpawnedEvent.SpawnReason.CUSTOM);
 
-//Now the SpawnedDisplayEntityGroup can be used for animations, used as entity equipment, 
-//or in whatever way you see fit
+//Now the SpawnedDisplayEntityGroup can be used for animations, used as entity equipment, etc.
 
 //Spawn a Group with GroupSpawnSettings to apply properties to a group before it is spawned
 GroupSpawnSettings settings = new GroupSpawnSettings();
@@ -28,6 +27,7 @@ settings.setTeleportationDuration(2)
             .hideInteractions(true);
 SpawnedDisplayEntityGroup spawnedGroup = savedGroup.spawn(Location, GroupSpawnedEvent.SpawnReason.CUSTOM, settings);
 ```
+
 ## Get a spawned SpawnedDisplayEntityGroup near a location
 ```java
 //Get a GroupResult containing the nearest SpawnedDisplayEntityGroup within 7 blocks of location
