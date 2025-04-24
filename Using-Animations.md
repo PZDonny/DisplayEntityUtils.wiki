@@ -1,10 +1,4 @@
-### **DisplayEntityUtils** can animate Models/Groups! You can easily create animations with [BDEngine](https://block-display.com) and convert them to a usable format for the plugin.
-
-<br>
-
-**This animation guide has two sections:**
-- **Converting BDEngine Animation Datapacks**
-- **Using Animations**
+### **DisplayEntityUtils** can animate Display Entity Models/Groups! You can easily create animations with [BDEngine](https://block-display.com) and convert them to a usable format for the plugin.
 
 # <u>Converting BDEngine Animation Datapacks</u>
 
@@ -38,23 +32,26 @@
 
 Below are a few primary animation commands that will commonly be used
 
-#### View Animation Commands (By Page): 
+### View Animation Commands (By Page): 
 - `/mdis anim help [page-number]`
 
-#### Select Group (Sometimes necessary depending on the command): 
+### Select Group (Sometimes necessary depending on the command): 
 - `/mdis group spawn <group-tag> local`
 
-#### Select Animation: 
+### Select Animation: 
 - `/mdis anim select <animation-tag> local`
 
-#### Animation Information: 
+### Save Animation (Required to apply changes to animations):
+- `/mdis anim save <storage-location>`
+
+### Animation Information: 
 - `/mdis anim info`
 
-#### Play Animation (Optional Looping):
+### Play Animation (Optional Looping):
 - `/mdis anim play [-loop]`
 
-#### Stop Animation: 
+### Stop Animation: 
 - `/mdis anim stop`
 
-#### Toggle Scale Respect (Respect Group's Scale Multiplier): 
+### Toggle Scale Respect (Respect Group's Scale Multiplier): 
 - `/mdis anim togglescalerespect`
