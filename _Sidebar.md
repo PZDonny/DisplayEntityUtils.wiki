@@ -22,7 +22,7 @@
 
   * [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
 
-  * [Animations and Conversion from BDEngine](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
+  * [Using Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
 
   * [Animation Frame Points (Particles/Sounds)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points-(Particles-and-Sounds))
 
