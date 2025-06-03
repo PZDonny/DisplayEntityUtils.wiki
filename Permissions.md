@@ -62,6 +62,7 @@
 <details>
 <summary>/mdis parts ...</summary>
 
+- info → `deu.parts.info`
 - cycle → `deu.parts.cycle`
 - filtertags → `deu.parts.select`
 - filtertypes → `deu.parts.select`
@@ -137,7 +138,7 @@
 - delete → `deu.anim.delete`
 - info → `deu.anim.info`
 - frameinfo → `deu.anim.info`
-  - `To remove particles from an animation → deu.anim.removeparticle`
+  - `To remove frame points from an animation → deu.anim.removepoint`
 - usefilter → `deu.anim.usefilter`
 - unfilter → `deu.anim.unfilter`
 - addframe → `deu.anim.addframe`
@@ -153,6 +154,8 @@
 - addpoint → `deu.anim.addpoint`
 - copypoint → `deu.anim.copypoint`
 - movepoint → `deu.anim.movepoint`
+- drawpos → `deu.anim.drawpoints`
+- drawpoints → `deu.anim.drawpoints`
 - cancelpoints → `deu.anim.info`
 - reverse →  `deu.anim.reverse`
 - togglescalerespect → `deu.anim.scale`
