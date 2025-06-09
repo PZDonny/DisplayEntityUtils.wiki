@@ -100,9 +100,9 @@ deu set {_spawned}'s billboard to vertical
 deu set {_spawned}'s billboard to center for parts with tag "pivotpart" #Applies to spawned groups and selections
 
 #Change Direction (Pitch/Yaw)
-set {_spawned}'s pitch to -90
-set {_spawned}'s yaw to 35
-set {_spawned}'s yaw to 35 with interaction pivot #Applies to spawned groups and selections or Interaction spawned parts
+deu set {_spawned}'s pitch to -90
+deu set {_spawned}'s yaw to 35
+deu set {_spawned}'s yaw to 35 with interaction pivot #Applies to spawned groups and selections or Interaction spawned parts
 
 #Show/Hide
 deu show {_spawned} to player
