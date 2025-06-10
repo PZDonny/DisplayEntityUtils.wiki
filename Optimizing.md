@@ -16,7 +16,7 @@ This option accepts one of three values:
 
 #### `LARGEST`
 - The Display Entity with the largest determined culling value will have its culling value applied to all other displays within a group. 
-- This is the safest option, but may create larger culling values than desired
+- This is a riskier option that can possibly create larger culling values than desired, but also may be a desired option if a group contains extremely small parts (entities)
 
 ![image](https://github.com/user-attachments/assets/b5060e47-63ad-464c-9e1e-0c915b8b5c35)
 
