@@ -148,6 +148,7 @@
 - editframe → `deu.anim.editframe`
 - editallframes → `deu.anim.editframe`
 - showframe → `deu.anim.showframe`
+- previewframe → `deu.anim.preview`
 - addsound → `deu.anim.addsound`
 - removesound → `deu.anim.removesound`
 - addparticle → `deu.anim.addparticle`
@@ -163,7 +164,9 @@
 - settag → `deu.anim.settag`
 - setframetag → `deu.anim.setframetag`
 - play → `deu.anim.play`
+- previewplay → `deu.anim.preview`
 - stop → `deu.anim.stop`
+- restore → `deu.anim.preview`
 - select → `deu.anim.select`
 </details>
 
