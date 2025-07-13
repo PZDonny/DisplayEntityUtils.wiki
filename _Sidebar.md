@@ -1,16 +1,23 @@
 # DisplayEntityUtils Wiki
 
-* [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
+<details open>
+  <summary><h2><u>Overview</u></h2></summary>
 
-* [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
+  * [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
 
-* [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
+  * [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
-* [Plugin Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/config.yml)
+  * [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
-* [Example Display Controller Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/examplecontroller.yml)
+  * [Plugin Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/config.yml)
 
-## General Help / Examples
+  * [Example Display Controller Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/examplecontroller.yml)
+</details>
+
+
+
+<details>
+ <summary><h3><u>General Help / Examples</u></h3></summary>
 
   * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
 
@@ -29,8 +36,11 @@
   * [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
 
   * [Using Skript Syntax](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax)
+</details>
 
-## API Help / Examples
+<details>
+  <summary><h3><u>API Help / Examples</u></h3></summary>
+
   * [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
 
   * [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
@@ -42,8 +52,12 @@
   * [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
 
   * [Utilizing DisplayUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/Utilizing-DisplayUtils)
+</details>
 
-## Old Help / Examples
+<details>
+  <summary><h3><u>Old Help / Examples</u></h3></summary>
+
   * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
   * [Using DisplayAnimatorStateMachines (v2.5.7 or lower | API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
+</details>
