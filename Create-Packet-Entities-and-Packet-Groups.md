@@ -13,7 +13,8 @@ PacketDisplayEntityPart part = container.createPart(PartType.BLOCK_DISPLAY, spaw
 part.showToPlayer(player, GroupSpawnedEvent.SpawnReason.CUSTOM);
 part.hideFromPlayer(player);
 
-//Entities can also be sent to players by using the method below, but the entity will not be internally tracked by DisplayEntityUtils
+//Entities can also be sent to players by using the method below, 
+//but the entity will not be internally tracked by DisplayEntityUtils
 //The same container can be used to hold the entity's data and to send data changes
 container.sendEntity(PartType.BLOCK_DISPLAY, player, spawnLocation);
 ```
