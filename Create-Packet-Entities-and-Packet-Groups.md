@@ -1,0 +1,58 @@
+## Creating a PacketDisplayEntityPart (Packet Display/Interaction Entity)
+```java
+//Building a 2.0 Scale Block Display Grass Block
+PacketAttributeContainer container = new PacketAttributeContainer(); //Used to hold/supply entity attributes and used to build entities
+container.setAttribute(DisplayAttributes.Transform.SCALE, new Vector3f(2f)) //Set scale to 2.0
+            .setAttribute(DisplayAttributes.BlockDisplay.BLOCK_STATE, BlockType.GRASS_BLOCK.createBlockData()) //Set Block Display's Block
+            .setAttribute(DisplayAttributes.BRIGHTNESS, new Display.Brightness(15, 15)) //Set the brightness
+
+//Create the part
+PacketDisplayEntityPart part = container.createPart(PartType.BLOCK_DISPLAY, spawnLocation);
+
+//Player Visibility
+part.showToPlayer(player, GroupSpawnedEvent.SpawnReason.CUSTOM);
+part.hideFromPlayer(player);
+
+//Entities can also be sent to players by using the method below, but the entity will not be internally tracked by DisplayEntityUtils
+//The same container can be used to hold the entity's data and to send data changes
+container.sendEntity(PartType.BLOCK_DISPLAY, player, spawnLocation);
+```
+
+## Interaction Entity Example
+```java
+PacketAttributeContainer container = new PacketAttributeContainer();
+container.setAttribute(DisplayAttributes.Interaction.WIDTH, 2f)
+            .setAttribute(DisplayAttributes.Interaction.HEIGHT, 5f)
+            .setAttribute(DisplayAttributes.Interaction.RESPONSIVE, true);
+
+PacketDisplayEntityPart interactionPart = container.createPart(PartType.INTERACTION, spawnLocation);
+```
+
+## Create a PacketDisplayEntityGroup
+```java
+//Create a packet based model that works similarly to a SpawnedDisplayEntityGroup, just with packet based parts
+DisplayEntityGroup savedGroup = yourMethodToGetADisplayEntityGroup();
+boolean playSpawnAnimation = false;
+PacketDisplayEntityGroup packetGroup = savedGroup.createPacketGroup(spawnLocation, playSpawnAnimation);
+
+//Player Visibility
+group.showToPlayer(player, GroupSpawnedEvent.SpawnReason.CUSTOM);
+group.hideFromPlayer(player);
+```
+
+## Sending entity data changes
+```java
+//Sending data changes from a part (Send to all viewers of part)
+part.setAttribute(DisplayAttributes.GLOWING, false); //Sets the glowing attribute of this part to false for all players who can see the part
+
+PacketAttributeContainer container = new PacketAttributeContainer();
+container.setAttribute(DisplayAttributes.GLOWING, false);
+
+//Send the attribute update to a specific player
+int entityId = part.getEntityId(); //The entityId can be the id of any entity that can have the given attribute(s) applied
+container.sendAttributes(player, entityId);
+
+//Set and send the given attribute at the same time
+container.setAndSendAttribute(DisplayAttributes.BILLBOARD, Display.Billboard.CENTER, entityId, player);
+
+```
