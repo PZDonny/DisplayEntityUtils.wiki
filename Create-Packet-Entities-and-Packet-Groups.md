@@ -1,7 +1,7 @@
 ## What is internal entity tracking?
 - Packet Entities can be internally (automatically) tracked by DisplayEntityUtils
 - Packet Entities are removed from the player's client when the player disconnects or changes worlds
-- Use the `#createPart` as shown below to use internal tracking, knowing if a player is tracking a packet entity
+- Use the `PacketAttributeContainer#createPart` as shown below to use internal tracking, 
 
 ## Creating a PacketDisplayEntityPart (Packet Display/Interaction Entity)
 ```java
