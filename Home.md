@@ -1,5 +1,5 @@
 # DisplayEntityUtils
-**DisplayEntityUtils** is a Paper 1.21+ Plugin made with the intent to mane manipulating display entities easier, especially when paired with models/animations created from [BDEngine](https://block-display.com). This wiki should help you get started with using this plugin and it's API.
+**DisplayEntityUtils** is a Paper 1.21+ Plugin made with the intent to make manipulating display entities easier, especially when paired with models/animations created from [BDEngine](https://block-display.com). This wiki should help you get started with using this plugin and it's API.
 
 
 ## ❗ IMPORTANT ❗
