@@ -116,7 +116,7 @@ set {_spawnedgroup}'s tag to "newTag"
 deu teleport {_spawnedgroup} to {_location}
 
 #Get Spawned Group's Location
-set {_location} to {_spawnedgroup}'s location
+set {_location} to {_spawnedgroup}'s true location
 
 ```
 
