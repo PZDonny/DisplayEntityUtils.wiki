@@ -49,9 +49,11 @@
 
   * [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
 
+  * [Create Packet Entities and Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-Packet-Entities-and-Packet-Groups)
+
   * [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
 
-  * [Utilizing DisplayUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/Utilizing-DisplayUtils)
+  * [DisplayUtils and PacketUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/DisplayUtils-and-PacketUtils)
 </details>
 
 <details>
@@ -60,4 +62,6 @@
   * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
   * [Using DisplayAnimatorStateMachines (v2.5.7 or lower | API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
+
+  * [Using (Spawned)DisplayAnimations and DisplayAnimator (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators-(v2.7.7-or-lower-%7C-API))
 </details>
