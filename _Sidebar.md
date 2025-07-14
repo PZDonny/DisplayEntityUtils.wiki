@@ -59,6 +59,8 @@
 <details>
   <summary><h3><u>Old Help / Examples</u></h3></summary>
 
+  * [Using Skript Syntax (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax-(v2.7.7-or-lower))
+
   * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
   * [Using DisplayAnimatorStateMachines (v2.5.7 or lower | API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
