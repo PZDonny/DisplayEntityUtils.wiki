@@ -67,6 +67,7 @@ group.hideFromPlayer(player); //Stop internal tracking of all parts in this grou
 part.setAttribute(DisplayAttributes.GLOWING, false); //Sets the glowing attribute of this part to false for all players tracking the part
 
 //Send many data changes from a part, to all viewers of part
+//This is more optimal over setting a single attribute multiple times
 DisplayAttributeMap map = new DisplayAttributeMap();
 map.add(DisplayAttributes.Shadow.RADIUS, 32f)
     .add(DisplayAttributes.Shadow.STRENGTH, 1f);
