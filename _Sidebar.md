@@ -29,13 +29,17 @@
 
   * [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
 
-  * [Using Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
-
-  * [Animation Frame Points (Particles/Sounds)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points-(Particles-and-Sounds))
-
   * [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
 
   * [Using Skript Syntax](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax)
+</details>
+
+<details>
+  <summary><h3><u>Animations</u></h3></summary>
+
+  * [Using Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
+
+  * [Animation Frame Points (Particles/Sounds)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points-(Particles-and-Sounds))
 </details>
 
 <details>
