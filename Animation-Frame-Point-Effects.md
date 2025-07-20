@@ -1,3 +1,5 @@
+### ❗ You should be familiar with [Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points) before viewing this guide ❗
+
 ## Adding Sound to an Animation
 - Run the command `/mdis anim addsound <sound> <volume> <pitch> <delay-in-ticks>`
   - > `delay-in-ticks` is how long until the sounds should played after the animation frame begins
