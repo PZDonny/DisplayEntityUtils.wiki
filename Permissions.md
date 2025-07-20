@@ -100,6 +100,7 @@
 <details>
 <summary>/mdis text ...</summary>
 
+- edit → `deu.text.edit`
 - set → `deu.text.set`
 - setfont → `deu.text.font`
 - shadow → `deu.text.shadow`
