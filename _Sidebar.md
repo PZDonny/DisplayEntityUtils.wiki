@@ -39,8 +39,12 @@
 
   * [Using Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
 
-  * [Animation Frame Points (Particles/Sounds)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points-(Particles-and-Sounds))
+  * [Animation Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points)
+
+  * [Animation Frame Point Effects (Particles/Sounds)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Point-Effects)
 </details>
+
+  
 
 <details>
   <summary><h3><u>API Help / Examples</u></h3></summary>
