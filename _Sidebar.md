@@ -43,7 +43,7 @@
 </details>
 
 <details>
-  <summary><h3><u>DisplayControllers, State Machines, MythicMobs</u></h3></summary>
+  <summary><h4><u>DisplayControllers, State Machines, MythicMobs</u></h4></summary>
   
   * [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
 </details>
