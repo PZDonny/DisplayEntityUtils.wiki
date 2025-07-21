@@ -10,12 +10,14 @@
   - Through Chat Prompts
 
 ### <u>Using Chat Prompts</u>
-- Run the command `/mdis anim addparticle`
+- Run the command `/mdis anim addparticle` _(on plugin version **2.7.7** or lower **OR** use newer versions on a client below **1.21.6**)_
 - Follow the instructions provided in chat for your desired particle
 
 ### <u>Using the Dialog Menu</u>
+- Run the command `/mdis anim addparticle`
+  > The chat prompt will be used if your client version is below **1.21.6**
 - Using the dialog menu is much easier and faster than using chat prompts
-- The dialog menu is usable as long as the server's version and the client of the player is **1.21.7+**
+- The dialog menu is usable as long as the server's version is **1.21.7+**
 - Select the type of particle you wish to create, then fill in the inputs
 <img width="854" height="480" alt="2025-07-20_01 20 16" src="https://github.com/user-attachments/assets/b2c66707-3904-423d-bbce-cfccd7f9ea18" />
 
