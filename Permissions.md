@@ -63,7 +63,9 @@
 <summary>/mdis parts ...</summary>
 
 - info → `deu.parts.info`
+- create  → `deu.parts.create`
 - cycle → `deu.parts.cycle`
+- select  → `deu.parts.select`
 - filtertags → `deu.parts.select`
 - filtertypes → `deu.parts.select`
 - filterblocks → `deu.parts.select`
@@ -81,6 +83,11 @@
 - billboard → `deu.parts.billboard`
 - brightness → `deu.parts.brightness`
 - translate → `deu.parts.translate`
+- move → `deu.parts.transform`
+- movehere → `deu.parts.transform`
+- scale → `deu.parts.transform`
+- yaw  → `deu.parts.transform`
+- pitch  → `deu.parts.transform`
 - seeduuids → `deu.parts.seed`
 - setblock → `deu.parts.setblock`
 - viewrange → `deu.parts.viewrange`
