@@ -35,7 +35,7 @@
 <details>
   <summary><h3><u>Animations</u></h3></summary>
 
-  * [Using Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
+  * [Using and Converting Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
 
   * [Animation Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points)
 
