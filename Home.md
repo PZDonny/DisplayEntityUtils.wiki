@@ -2,7 +2,7 @@
 **DisplayEntityUtils** is a Paper 1.20.6+ Plugin made with the intent to make manipulating display entities easier, especially when paired with models/animations created from [BDEngine](https://block-display.com). This wiki should help you get started with using this plugin and it's API.
 
 
-## ❗ IMPORTANT ❗
+> [!IMPORTANT]
 > _Bug fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work. Rolling back to an older plugin version, after using a newer one may results in errors._
 
 ## Dependencies
