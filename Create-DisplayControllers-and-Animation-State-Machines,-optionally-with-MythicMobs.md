@@ -6,9 +6,10 @@ With **DisplayControllers** you can create an association with entities and your
 - _(OPTIONAL)_ DisplayControllers can be automatically paired with a MythicMob, when pawned
 - _(OPTIONAL)_ Animation can be performed directly through MythicMobs using custom mechanics
 
+<hr>
 
-### ❗ Before starting ❗
-#### Before editing your controller file, you must first copy the [`examplecontroller.yml`](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/examplecontroller.yml) file found in the plugin's `displaycontrollers` folder and rename it to your liking.
+> [!IMPORTANT]
+> #### Before editing your controller file, you must first copy the [`examplecontroller.yml`](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/examplecontroller.yml) file found in the plugin's `displaycontrollers` folder and rename it to your liking.
 
 ## Setting basic information
 - Give your controller it's own _**UNIQUE**_ ID.
