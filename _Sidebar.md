@@ -30,8 +30,6 @@
   * [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
 
   * [Store Packet Based Groups In World Chunks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks)
-
-  * [Using Skript Syntax](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax)
 </details>
 
 <details>
@@ -50,7 +48,11 @@
   * [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
 </details>
 
-  
+<details>
+  <summary><h3><u>Skript Help / Examples</u></h3></summary>
+
+  * [Using Skript Syntax](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax)
+</details>
 
 <details>
   <summary><h3><u>API Help / Examples</u></h3></summary>
