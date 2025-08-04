@@ -1,26 +1,32 @@
-## Create an Interaction Entity for a Group/Model
-##### *Make sure that your group/model has been selected*
-To create an Interaction Entity for your selected group, you can run the command `/mdis interaction spawn <height> <width>`
-> You could use `/mdis interaction spawnhere` to spawn it at your location
 
 
-## Manually Adding an Interaction Entity to a Group/Model
-##### *Make sure that your group/model has been selected*
+## Spawning an Interaction Entity for your selected Group
+- **Spawn an Interaction at your group's location** → `/mdis interaction spawn <height> <width>`
+- **Spawn an Interaction at your location** → `/mdis interaction spawnhere <height> <width>`
 
-While looking at your desired Interaction entity run the command `/mdis group addtarget`
+  <img width="665" height="283" alt="image" src="https://github.com/user-attachments/assets/a0984e82-1aaf-4f0b-afdf-71f11ddd46b2" />
 
-<br>
+  > Adding an Interaction entity with `/mdis interaction spawn <height> <width>
 
-If not already added, the Interaction entity should now be added to your selected group!
-> If the Interaction entity was already part of an existing spawned group, it will be removed from that one and added to the group you have selected
+## Manually Adding an Interaction Entity to a Group
 
-<hr>
+- Looking at your desired Interaction entity, run the command `/mdis group addtarget`
+  > If the Interaction entity was already part of an existing spawned group, it will be removed from that one and added to the group you have selected
 
-## Manipulating your Interaction Entity
-You can manipulate Interaction entities by either looking at the entity **OR** by cycling through group parts and selecting it
+  <img width="662" height="372" alt="image" src="https://github.com/user-attachments/assets/36f5c180-62cb-4108-968c-8b8562e8daa4" />
 
-- Parts can be individually manipulated by using `/mdis parts` subcommands
-- Interaction entities have their own distinct commands accessible with `/mdis interaction` subcommands
+
+## Manipulating any Interaction Entity
+- ### Use the `/mdis interaction` subcommands to edit your Interaction entity (See [Commands](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions#interaction-entity-commands))
+- `/mdis parts` subcommands can also be used on Interaction Entities, similarly to Display Entities
+
+  <img width="662" height="400" alt="image" src="https://github.com/user-attachments/assets/ed8695e4-48f2-4e43-b35b-a37742db1652" />
+
+  > Using `/mdis interaction scale` to scale an Interaction entity over time
+
+
+
+
 
 
 
