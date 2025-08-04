@@ -163,7 +163,7 @@ play frame with id 2 on {_activegroup} from {_spawnedanimation} with duration 5 
 ```
 
 ## Using Animators
-Animators are what play animations on a spawned-group
+Animators are what play animations on an active group
 
 ```yaml
 #Create a linear animator
