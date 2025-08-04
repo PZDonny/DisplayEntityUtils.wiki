@@ -3,6 +3,7 @@
 <summary>/mdis ...</summary>
 
 - help → `deu.help`
+- hidepoints → `deu.help`
 - reload → `deu.reload`
 - listgroups → `deu.list`
 - listanims → `deu.list`
@@ -28,6 +29,7 @@
 - despawn → `deu.group.despawn`
 - save → `deu.group.save`
 - delete → `deu.group.delete`
+- select → `deu.group.select`
 - selectnearest → deu.group.select
 - deselect → `deu.group.deselect`
 - settag → `deu.group.settag`
@@ -55,6 +57,10 @@
 - ride → `deu.group.ride`
 - dismount → `deu.group.dismount`
 - viewrange → `deu.group.viewrange`
+- topacket → `deu.group.topacket`
+- markpacketgroups → `deu.group.markpg`
+- showpacketgroups → `deu.group.pgvisbility`
+- hidepacketgroups → `deu.group.pgvisbility`
 </details>
 
 
@@ -165,7 +171,6 @@
 - movepoint → `deu.anim.movepoint`
 - drawpos → `deu.anim.drawpoints`
 - drawpoints → `deu.anim.drawpoints`
-- cancelpoints → `deu.anim.info`
 - reverse →  `deu.anim.reverse`
 - togglescalerespect → `deu.anim.scale`
 - toggledatachanges → `deu.anim.datachanges`
