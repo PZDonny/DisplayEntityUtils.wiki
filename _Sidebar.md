@@ -29,6 +29,8 @@
 
   * [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
 
+  * [Store Packet Based Groups In World Chunks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks)
+
   * [Using Skript Syntax](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax)
 </details>
 
