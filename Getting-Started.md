@@ -20,7 +20,7 @@
     > The distance determines how far the search should be performed
   - Click through the chat prompts to select your desired group
 
-<img width="854" height="401" alt="image" src="https://github.com/user-attachments/assets/98feff47-bc15-41f7-a172-0d2e51f92733" />
+  <img width="854" height="401" alt="image" src="https://github.com/user-attachments/assets/98feff47-bc15-41f7-a172-0d2e51f92733" />
 
 
   > #### Models in image
@@ -40,9 +40,9 @@
 
   - Your model should now be saved to its designated storage location!
 
-  <img src="https://github.com/user-attachments/assets/f0caf583-6724-431a-bc66-30dbbbe017fc" width="50%" height="50%">
+    <img src="https://github.com/user-attachments/assets/f0caf583-6724-431a-bc66-30dbbbe017fc" width="50%" height="50%">
 
-  > Tagged group "sword_thing" then saved it to `local` storage
+    > Tagged group "sword_thing" then saved it to `local` storage
 
 ## Making your model / SpawnedDisplayEntityGroup Packet-Based
   - Click [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks) to learn how to make your selected group packet-based 
