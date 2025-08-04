@@ -33,9 +33,7 @@
     - > See how to select and filter parts [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
 
 ## Saving your model / SpawnedDisplayEntityGroup
-  - Before saving your model/group you must first give it a group tag. This is its ID, which is unique for every model.
-
-  - Give the model its group tag with `/mdis group settag <tag>`
+  - Before saving your model/group you must first give it a group tag with `/mdis group settag <tag>.
     > A group's tag is its unique identifier
 
   - Save the model to `local`, `mongodb`, or `mysql` storage with `/mdis group save <local | mongodb | mysql>`
