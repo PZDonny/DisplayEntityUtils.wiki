@@ -8,8 +8,6 @@
 ## Dependencies
 - **[PacketEvents](https://modrinth.com/plugin/packetevents)**
   - **_This dependency allows for usage of packet-based display entities, and is used throughout the plugin_** 
-- **[PassengerAPI](https://modrinth.com/plugin/passengerapi)**
-  - **_This dependency prevents conflicts with other plugins_**
 
 ## Getting Started
 - **Start [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)**
