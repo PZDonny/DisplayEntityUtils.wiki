@@ -1,46 +1,33 @@
-A part selection is a collection of parts (Display and Interaction entities) in your selected group. Utilizing a filter in a part selection is a way to select only the parts you want to manipulate.
+## Cycling through parts (Select a part in your selected group)
+> [!IMPORTANT]
+> You should already have a group selected before proceeding
+> - See [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
-## Cycling through parts
-Part Cycling allows you to individually select a part within your part selection
+### Part Cycling allows you to individually select a part (Display/Interaction Entity) in your selected group.
+  - #### Cycle to First Part → `/mdis parts cycle first`
+  - #### Cycle to Previous Part → `/mdis parts cycle prev`
+  - #### Cycle to Next Part → `/mdis parts cycle next`
+  - #### Cycle to Last Part → `/mdis parts cycle last`
 
-- Firstly, you should have a group selected
-  - > See [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
-- To cycle through the parts use any of the following commands
-  - `/mdis parts cycle first`
-    > This cycles you to the first part in your selection
-  - `/mdis parts cycle prev`
-    > This cycles you back to a previous part
-  - `/mdis parts cycle next`
-    > This cycles you to the next part in your selection
-  - `/mdis parts cycle last`
-    > This cycles you to the last part in your selection
+## Filtering Selectable Parts (v2.6.2+)
+### <u>**Filter by Part Tags** → `/mdis parts filtertags <part-tags>`</u>
 
-## Filtering (v2.6.2+)
-### <ins>**Filtering Part Tags**</ins>
-`/mdis parts filtertags <part-tags>`
 - Example: `/mdis parts filtertags head,!eyes`
-  > (This only selects parts with the tag head and excludes parts with the tag eyes)
+  > This only selects parts with the tag `head` and excludes parts with the tag `eyes`
 
-### <ins>**Filtering Part Types**</ins>
-`/mdis parts filtertypes <part-types>`
-- Example 1: `/mdis parts filtertypes !block,text`
-  > (This excludes Block Display and Text Display parts)
-    
-- Example 2: `/mdis parts filtertypes interaction,item,text`
-  > (This includes ONLY Interaction, Item Display, and Text Display parts. It would be smarter to use "!block" instead)
+### <u>**Filter by Part Types** → `/mdis parts filtertypes <part-types>`</u>
+- Exclusion Example: `/mdis parts filtertypes !block,text` (Excludes Block Displays, and Text Displays)
+- Inclusion Example: `/mdis parts filtertypes interaction,item,text` (Includes Interactions, Item Displays, and Text Displays)
 
-### <ins>**Filtering Block Types (For Block Displays)**</ins>
-`/mdis parts filterblocks <block-ids>`
-- Example 1: `/mdis parts filterblocks !stone`
-  > (This excludes stone blocks, and retains all other blocks)
+### <u>**Filter by Block Types (For Block Displays)** → `/mdis parts filterblocks <block-ids>`</u>
+- Exclusion Example: `/mdis parts filterblocks !stone`
+- Inclusion Example: `/mdis parts filterblocks lever,oak_log`
 
-- Example 2: `/mdis parts filterblocks lever,oak_log`
-  > (This includes ONLY levers and oak logs. All other blocks will be excluded)
+### <u>**Filter by Item Types (For Item Displays)** → `/mdis parts filteritems <item-ids>`</u>
+- Exclusion Example: `/mdis parts filteritems !stick,diamond_sword`
+- Inclusion Example: `/mdis parts filteritems iron_chestplate`
 
-### <ins>**Filtering Item Types (For Item Displays)**</ins>
-`/mdis parts filteritems <item-ids>`
-- Example 1: `/mdis parts filteritems !stick,diamond_sword`
-  > (This excludes sticks and diamond sword items, and retains all other items)
+### <u>**Reresh Filter** → `/mdis parts refresh`</u>
+- This should only be done if a filter is not producing expected results
 
-- Example 2: `/mdis parts filteritems iron_chestplate`
-  > (This includes ONLY iron chestplates. All other items will be excluded) 
+### <u>**Reset Filter** → `/mdis parts reset`</u>
