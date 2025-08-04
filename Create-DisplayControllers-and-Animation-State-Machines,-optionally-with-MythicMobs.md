@@ -30,7 +30,9 @@ With **DisplayControllers** you can create an association with entities and your
 
    > `visibleByDefault` - determines if a group should be visible by default when spawned for a MythicMob
 
-<img width="692" height="387" alt="image" src="https://github.com/user-attachments/assets/0f7924fc-d26f-4386-a4e3-d8f005119578" />
+   > `packetBased` - determines if a group should be packet-based
+
+<img width="660" height="272" alt="image" src="https://github.com/user-attachments/assets/eff2ecd6-5cb8-4453-8b9c-951ea842d927" />
 
 
 ## Setting DEFAULT follow properties
