@@ -1,7 +1,6 @@
 ## Cycling through parts (Select a part in your selected group)
 > [!IMPORTANT]
-> You should already have a group selected before proceeding
-> - See [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
+> You should already have a group selected before proceeding. See [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
 ### Part Cycling allows you to individually select a part (Display/Interaction Entity) in your selected group.
   - #### Cycle to First Part → `/mdis parts cycle first`
