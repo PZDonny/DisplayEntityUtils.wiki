@@ -1,19 +1,16 @@
-### ❗ DISCLAIMER ❗
-**Abuse of importing models from BDEngine's Model Catalog may lead to your requests being rate-limited or a potential blacklist from your requests in the future**
-
-## Ready your model
-- Before you spawn your model, you need to know which one you want to use from BDPlace (BDEngine's Catalog) and how to spawn it in.
-- For this example we'll use the model "Bamboo Bike" by **DaftCraftYT** on BDPlace, which can be found [here](https://block-display.com/bd/920/)
-![image](https://github.com/user-attachments/assets/0e9e5424-4937-499b-9c2a-d5b77bd58ec2)
+> [!WARNING]
+> ### **Abuse of importing models from BDEngine's Model Catalog may lead to your requests being rate-limited or a potential blacklisting of your requests in the future!**
 
 ## Spawning the model
-- To import the model make sure you are in your server, as the model will be spawned at your location when you run the command
-- Enter the command `/mdis bdengine importmodel <model-id>`
-  - The model ID can be found on the page of a model in BDPlace. (Look at the red circled area in the image below)
-  - > In this case, the `model-id` would be 920
-- > It is recommended to save the model to a storage location (Local, MySQL, or MongoDB) instead of constantly making requests to spawn a model!
+> [!IMPORTANT]
+> **You should already have a model ready to import from BDEngine's Catalog before proceeding**
+- Execute `/mdis bdengine importmodel <model-id>`
+  - The model ID can be found on the page of a model in BDPlace. (Refer to red circled area in the image below, with model-id of `920`)
+  - The model will be spawned at your standing location
+- After importing, it is recommended to save the model instead of making frequent requests to BDEngine
 
 ![image](https://github.com/user-attachments/assets/938ae803-7598-4664-a2b7-0c41493c3a36)
+<sub>[Model](https://block-display.com/bd/920/) by [DaftCraftYT](https://block-display.com/author/daftcraft) on BDPlace</sub>
 
 
 
