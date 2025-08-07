@@ -1,0 +1,21 @@
+### Switch to a different animation state
+```yml
+#This is useful especailly when switching to custom machine states created through the API
+- deustate{id=controller-id;newState=state-id} @self
+
+#Example
+- deustate{id=mycontroller;newState=idle} @self
+```
+
+### Play an animation
+```yml
+- deuanimate{id=controller-id;anim=animation-tag;t=animation-type;s=storage-location} @self
+
+#Example
+- deuanimate{id=mycontroller;anim=walking_animation;t=LINEAR;s=LOCAL} @self
+```
+
+### Stop an animation
+```yml
+- deustop @self
+```
