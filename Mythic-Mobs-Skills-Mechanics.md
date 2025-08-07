@@ -1,3 +1,9 @@
+### Show/Hide Group
+```yml
+- deushow @PIR{r=range}
+- deuhide @PIR{r=range}
+```
+
 ### Switch to a different animation state
 ```yml
 #This is useful especailly when switching to custom machine states created through the API
