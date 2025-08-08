@@ -43,9 +43,17 @@
 </details>
 
 <details>
-  <summary><h3><u>DisplayControllers, MythicMobs</u></h3></summary>
+  <summary><h3><u>DisplayControllers, Animation States, MythicMobs</u></h3></summary>
   
   * ### [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
+
+  * ### [Determining the Correct verticalOffset](https://github.com/PZDonny/DisplayEntityUtils/wiki/Determining-the-correct-verticalOffset)
+
+  * ### [Setting Follow Properties](https://github.com/PZDonny/DisplayEntityUtils/wiki/Setting-Follow-Properties)
+
+  * ### [Using adjustDisplays](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-adjustDisplays)
+
+  * ### [Setting Animation States](https://github.com/PZDonny/DisplayEntityUtils/wiki/Setting-Animation-States)
 
   * ### [MythicMobs Skills/Mechanics](https://github.com/PZDonny/DisplayEntityUtils/wiki/Mythic-Mobs-Skills-Mechanics)
 </details>
