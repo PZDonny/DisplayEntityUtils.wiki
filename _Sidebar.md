@@ -3,15 +3,15 @@
 <details open>
   <summary><h2><u>Overview</u></h2></summary>
 
-  * [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
+  * ### [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
 
-  * [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
+  * ### [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
-  * [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
+  * ### [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
-  * [Plugin Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/config.yml)
+  * ### [Plugin Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/config.yml)
 
-  * [Example Display Controller Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/examplecontroller.yml)
+  * ### [Example Display Controller Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/examplecontroller.yml)
 </details>
 
 
