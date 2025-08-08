@@ -19,77 +19,77 @@
 <details>
  <summary><h3><u>General Help / Examples</u></h3></summary>
 
-  * [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
+  * ### [Optimizing](https://github.com/PZDonny/DisplayEntityUtils/wiki/Optimizing)
 
-  * [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
+  * ### [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
 
-  * [Using Multi‐Command BDEngine Models (Group Merging)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Multi‐Command-BDEngine-Models-(Group-Merging))
+  * ### [Using Multi‐Command BDEngine Models (Group Merging)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Multi‐Command-BDEngine-Models-(Group-Merging))
 
-  * [Selecting Parts and Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
+  * ### [Selecting Parts and Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
 
-  * [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
+  * ### [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
 
-  * [Store Packet Based Groups In World Chunks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks)
+  * ### [Store Packet Based Groups In World Chunks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks)
 </details>
 
 <details>
   <summary><h3><u>Animations</u></h3></summary>
 
-  * [Using and Converting Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
+  * ### [Using and Converting Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
 
-  * [Animation Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points)
+  * ### [Animation Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points)
 
-  * [Animation Frame Point Effects (Particles/Sounds)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Point-Effects)
+  * ### [Animation Frame Point Effects (Particles/Sounds)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Point-Effects)
 </details>
 
 <details>
   <summary><h3><u>DisplayControllers, MythicMobs</u></h3></summary>
   
-  * [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
+  * ### [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
 
-  * [MythicMobs Skills/Mechanics](https://github.com/PZDonny/DisplayEntityUtils/wiki/Mythic-Mobs-Skills-Mechanics)
+  * ### [MythicMobs Skills/Mechanics](https://github.com/PZDonny/DisplayEntityUtils/wiki/Mythic-Mobs-Skills-Mechanics)
 </details>
 
 <details>
   <summary><h3><u>Skript Help / Examples</u></h3></summary>
 
-  * [SkriptHub Docs](https://skripthub.net/docs/?addon=DisplayEntityUtils)
+  * ### [SkriptHub Docs](https://skripthub.net/docs/?addon=DisplayEntityUtils)
 
-  * [Using Groups/Models](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Groups-with-Skript)
+  * ### [Using Groups/Models](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Groups-with-Skript)
 
-  * [Filtering Selected Parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/Filtering-Selected-Parts-with-Skript)
+  * ### [Filtering Selected Parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/Filtering-Selected-Parts-with-Skript)
   
-  * [Animations and Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animating-Groups-with-Skript)
+  * ### [Animations and Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animating-Groups-with-Skript)
 </details>
 
 <details>
   <summary><h3><u>API Help / Examples</u></h3></summary>
 
-  * [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
+  * ### [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
 
-  * [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
+  * ### [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
 
-  * [SpawnedPartSelections and Filtering Parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/SpawnedPartSelection-and-Part-Filtering)
+  * ### [SpawnedPartSelections and Filtering Parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/SpawnedPartSelection-and-Part-Filtering)
 
-  * [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
+  * ### [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
 
-  * [Create Packet Entities and Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-Packet-Entities-and-Packet-Groups)
+  * ### [Create Packet Entities and Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-Packet-Entities-and-Packet-Groups)
 
-  * [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
+  * ### [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
 
-  * [DisplayUtils and PacketUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/DisplayUtils-and-PacketUtils)
+  * ### [DisplayUtils and PacketUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/DisplayUtils-and-PacketUtils)
 </details>
 
 <details>
   <summary><h3><u>Old Help / Examples</u></h3></summary>
 
-  * [Display Controllers and Animation State Machines (Optionally with MythicMobs) (v3.0.0 to v2.5.7)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs-(v3.0.0-or-lower))
+  * ### [Display Controllers and Animation State Machines (Optionally with MythicMobs) (v3.0.0 to v2.5.7)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs-(v3.0.0-or-lower))
 
-  * [Using Skript Syntax (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax-(v2.7.7-or-lower))
+  * ### [Using Skript Syntax (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax-(v2.7.7-or-lower))
 
-  * [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
+  * ### [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
-  * [Using DisplayAnimatorStateMachines (v2.5.7 or lower | API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
+  * ### [Using DisplayAnimatorStateMachines (v2.5.7 or lower | API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
 
-  * [Using (Spawned)DisplayAnimations and DisplayAnimator (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators-(v2.7.7-or-lower-%7C-API))
+  * ### [Using (Spawned)DisplayAnimations and DisplayAnimator (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators-(v2.7.7-or-lower-%7C-API))
 </details>
