@@ -85,10 +85,10 @@ set {_location} to {_activegroup}'s true location
 
 ## Unregistering an Active Group
 ```yaml
-#Unregister a spawned-group
-unregister {_spawnedgroup}
+#Unregister an active-group
+unregister {_activegroup}
 
-#Unregister a spawned-group, and despawn
+#Unregister a spawned-group, and despawn. This is not required for packet-based groups
 unregister {_spawnedgroup} and despawn
 
 #Unregister a spawned-group, and despawn with forced chunk loading. This is not required for packet-based groups
