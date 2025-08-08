@@ -34,7 +34,7 @@
 
 ## Saving, Playing Effects and Deleting Points
 > [!CAUTION]
-> ### The animation must be saved after adding all desired effects, or all additions/changes made will be lost.
+> ### The animation must be saved after adding/deleting all desired effects, or all additions/changes made will be lost.
 > ### Save Animation: `/mdis anim save <storage-location>`
 
 - ### To play the effects added to your point, simply right click it
