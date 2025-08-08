@@ -3,7 +3,7 @@
 
 ## Know which frame to add a point to
 - ### Execute `/mdis anim info` to display provide information about your selected animation
-  - This animation has 11 frames with IDs ranging from `0 to 10` (0 is frame 1, 10 is frame 11)
+  > This animation has 11 frames with IDs ranging from `0 to 10` (0 is frame 1, 10 is frame 11)
 
   ![image](https://github.com/user-attachments/assets/1092884f-00f5-4ac4-97de-145477b25414)
 
