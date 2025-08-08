@@ -53,7 +53,13 @@
 <details>
   <summary><h3><u>Skript Help / Examples</u></h3></summary>
 
-  * [Using Skript Syntax](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Skript-Syntax)
+  * [SkriptHub Docs](https://skripthub.net/docs/?addon=DisplayEntityUtils)
+
+  * [Using Groups/Models](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Groups-with-Skript)
+
+  * [Filtering Selected Parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/Filtering-Selected-Parts-with-Skript)
+  
+  * [Animations and Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animating-Groups-with-Skript)
 </details>
 
 <details>
