@@ -44,8 +44,6 @@
 
 <details>
   <summary><h3><u>DisplayControllers, Animation States, MythicMobs</u></h3></summary>
-  
-  * ### [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
 
   * ### [Determining the Correct verticalOffset](https://github.com/PZDonny/DisplayEntityUtils/wiki/Determining-the-correct-verticalOffset)
 
@@ -94,6 +92,8 @@
 
 <details>
   <summary><h3><u>Old Help / Examples</u></h3></summary>
+
+  * ### [Display Controllers and Animation State Machines (Optionally with MythicMobs) (v3.1.0 to v3.2.0)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs-(v3.1.0‐v3.2.0)) 
 
   * ### [Display Controllers and Animation State Machines (Optionally with MythicMobs) (v3.0.0 to v2.5.7)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs-(v3.0.0-or-lower))
 
