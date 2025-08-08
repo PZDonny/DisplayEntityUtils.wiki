@@ -60,6 +60,10 @@
   * ### [Filtering Selected Parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/Filtering-Selected-Parts-with-Skript)
   
   * ### [Animations and Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animating-Groups-with-Skript)
+
+  * ### [Conditions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Skript-Conditions)
+
+  * ### [Events](https://github.com/PZDonny/DisplayEntityUtils/wiki/Skript-Events)
 </details>
 
 <details>
