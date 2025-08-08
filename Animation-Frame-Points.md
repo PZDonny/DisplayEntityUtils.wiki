@@ -32,6 +32,9 @@
 - ### Click [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Point-Effects) to learn how to add effects to your frame point
 <br>
 
+> [!TIP]
+> ### Frame Points aren't limited to being used only for particles and sounds. The point's location can be retrieved using the API/Skript and can be used for any purpose, such as a damage field
+
 ## Saving, Playing Effects and Deleting Points
 > [!CAUTION]
 > ### The animation must be saved after adding/deleting all desired effects, or all changes made will be lost.
