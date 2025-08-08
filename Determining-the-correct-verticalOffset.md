@@ -18,15 +18,14 @@
 
   >  In this situation, the group is riding the zombie! But it was modeled too high, so a **negative** `verticalOffset` needs to be applied to the `DisplayController`
 
-> [!TIP]
-> Use `/mdis group dismount` to dismount your group
 
 ## Testing vertical offsets
 - In your `DisplayController` change the `groupProperties.verticalOffset` property to an appropriate value. _This process may include trial and error._
   > Since the goat horns were too high, a negative value will be used to offset the model.
   <img width="661" height="256" alt="image" src="https://github.com/user-attachments/assets/308e0298-c594-4b98-9071-c8920fe55cf9" />
 
-> [!IMPORTANT]
+> [!CAUTION]
+> - Before applying these changes your group should be dismounted with `/mdis group dismount`
 > - You must save your `DisplayController` file and run `/mdis reload controllers` after to preview these changes in game!<br>
 > - Execute `/mdis group ride <-target | player-name | entity-uuid> <your-controller-id>` to see your `DisplayController` changes
 
