@@ -46,6 +46,8 @@
   <summary><h3><u>DisplayControllers, MythicMobs</u></h3></summary>
   
   * [Display Controllers and Animation State Machines (Optionally with MythicMobs)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-DisplayControllers-and-Animation-State-Machines,-optionally-with-MythicMobs)
+
+  * [MythicMobs Skills/Mechanics](https://github.com/PZDonny/DisplayEntityUtils/wiki/Mythic-Mobs-Skills-Mechanics)
 </details>
 
 <details>
