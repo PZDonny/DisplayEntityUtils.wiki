@@ -1,4 +1,4 @@
-## Getting Active Groups (Models)
+## Getting Spawned Groups already in the world
 ```yaml
 # Get the selected spawnedgroup of a player
 set {_playerSelectedGroup} to player's selected spawned-group
@@ -6,9 +6,12 @@ set {_playerSelectedGroup} to player's selected spawned-group
 #Get the nearest spawnedgroup from a location
 set {_nearestGroup} to nearest spawnedgroup within 4 blocks of {_location}
 
-#Get nearest spawnedgroups from a location
+#Get all spawnedgroupos around a location
 set {_nearestGroups::*} to all all spawnedgroups within 6 blocks of {_location}
+```
 
+## Spawning Spawned/Packet Groups
+```yaml
 #Get a savedgroup from storage
 #VALID STORAGE: local, mongo, or mysql
 set {_savedGroup} to saved group tagged "mygroup" from local storage
@@ -19,8 +22,8 @@ set {_spawnedgroup} to {_savedgroup} spawned at {_location}
 #Create a spawned group from a saved group (with spawn settings)
 set {_settings} to new group spawn settings
 set {_settings}'s to visible by default #Makes the group visible by default (This is already the default setting property)
-set {_settings}'s interactions to visible by default #Makes the group's interactions hidden by default
-set {_settings}'s billboard to center for parts with tag "pivotpart"
+set {_settings}'s interactions to invisible by default #Makes the group's interactions hidden by default
+set {_settings}'s billboard to center for parts with tag "pivotpart" #Parts with the tag "pivotpart" will have a billboard of CENTER
 
 set {_spawnedgroup} to {_savedgroup} spawned at {_location} with {_settings}
 
@@ -28,20 +31,6 @@ set {_spawnedgroup} to {_savedgroup} spawned at {_location} with {_settings}
 set {_packetgroup} to packet based {_savedgroup} spawned at {_location}
 ```
 
-## Getting Active Parts (Display/Interaction entities of a group)
-```yaml
-#Get parts of a group
-set {_parts::*} to {_group}'s parts
-
-#Get parts of a spawned selection
-set {_parts::*} to {_selection}'s parts
-
-## Get SPAWNED part from a Display/Interaction entity that is in a group
-set {_spawnedpart} to {_display}'s spawned part
-
-## Get the entity of a SPAWNED part
-set {_entity} to {_spawnedpart}'s entity
-```
 
 ## Manipulating an Active Group/Selection/Part
 ```yaml
