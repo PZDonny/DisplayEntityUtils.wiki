@@ -28,7 +28,7 @@
   - The `yDisplayAdjustPercentage` determines the local vertical offset percentage (How far the cap from the top of the zombie's head)
   - The `zDisplayAdjustPercentage` determines the local horizontal offset percentage (How far forward/backward the cap is)
   - This system is in place due to the varying shapes and sizes of models and there isn't a way to always know what values should be input.
-  - It takes trial and error to find the perfect values
+  - It takes trial and error to find the best fitting values
 
 > [!CAUTION]
 > - The group must be dismounted with `/mdis group safedismount` before reloading your controller
@@ -36,9 +36,11 @@
 
 
 - ### Trying different values on `zDisplayAdjustPercentage`
-  - The `yDisplayAdjustPercentage` appears fine so it can stay at `100`
+  - The `yDisplayAdjustPercentage` appears fine so it can stay at `100`. 
 
-  - A value of `50` increase the problem at `pitch 45` so instead a number above `100` should be used
+  - Only the `zDisplayAdjustPercentage`'s value will be changed
+
+  - A value of `50` increases the problem at `pitch 45` so instead a number above `100` should be used
 
     <img width="149" height="275" alt="image" src="https://github.com/user-attachments/assets/067317d3-3661-4063-8373-8974be598ead" />
 
@@ -52,12 +54,12 @@
     <img width="103" height="182" alt="image" src="https://github.com/user-attachments/assets/38f41bea-586f-4ce3-81cd-acfec778fb0f" />
     <img width="117" height="171" alt="image" src="https://github.com/user-attachments/assets/601a3c35-c592-481c-8780-f828c498a267" />
 
-
-
   - A value of `175` is almost perfect at `pitch 45` but doesn't look too good at `pitch 90`.
 
     <img width="123" height="206" alt="image" src="https://github.com/user-attachments/assets/f8db4067-547d-4f31-996b-4c492a7224a3" />
     <img width="107" height="178" alt="image" src="https://github.com/user-attachments/assets/25075879-8214-4da6-94f4-2a6b81fea7dc" />
+
+  - ### A value of `162.5` seems like the best choice.
 
 ## `groupProperties` and `defaultFollowProperties` used for this example
 ```yml
