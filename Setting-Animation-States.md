@@ -24,6 +24,10 @@
   - ### In reference to the image above, when the entity dies an animation will be picked randomly from `LOCAL` storage. It will play the animation `LINEAR` and prevent transitioning to a different animation state until its current animation is finished.
 
 - ### _States that aren't needed can be removed_
+- ### Walking State Animation with a the Robot (Invisible Zombie) chasing a Villager
+
+  <img width="960" height="540" alt="2025-08-07_03 27 32" src="https://github.com/user-attachments/assets/e9a253d1-c33b-48e1-918c-7cc817b5b2c6" />
+
 
 ## Final Display Controller File
 ```yml
