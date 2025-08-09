@@ -65,7 +65,7 @@
 
   * ### [Using Groups/Models](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Groups-with-Skript)
 
-  * ### [Filtering Selected Parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/Filtering-Selected-Parts-with-Skript)
+  * ### [Using Parts and Part Selections](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Parts-with-Skript)
   
   * ### [Animations and Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animating-Groups-with-Skript)
 
