@@ -1,8 +1,22 @@
 > [!IMPORTANT]
-> ### You should be familiar with [Part Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering) before proceeding.<br>
+> ### You should be familiar with [Part Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering).<br>
 > - **A `Part Selection` is a collection of parts from your group.**<br>
 > - **A `Part Filter` filters those parts by type, block, item, or part tags**
 
+## Getting Active Parts (Display/Interaction entities) of an `Active Group` and `Part Selection`
+```yaml
+#Get parts of a group
+set {_parts::*} to {_group}'s parts
+
+#Get parts of a selection
+set {_parts::*} to {_selection}'s parts
+
+## Get SPAWNED part from a Display/Interaction entity that is in a group
+set {_spawnedpart} to {_display}'s spawned part
+
+## Get the entity of a SPAWNED part
+set {_entity} to {_spawnedpart}'s entity
+```
 
 
 ### Create a `Part Selection` containing parts from a group
