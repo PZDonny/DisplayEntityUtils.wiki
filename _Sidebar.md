@@ -70,6 +70,8 @@
   * ### [Conditions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Skript-Conditions)
 
   * ### [Events](https://github.com/PZDonny/DisplayEntityUtils/wiki/Skript-Events)
+
+  * ### [Using a DisplayController and Follow Properties](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-a-DisplayController-and-Follow-Properties-with-Skript)
 </details>
 
 <details>
