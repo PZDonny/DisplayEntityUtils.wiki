@@ -56,6 +56,7 @@
 - togglepersistoverride →`deu.group.persist`
 - ride → `deu.group.ride`
 - dismount → `deu.group.dismount`
+- safedismount → `deu.group.safedismount`
 - viewrange → `deu.group.viewrange`
 - topacket → `deu.group.topacket`
 - markpacketgroups → `deu.group.markpg`
