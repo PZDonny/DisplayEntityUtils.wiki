@@ -21,7 +21,7 @@ set {_entity} to {_spawnedpart}'s entity
 
 ### Create a `Part Selection` containing parts from a group
 ```yml
-set {_selection} to a new spawned part selection from {_activegroup}
+set {_selection} to a new part selection from {_activegroup}
 ```
 
 ### Filtering parts included in the selection
