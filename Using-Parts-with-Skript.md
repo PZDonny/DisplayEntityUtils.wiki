@@ -19,21 +19,23 @@ set {_entity} to {_spawnedpart}'s entity
 ```
 
 
-### Create a `Part Selection` containing parts from a group
+## Create a `Part Selection` containing parts from a group
 ```yml
 set {_selection} to a new part selection from {_activegroup}
 ```
 
-### Filtering parts included in the selection
+## Filtering the Selection's Parts
 ```yml
 #Filter parts by their tag (Applies to all parts in selection)
 add filter to {_selection} with tag "includedTag" and without tags "excludedTag1" and "excludedTag2"
 
 #Filter parts by blocks (Applies to Block Displays in selection)
 set block filter of {_selection} with stone
+set block filter of {_selection} with tag contents of minecraft tag "impermeable" #Keep only glass in the filter
 
 #Filter parts by item (Applies to Item Displays in selection)
 set item filter of {_selection} without stick and iron sword #Keeps all item displays, except ones showing sticks and iron swords
+set item filter of {_selection} with tag contents of minecraft tag "swords" #Keep only swords in the filter
 
 #Filter parts by their type (inclusive)
 set part type filter of {_selection} to parttype_text_display
@@ -42,7 +44,7 @@ set part type filter of {_selection} to parttype_text_display
 set type filter of {_selection} to exclude parttype_block_display and parttype_item_display
 ```
 
-### Refresh/Reset/Remove Part Selection
+## Refresh/Reset/Remove Part Selection
 ```yaml
 #Update selected parts in the selection if parts are manually removed/added from a spawned group
 refresh {_selection}
