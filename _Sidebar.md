@@ -5,7 +5,7 @@
 
   * ### [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
 
-  * ### [Getting Started](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
+  * ### [Using Groups/Models](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
 
   * ### [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
