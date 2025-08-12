@@ -6,19 +6,19 @@
 > _Bug fixes and updates will only be made with the latest version of Minecraft in-mind. Using this plugin on older-versions of the game should be used as your own risk, as all features are not guaranteed to work. Rolling back to an older plugin version, after using a newer one may results in errors._
 
 ## Dependencies
-- **[PacketEvents](https://modrinth.com/plugin/packetevents)**
-  - **_This dependency allows for usage of packet-based display entities, and is used throughout the plugin_** 
+- ### **[PacketEvents](https://modrinth.com/plugin/packetevents)**
+  > **_This dependency allows for usage of packet-based display entities, and is used throughout the plugin_** 
 
 ## Getting Started
-- **Start [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)**
-- Run `/mdis` in-game to get a description for every command
-- Command permissions can be found [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
+- ### **Start [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)**
+- ### Run `/mdis` in-game to get a description for every command
+- ### [Command Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
 ## More Help?
-- Navigate through the Wiki's sidebar for help on specfic topics
+- Explore the sidebar for help on specific topics
 - Feel free to ask for help in the Discord
 
-[![](https://dcbadge.limes.pink/api/server/k3wtdG5fRZ)](https://discord.gg/k3wtdG5fRZ)
+  [![](https://dcbadge.limes.pink/api/server/k3wtdG5fRZ)](https://discord.gg/k3wtdG5fRZ)
 
 ## Plugin API (For Developers)
 [![](https://jitpack.io/v/PZDonny/DisplayEntityUtils.svg)](https://jitpack.io/#PZDonny/DisplayEntityUtils)
