@@ -62,6 +62,7 @@
 - markpacketgroups → `deu.group.markpg`
 - showpacketgroups → `deu.group.pgvisbility`
 - hidepacketgroups → `deu.group.pgvisbility`
+- wetogroup → `deu.group.worldedit`
 </details>
 
 
