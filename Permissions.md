@@ -63,6 +63,8 @@
 - showpacketgroups → `deu.group.pgvisbility`
 - hidepacketgroups → `deu.group.pgvisbility`
 - wetogroup → `deu.group.worldedit`
+- autocull → `deu.group.culling`
+- removegroup → `deu.group.culling`
 </details>
 
 
@@ -96,7 +98,6 @@
 - scale → `deu.parts.transform`
 - yaw  → `deu.parts.transform`
 - pitch  → `deu.parts.transform`
-- seeduuids → `deu.parts.seed`
 - setblock → `deu.parts.setblock`
 - viewrange → `deu.parts.viewrange`
 </details>
