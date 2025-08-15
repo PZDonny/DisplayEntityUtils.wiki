@@ -1,36 +1,18 @@
 # Plugin Config Settings (FPS and Server performance)
-Config options that can greatly improve performance are the `autoCulling` and `cacheAnimations` settings
 
-## `autoCulling` → **Allows for the player's client to hide Display Entities when they are not visible to the player**
+## `autoCulling` (Plugin Config | FPS Performance)
+- ### **Allows for the player's client to hide Display Entities when they are not visible to the player**
 
-### Values
-- #### `NONE`
-  - No culling will be performed on Display Entities
+- ### `heightCullingAdder` and `widthCullingAdder`
+  - These are fixed values that will be added to the calculated culling bounds, increasing the bounds by the set value
 
-- #### `LOCAL`
-  - Display Entities will be culled based on their scale size. (Maximum value between X and Z scale will be it's width culling value, Y scale will be its height value)
-  - This will attempt to cull display entities as perfectly as possible and should be tested before trying to use `LARGEST`
+  <br>
 
-- #### `LARGEST`
-  - The Display Entity with the largest determined culling value will have its culling value applied to all other displays within a group. 
-  - This is a riskier option that can possibly create larger culling values than desired, but also may be a desired option if a group contains extremely small parts (entities)
-
-  ![image](https://github.com/user-attachments/assets/b5060e47-63ad-464c-9e1e-0c915b8b5c35)
+  <img width="857" height="195" alt="image" src="https://github.com/user-attachments/assets/ef730dbb-be68-404a-a4a5-34bc2673b778" />
 
 
-## `heightCullingAdder` and `widthCullingAdder`
 
-### These config options can improve the effectiveness of `autoCulling`. The values set here take the culling value, automatically determined by your `autoCulling` option, and adds the value set to the cullingAdder to it.
-
-> [!CAUTION]
-> This has no effect if `autoCulling` is set to `NONE`
-
-- If `LOCAL` autoculling determines a height of 1 and width of 2, and the `heightCullingAdder` is 0.5 and the `widthCullingAdder` is 0.25, The height will become 1.5 and the width will become 2.25
-
-![image](https://github.com/user-attachments/assets/5a7280c1-7a26-4729-89d9-2c8416f58cb0)
-
-
-## `cacheAnimations` → Quick Retrieval of animations useful
+## `cacheAnimations` (Plugin Config | Server Performance) → Quick Retrieval of animations useful
 - When an animation is initially retrieved from its storage location, it is then stored in memory. This allows for quicker retrieval of animations, especially if the animation is stored on a database like `MYSQL` or `MONGODB`. 
 
 > [!TIP]
@@ -39,7 +21,7 @@ Config options that can greatly improve performance are the `autoCulling` and `c
 ![image](https://github.com/user-attachments/assets/929914e8-f6e4-4c72-8bac-3385c59922f9)
 
 
-# `entity-tracking-range` (`spigot.yml` | FPS performance)
+## `entity-tracking-range` (`spigot.yml` | FPS performance)
 
 If you choose to not use packet-based groups, consider decreasing the `entity-tracking-range` value in your server's `spigot.yml` file. This can be beneficial for performance if the number of individual display entities exceeds several thousands.
 
