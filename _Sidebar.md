@@ -33,6 +33,12 @@
 </details>
 
 <details>
+  <summary><h3><u>Interaction Entities</u></h3></summary>
+
+  * ### [Spawning and Grouping](https://github.com/PZDonny/DisplayEntityUtils/wiki/Spawning-and-Grouping-Interaction-Entities)
+</details>
+
+<details>
   <summary><h3><u>Animations</u></h3></summary>
 
   * ### [Using and Converting Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
