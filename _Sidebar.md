@@ -36,6 +36,8 @@
   <summary><h3><u>Interaction Entities</u></h3></summary>
 
   * ### [Spawning and Grouping](https://github.com/PZDonny/DisplayEntityUtils/wiki/Spawning-and-Grouping-Interaction-Entities)
+
+  * ### [Interaction Click Commands](https://github.com/PZDonny/DisplayEntityUtils/wiki/Interaction-Click-Commands)
 </details>
 
 <details>
