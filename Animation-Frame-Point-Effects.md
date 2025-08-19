@@ -10,7 +10,7 @@
   - Through Chat Prompts
 
 ### <u>Using Chat Prompts</u>
-- Run the command `/mdis anim addparticle` _(on plugin version **2.7.7** or lower **OR** use newer versions on a client below **1.21.6**)_
+- Run the command `/mdis anim addparticle` _(on plugin version **2.7.7** or lower, **OR** use newer plugin versions while on a client below **1.21.6**)_
 - Follow the instructions provided in chat for your desired particle
 
 ### <u>Using the Dialog Menu</u>
