@@ -26,8 +26,6 @@
   * ### [Using Multi‐Command BDEngine Models (Group Merging)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Multi‐Command-BDEngine-Models-(Group-Merging))
 
   * ### [Selecting Parts and Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
-
-  * ### [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
 </details>
 
 <details>
