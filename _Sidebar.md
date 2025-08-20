@@ -28,8 +28,13 @@
   * ### [Selecting Parts and Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
 
   * ### [Interaction Entities](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Interaction-Entities)
+</details>
+
+<details>
+  <summary><h3><u>Display Groups</u></h3></summary>
 
   * ### [Store Packet Based Groups In World Chunks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks)
+  
 </details>
 
 <details>
