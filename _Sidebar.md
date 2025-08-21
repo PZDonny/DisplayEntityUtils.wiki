@@ -31,6 +31,8 @@
 <details>
   <summary><h3><u>Display Groups</u></h3></summary>
 
+  * ### [World Edit Selection to Display Group](https://github.com/PZDonny/DisplayEntityUtils/wiki/World-Edit-Selection-to-Display-Group)
+
   * ### [Store Packet Based Groups In World Chunks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks)
   
 </details>
