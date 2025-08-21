@@ -17,6 +17,7 @@
 - convertanim → `deu.bdengine.convertanim`
 - convertanimleg → `deu.bdengine.convertanim`
 - importmodel → `deu.bdengine.spawnmodel`
+- spawnmodel → `deu.bdengine.spawnmodel`
 </details>
 
 
