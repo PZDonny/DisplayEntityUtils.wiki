@@ -22,6 +22,24 @@
 
 ## Plugin API (For Developers)
 [![](https://jitpack.io/v/PZDonny/DisplayEntityUtils.svg)](https://jitpack.io/#PZDonny/DisplayEntityUtils)
+### API for v3.3.0+
+```xml
+<repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+
+<dependency>
+  <groupId>com.github.PZDonny.DisplayEntityUtils</groupId>
+  <artifactId>api</artifactId>
+  <version>PLUGIN-VERSION</version>
+  <scope>provided</scope>
+</dependency>
+```
+
+### API for v3.3.0 and lower
 ```xml
 <repositories>
   <repository>
