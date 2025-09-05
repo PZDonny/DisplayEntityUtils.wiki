@@ -5,9 +5,15 @@
 
 ### Get translated location of a Display/Interaction Entity
 ```java
-//Get the location of where the visible model of a display entity is
-boolean includeRotationCalculation = true; //this field is required in (v3.0.0 and later)
-Location translatedDisplayLocation = DisplayUtils.getModelLocation(displayEntity, includeRotationCalculation);
+//Get the location of where the visible model of a display entity is, with rotation (transformation's left rot, entity pitch, and entity yaw) calculations
+Location translatedDisplayLocation = DisplayUtils.getModelLocation(displayEntity)
+
+//Get the location of where the visible model of a display entity is, without rotation calculations
+Location fixedTranslatedDisplayLocation = DisplayUtils.getFixedModelLocation(displayEntity);
+
+//These do the same as above for PacketDisplayEntityParts
+Location translatedDisplayLocation = DisplayUtils.getModelLocation(packetDisplayEntityPart)
+Location fixedTranslatedDisplayLocation = DisplayUtils.getFixedModelLocation(packetDisplayEntityPart);
 
 //Get the translation vector of a Interaction entity relative to the Interaction's group
 //This will return null if the Interaction entity is not in a SpawnedDisplayEntityGroup
