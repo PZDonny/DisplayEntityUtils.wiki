@@ -1,36 +1,49 @@
-## Getting Spawned Groups already in the world
-```yaml
-# Get the selected spawnedgroup of a player
-set {_playerSelectedGroup} to player's selected spawned-group
-
-#Get the nearest spawnedgroup from a location
-set {_nearestGroup} to nearest spawnedgroup within 4 blocks of {_location}
-
-#Get all spawnedgroupos around a location
-set {_nearestGroups::*} to all all spawnedgroups within 6 blocks of {_location}
-```
-
-## Spawning Spawned/Packet Groups
+## Spawn Groups/Models
+#### Valid Storage: `local`, `mongo`, `mysql`
 ```yaml
 #Get a savedgroup from storage
-#VALID STORAGE: local, mongo, or mysql
 set {_savedGroup} to saved group tagged "mygroup" from local storage
 
-#Create a spawned group from a saved group
+#Spawn the group at a location
 set {_spawnedgroup} to {_savedgroup} spawned at {_location}
 
-#Create a spawned group from a saved group (with spawn settings)
-set {_settings} to new group spawn settings
-set {_settings}'s to visible by default #Makes the group visible by default (This is already the default setting property)
-set {_settings}'s interactions to invisible by default #Makes the group's interactions hidden by default
-set {_settings}'s billboard to center for parts with tag "pivotpart" #Parts with the tag "pivotpart" will have a billboard of CENTER
-
-set {_spawnedgroup} to {_savedgroup} spawned at {_location} with {_settings}
-
-#Create a packed based group from a saved group
+#Spawn the group at a location using packets
 set {_packetgroup} to packet based {_savedgroup} spawned at {_location}
 ```
 
+## Spawning Groups/Models with Spawn Settings
+```yaml
+set {_settings} to new group spawn settings
+set {_settings}'s to visible by default #Makes the group visible by default when spawned
+set {_settings}'s interactions to invisible by default #Makes the group's interactions hidden by default
+deu set {_settings}'s billboard to center
+deu set {_settings}'s billboard to vertical for parts with tag "pivotpart" #Parts with the tag "pivotpart" will have a billboard of CENTER
+
+set {_spawnedgroup} to {_savedgroup} spawned at {_location} with {_settings}
+```
+## Getting Spawned Groups/Models already in the world
+```yaml
+#Get the nearest spawnedgroup from by location
+set {_nearestGroup} to nearest spawnedgroup within 4 blocks of {_location}
+
+#Get all spawnedgroupos around a location
+set {_nearestGroups::*} to all spawnedgroups within 6 blocks of {_location}
+
+# Get the selected spawnedgroup of a player
+set {_selectedGroup} to player's selected spawned-group
+```
+
+## Unregistering an Active Group
+```yaml
+#Unregister an active-group
+unregister {_activegroup}
+
+#Unregister a spawned-group, and despawn. This is not required for packet-based groups
+unregister {_spawnedgroup} and despawn
+
+#Unregister a spawned-group, and despawn with forced chunk loading. This is not required for packet-based groups
+unregister {_spawnedgroup} and despawn with forced chunk loading
+```
 
 ## Manipulating an Active Group/Selection/Part
 ```yaml
@@ -70,16 +83,4 @@ deu teleport {_activegroup} to {_location}
 #Get Active Group's Location
 set {_location} to {_activegroup}'s true location
 
-```
-
-## Unregistering an Active Group
-```yaml
-#Unregister an active-group
-unregister {_activegroup}
-
-#Unregister a spawned-group, and despawn. This is not required for packet-based groups
-unregister {_spawnedgroup} and despawn
-
-#Unregister a spawned-group, and despawn with forced chunk loading. This is not required for packet-based groups
-unregister {_spawnedgroup} and despawn with forced chunk loading
 ```
