@@ -2,9 +2,9 @@
 > ### You should be familiar with [Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations) and [Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points) before continuing
 
 ## Getting Animations
+#### Valid Storage: `local`, `mongo`, `mysql`
 ```yaml
 #Get a saved animation from storage
-#VALID STORAGE: local, mongo, or mysql
 set {_savedanim} to saved animation tagged "myanimation" from local storage
 
 #Create a spawned-animation from a saved-animation
@@ -15,18 +15,11 @@ set {_spawnedanim} to {_savedanim} as spawned animation
 set {_cachedanim} to cached spawned anim "myanimation"
 set {_cachedanim} to cached spawned anim "myanimation" or fallback with local storage
 ```
-
-## Play Animation Frames
-```yaml
-#Play an animation frame on a active group
-play frame with id 2 on {_activegroup} from {_spawnedanimation}
-
-#Play an animation frame on a active group (With manually changed duration and delay)
-play frame with id 2 on {_activegroup} from {_spawnedanimation} with duration 5 seconds and delay 0 ticks
-```
-
-## Using Animators
+## Using Animators (Playing Animations)
 ### Animators are used to control the playing state of an animation on a group/model
+
+> [!TIP]
+> ####  Animators hold a single animation, which can be used for multiple groups/models
 
 ```yaml
 #Create a linear animator
@@ -53,6 +46,15 @@ stop animation on {_activegroup} from {_animator} #Stop a specific animator's an
 stop packet animation on {_activegroup} from {_animator} for {_player}
 
 stop all packet animations on {_animator} for {_player}
+```
+
+## Play a Single Animation Frame
+```yaml
+#Play an animation frame on a active group
+play frame with id 2 on {_activegroup} from {_spawnedanimation}
+
+#Play an animation frame on a active group (With manually changed duration and delay)
+play frame with id 2 on {_activegroup} from {_spawnedanimation} with duration 5 seconds and delay 0 ticks
 ```
 
 ## Using Frame Points
