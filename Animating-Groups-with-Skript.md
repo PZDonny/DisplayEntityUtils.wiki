@@ -1,19 +1,10 @@
 > [!IMPORTANT]
 > ### You should be familiar with [Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations) and [Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points) before continuing
 
-## Getting Animations
-#### Valid Storage: `local`, `mongo`, `mysql`
+## Get an Animation
+Valid Storage: `local`, `mongo`, `mysql`
 ```yaml
-#Get a saved animation from storage
-set {_savedanim} to saved animation tagged "myanimation" from local storage
-
-#Create a spawned-animation from a saved-animation
-#spawned-animations are what can be applied to a group
-set {_spawnedanim} to {_savedanim} as spawned animation
-
-#Get a cached spawned-animation (or optionally fallback from storage)
-set {_cachedanim} to cached spawned anim "myanimation"
-set {_cachedanim} to cached spawned anim "myanimation" or fallback with local storage
+set {_animation} to animation tagged "myanimation" from local storage
 ```
 ## Using Animators (Playing Animations)
 ### Animators are used to control the playing state of an animation on a group/model
@@ -23,10 +14,10 @@ set {_cachedanim} to cached spawned anim "myanimation" or fallback with local st
 
 ```yaml
 #Create a linear animator
-set {_animator} to linear animator using {_spawnedanimation}
+set {_animator} to linear animator using {_animation}
 
 #Create a looping animator (Must manually be stopped)
-set {_animator} to looping animator using {_spawnedanimation}
+set {_animator} to looping animator using {_animation}
 
 #Play an animation on an active group
 play animation on {_activegroup} using {_animator}
@@ -51,10 +42,10 @@ stop all packet animations on {_animator} for {_player}
 ## Play a Single Animation Frame
 ```yaml
 #Play an animation frame on a active group
-play frame with id 2 on {_activegroup} from {_spawnedanimation}
+play frame with id 2 on {_activegroup} from {_animation}
 
 #Play an animation frame on a active group (With manually changed duration and delay)
-play frame with id 2 on {_activegroup} from {_spawnedanimation} with duration 5 seconds and delay 0 ticks
+play frame with id 2 on {_activegroup} from {_animation} with duration 5 seconds and delay 0 ticks
 ```
 
 ## Using Frame Points
@@ -68,7 +59,7 @@ on animation frame start:
     set {_group} to event-group
 
     #Get the frame involved in the event
-    set {_frame} to event-spawnedframe
+    set {_frame} to event-animationframe
     
     #Get every frame point stored on this frame
     set {_framePoints::*} to {_frame}'s frame points
