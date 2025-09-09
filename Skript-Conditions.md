@@ -16,7 +16,7 @@ if {_multipartselection} is packet-based:
 # Check if a player can see an active group/part
 if player can see {_activegroup}:
 
-# Check if an activegroup/savedgroup/spawnedanimation/savedanimation has a tag
+# Check if an activegroup/savedgroup/animation has a tag
 if {_savedgroup} has a tag:
 
 # Check if an interaction command is a player/console command
