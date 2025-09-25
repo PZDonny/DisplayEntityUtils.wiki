@@ -74,8 +74,8 @@ deu show {_active} to player
 deu hide {_active} from player
 
 #Get/Set Spawned Group Tag
-set {_groupTag} to {_spawnedgroup}'s tag
-set {_spawnedgroup}'s tag to "newTag"
+set {_groupTag} to {_spawnedgroup}'s deu tag
+set {_spawnedgroup}'s deu tag to "newTag"
 
 #Teleport Active Group
 deu teleport {_activegroup} to {_location}
