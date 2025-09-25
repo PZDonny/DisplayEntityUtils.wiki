@@ -15,7 +15,7 @@ set {_parts::*} to {_selection}'s parts
 set {_spawnedpart} to {_display}'s spawned part
 
 ## Get the entity of a SPAWNED part
-set {_entity} to {_spawnedpart}'s entity
+set {_entity} to {_spawnedpart}'s spawned part entity
 ```
 
 
