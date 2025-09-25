@@ -39,7 +39,7 @@
 </dependency>
 ```
 
-### API for v3.3.0 and lower
+### API for versions before v3.3.0
 ```xml
 <repositories>
   <repository>
