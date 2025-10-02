@@ -54,7 +54,14 @@
 
   * ### [Animation Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points)
 
-  * ### [Animation Frame Point Effects (Particles/Sounds)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Point-Effects)
+</details>
+
+<details>
+  <summary><h3><u>Animation Effects (w/ Frame Points)</u></h3></summary>
+
+  * ### [Animation Particles](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Particles)
+
+  * ### [Animation Sounds](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Sounds)
 </details>
 
 <details>
