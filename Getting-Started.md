@@ -38,4 +38,4 @@
   - ### Use the `/mdis group` subcommands to manipulate or save your model in whatever way you wish
   - ### Use the `/mdis parts` subcommands to manipulates a part (or an individual entity within your model)
     - > See how to select and filter parts [here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
-  - ### [Packet-Based Groups stored in world chunks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks)
+  - ### [Spawn Packet-Based Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Spawn-Packet%E2%80%90Based-Groups)
