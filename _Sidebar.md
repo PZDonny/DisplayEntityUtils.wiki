@@ -33,7 +33,7 @@
 
   * ### [World Edit Selection to Display Group](https://github.com/PZDonny/DisplayEntityUtils/wiki/World-Edit-Selection-to-Display-Group)
 
-  * ### [Store Packet Based Groups In World Chunks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Store-Packet‐Based-Groups-in-World-Chunks)
+  * ### [Spawn Packet-Based Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Spawn-Packet%E2%80%90Based-Groups)
   
 </details>
 
