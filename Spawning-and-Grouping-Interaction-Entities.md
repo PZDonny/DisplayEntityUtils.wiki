@@ -14,6 +14,6 @@
       <img width="665" height="283" alt="image" src="https://github.com/user-attachments/assets/a0984e82-1aaf-4f0b-afdf-71f11ddd46b2" />
 
   - ### `/mdis group addtarget`
-    - This adds the interaction your are currently looking at to your selected group
+    - This adds the interaction you are currently looking at to your selected group
 
       <img width="670" height="285" alt="image" src="https://github.com/user-attachments/assets/0375a126-5d4a-49d3-a9a8-163da7d2f733" />
