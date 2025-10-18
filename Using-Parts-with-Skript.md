@@ -1,9 +1,4 @@
-> [!IMPORTANT]
-> ### You should be familiar with [Part Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering).<br>
-> - **A `Part Selection` is a collection of parts from your group.**<br>
-> - **A `Part Filter` filters those parts by type, block, item, or part tags**
-
-## Getting Active Parts (Display/Interaction entities) of an `Active Group` and `Part Selection`
+# Getting Parts (Display/Interaction entities) of an `Active Group` and `Part Selection`
 ```yaml
 #Get parts of a group
 set {_parts::*} to {_group}'s parts
@@ -17,14 +12,19 @@ set {_spawnedpart} to {_display}'s spawned part
 ## Get the entity of a SPAWNED part
 set {_entity} to {_spawnedpart}'s spawned part entity
 ```
+<br>
 
 
-## Create a `Part Selection` containing parts from a group
+# Filtering Parts
+
+## Create a `Part Selection` with a group's parts, for later filtering
 ```yml
 set {_selection} to a new part selection from {_activegroup}
 ```
 
-## Filtering the Selection's Parts
+<br>
+
+## Setting Filters
 ```yml
 #Filter parts by their tag (Applies to all parts in selection)
 add filter to {_selection} with tag "includedTag" and without tags "excludedTag1" and "excludedTag2"
@@ -44,14 +44,14 @@ set part type filter of {_selection} to parttype_text_display
 set type filter of {_selection} to exclude parttype_block_display and parttype_item_display
 ```
 
-## Refresh/Reset/Remove Part Selection
+## Refresh/Reset/Remove a `Part Selection`
 ```yaml
-#Update selected parts in the selection if parts are manually removed/added from a spawned group
+#Update selected parts in the selection, after manually adding/removing parts to/from a group
 refresh {_selection}
 
-#Reset all filters applied on a selection
+#Reset all applied filters
 reset {_selection}
 
-#Remove and unregister a selection (this makes it unusable afterwards)
+#Remove and unregister a `Part Selection` (this makes it unusable afterwards)
 remove {_selection}
 ```
