@@ -22,21 +22,25 @@ set {_entity} to {_spawnedpart}'s spawned part entity
 set {_selection} to a new part selection from {_activegroup}
 ```
 
-<br>
-
-## Setting Filters
+## Filter by Part Tag
 ```yml
-#Filter parts by their tag (Applies to all parts in selection)
 add filter to {_selection} with tag "includedTag" and without tags "excludedTag1" and "excludedTag2"
+```
 
-#Filter parts by blocks (Applies to Block Displays in selection)
+## Filter by Block Display Block
+```yml
 set block filter of {_selection} with stone
 set block filter of {_selection} with tag contents of minecraft tag "impermeable" #Keep only glass in the filter
+```
 
-#Filter parts by item (Applies to Item Displays in selection)
+## Filter by Item Display Item
+```yml
 set item filter of {_selection} without stick and iron sword #Keeps all item displays, except ones showing sticks and iron swords
 set item filter of {_selection} with tag contents of minecraft tag "swords" #Keep only swords in the filter
+```
 
+## Filter by Part Type (BLOCK, ITEM, TEXT, INTERACTION)
+```yml
 #Filter parts by their type (inclusive)
 set part type filter of {_selection} to parttype_text_display
 
