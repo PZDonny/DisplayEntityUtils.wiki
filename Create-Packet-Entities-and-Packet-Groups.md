@@ -41,12 +41,10 @@ DEUUser user = DEUUser.getOrCreateUser(player);
 PacketDisplayEntityPart part = yourMethodToGetAPacketDisplayEntityPart();
 
 //Get whether a user is tracking the given part
-boolean isTracking;
-isTracking = user.isTrackingPacketEntity(part); 
-isTracking = part.isTrackedBy(player);
+boolean isTracking = part.isTrackedBy(player);
 
 Collection<UUID> viewers = part.getViewers(); //Get a UUID collection of all players who are tracking the part
-Collection<Player> players = part.getViewersAsPlayers(); //Get a Player Collection of all players who are tracking the part
+Collection<Player> players = part.getTrackingPlayers(); //Get a Player Collection of all players who are tracking the part
 ```
 
 ## Create a PacketDisplayEntityGroup
@@ -57,8 +55,11 @@ boolean playSpawnAnimation = false;
 PacketDisplayEntityGroup packetGroup = savedGroup.createPacketGroup(spawnLocation, playSpawnAnimation);
 
 //Player Visibility
-group.showToPlayer(player, GroupSpawnedEvent.SpawnReason.CUSTOM); //Begin internal tracking of all parts in this group
-group.hideFromPlayer(player); //Stop internal tracking of all parts in this group
+packetGroup.showToPlayer(player, GroupSpawnedEvent.SpawnReason.CUSTOM); //Begin internal tracking of all parts in this group
+packetGroup.hideFromPlayer(player); //Stop internal tracking of all parts in this group
+
+//Automatically Show to Players
+packetGroup.setAutoShow(true);
 ```
 
 ## Sending entity data changes
