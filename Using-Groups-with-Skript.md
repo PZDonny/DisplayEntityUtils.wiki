@@ -9,9 +9,12 @@ set {_spawnedgroup} to {_savedgroup} spawned at {_location}
 
 #Spawn the group at a location using packets
 set {_packetgroup} to packet based {_savedgroup} spawned at {_location}
+
+#Spawn the group at a location using packets, with persistence between server sessions (v3.3.4+)
+set {_packetgroup} to persistent packet based {_savedgroup} spawned at {_location}
 ```
 
-## Spawning Groups/Models with Spawn Settings
+## Spawning <u>Non-Packet-Based</u> Groups/Models with Spawn Settings
 ```yaml
 set {_settings} to new group spawn settings
 set {_settings}'s to visible by default #Makes the group visible by default when spawned
@@ -33,6 +36,15 @@ set {_nearestGroups::*} to all spawnedgroups within 6 blocks of {_location}
 set {_selectedGroup} to player's selected spawned-group
 ```
 
+## Getting Persistent Packet Groups/Models already in the world
+```yaml
+#Get the ID of a persistent packet-based group that is persistent, to use in it future sessions
+set {id} to {_packetgroup}'s persistent id
+
+#Get the persistent packet-based group by its id 
+set {_mypersistentgroup} to persistent packet group with id {id}
+```
+
 ## Unregistering an Active Group
 ```yaml
 #Unregister an active-group
@@ -45,9 +57,9 @@ unregister {_spawnedgroup} and despawn
 unregister {_spawnedgroup} and despawn with forced chunk loading
 ```
 
-## Manipulating an Active Group/Selection/Part
+## Manipulating an Active Group/Multi Part Filter/Active Part
 ```yaml
-# {_active} refers to an active group, active part selection, or active part
+# {_active} refers to an activegroup, multipartfilter, or activepart
 
 #Glowing
 deu make {_active} glow
@@ -62,12 +74,12 @@ set {_color} to {_active}'s deu glow color #Applies to active groups and parts
 
 #Billboard
 deu set {_active}'s billboard to vertical
-deu set {_active}'s billboard to center for parts with tag "pivotpart" #Applies to active groups and selections
+deu set {_active}'s billboard to center for parts with tag "pivotpart" #Applies to active groups and filters
 
 #Change Direction (Pitch/Yaw)
 deu set {_active}'s pitch to -90
 deu set {_active}'s yaw to 35
-deu set {_active}'s yaw with interaction pivot to 35 #Applies to active groups and selections or Interaction parts
+deu set {_active}'s yaw with interaction pivot to 35 #Applies to active groups and filters or Interaction parts
 
 #Show/Hide
 deu show {_active} to player
