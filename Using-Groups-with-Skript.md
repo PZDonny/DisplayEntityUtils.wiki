@@ -57,6 +57,12 @@ unregister {_spawnedgroup} and despawn
 unregister {_spawnedgroup} and despawn with forced chunk loading
 ```
 
+## Update changes made to a Persistent Packet-Based Group
+```yml
+#Save any changes made to a persistent packet-based group, so they will apply for next server sessions
+update persistent {_packetgroup}
+```
+
 ## Manipulating an Active Group/Multi Part Filter/Active Part
 ```yaml
 # {_active} refers to an activegroup, multipartfilter, or activepart
