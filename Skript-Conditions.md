@@ -33,8 +33,8 @@ if {_spawnedgroup} is spawned:
 # Check if a spawnedgroup is registered:
 if {_spawnedgroup} is registered:
 
-# Check if a spawnedgroup is persistent:
-if {_spawnedgroup} is persistent:
+# Check if a activegroup is persistent:
+if {_activegroup} is persistent:
 
 # Check if a spawnedgroup allows chunk loading to override its persistence (config option)
 if {_spawnedgroup} allows persistence override:
