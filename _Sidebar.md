@@ -11,7 +11,6 @@
 
   * ### [Plugin Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/config.yml)
 
-  * ### [Example Display Controller Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/src/main/resources/examplecontroller.yml)
 </details>
 
 
@@ -31,10 +30,10 @@
 <details>
   <summary><h3><u>Display Groups</u></h3></summary>
 
+  * ### [Using Packet-Based Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Packet‐Based-Groups)
+
   * ### [World Edit Selection to Display Group](https://github.com/PZDonny/DisplayEntityUtils/wiki/World-Edit-Selection-to-Display-Group)
 
-  * ### [Spawn Packet-Based Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Spawn-Packet%E2%80%90Based-Groups)
-  
 </details>
 
 <details>
@@ -78,6 +77,8 @@
   * ### [Setting Animation States](https://github.com/PZDonny/DisplayEntityUtils/wiki/Setting-Animation-States)
 
   * ### [MythicMobs Skills/Mechanics](https://github.com/PZDonny/DisplayEntityUtils/wiki/Mythic-Mobs-Skills-Mechanics)
+
+  * ### [Example Display Controller Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/plugin/src/main/resources/examplecontroller.yml)
 </details>
 
 <details>
