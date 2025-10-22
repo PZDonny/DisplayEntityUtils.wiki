@@ -42,8 +42,9 @@ Below are a few common animation commands
 ### Animation Information: 
 - `/mdis anim info`
 
-### Play Animation (Optional Looping):
-- `/mdis anim play [-loop]`
+### Play Animation (Optionally loop and optionally use packets):
+- `/mdis anim play [-loop] [-packet]`
+  > Optionally play using packets in `v3.3.4+`
 
 ### Stop Animation: 
 - `/mdis anim stop`
