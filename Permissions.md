@@ -14,8 +14,8 @@
 <details>
 <summary>/mdis bdengine ...</summary>
 
-- convertanim → `deu.bdengine.convertanim`
-- convertanimleg → `deu.bdengine.convertanim`
+- convertdp → `deu.bdengine.convertdp`
+- convertdpleg → `deu.bdengine.convertdp`
 - importmodel → `deu.bdengine.spawnmodel`
 - spawnmodel → `deu.bdengine.spawnmodel`
 </details>
@@ -50,7 +50,6 @@
 - unglow → `deu.group.glow`
 - glowcolor → `deu.group.glow.set`
 - billboard → `deu.group.billboard`
-- copypose → `deu.group.copy`
 - setspawnanim → `deu.group.spawnanim`
 - unsetspawnanim → `deu.group.spawnanim`
 - togglepersist → `deu.group.persist`
@@ -81,8 +80,8 @@
 - filtertypes → `deu.parts.select`
 - filterblocks → `deu.parts.select`
 - filteritems → `deu.parts.select`
-- refresh → `deu.parts.select`
-- reset → `deu.parts.select`
+- refreshfilter → `deu.parts.select`
+- resetfilter → `deu.parts.select`
 - adapttags → `deu.parts.tag`
 - addtag → `deu.parts.tag`
 - removetag → `deu.parts.tag`
