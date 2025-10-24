@@ -64,7 +64,7 @@
 </details>
 
 <details>
-  <summary><h3><u>DisplayControllers</u></h3></summary>
+  <summary><h3><u>DisplayControllers (Mounting, Custom Entities & Equipment)</u></h3></summary>
 
   * ### [What are DisplayControllers?](https://github.com/PZDonny/DisplayEntityUtils/wiki/What-are-DisplayControllers%3F)
 
