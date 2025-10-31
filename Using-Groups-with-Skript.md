@@ -24,7 +24,7 @@ deu set {_settings}'s billboard to vertical for parts with tag "pivotpart" #Part
 
 set {_spawnedgroup} to {_savedgroup} spawned at {_location} with {_settings}
 ```
-## Getting Spawned Groups/Models already in the world
+## Getting <u>Non-Packet-Based</u> Groups/Models already in the world
 ```yaml
 #Get the nearest spawnedgroup from by location
 set {_nearestGroup} to nearest spawnedgroup within 4 blocks of {_location}
