@@ -27,8 +27,10 @@
 
 - info → `deu.group.info`
 - spawn → `deu.group.spawn`
+- spawnjson → `deu.group.spawn`
 - despawn → `deu.group.despawn`
 - save → `deu.group.save`
+- savejson → `deu.group.save`
 - delete → `deu.group.delete`
 - select → `deu.group.select`
 - selectnearest → deu.group.select
@@ -152,6 +154,7 @@
 
 - new → `deu.anim.new`
 - save → `deu.anim.save`
+- savejson → `deu.anim.savejson`
 - delete → `deu.anim.delete`
 - info → `deu.anim.info`
 - frameinfo → `deu.anim.info`
@@ -184,5 +187,6 @@
 - stop → `deu.anim.stop`
 - restore → `deu.anim.preview`
 - select → `deu.anim.select`
+- selectjson → `deu.anim.select`
 </details>
 
