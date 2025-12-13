@@ -26,6 +26,7 @@
 <summary>/mdis group ...</summary>
 
 - info → `deu.group.info`
+- list → `deu.list`
 - spawn → `deu.group.spawn`
 - spawnjson → `deu.group.spawn`
 - despawn → `deu.group.despawn`
@@ -159,6 +160,8 @@
 - info → `deu.anim.info`
 - frameinfo → `deu.anim.info`
   - `To remove frame points from an animation → deu.anim.removepoint`
+- list → `deu.list`
+- listactive → `deu.anim.listactive`
 - usefilter → `deu.anim.usefilter`
 - unfilter → `deu.anim.unfilter`
 - addframe → `deu.anim.addframe`
