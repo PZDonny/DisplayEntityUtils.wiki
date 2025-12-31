@@ -1,3 +1,5 @@
+# Test
+
 > [!TIP]
 > ### Animation Frame Points are invisible, manually placed points, used to play effects (sounds/particles), or execute custom behaviors with the API/Skript, whenever an animation frame begins.
 
