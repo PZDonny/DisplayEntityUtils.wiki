@@ -130,5 +130,5 @@
 
   * ### [Using DisplayAnimatorStateMachines (v2.5.7 or lower, for API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
 
-  * ### [Using (Spawned)DisplayAnimations and DisplayAnimator (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators-(v2.7.7-or-lower-%7C-API))
+  * ### [Using (Spawned)DisplayAnimations and DisplayAnimator (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators-(v2.7.7-or-lower-for-API))
 </details>
