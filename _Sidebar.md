@@ -66,7 +66,7 @@
 <details>
   <summary><h3><u>DisplayControllers (Mounting, Custom Entities & Equipment)</u></h3></summary>
 
-  * ### [What are DisplayControllers](https://github.com/PZDonny/DisplayEntityUtils/wiki/What-are-DisplayControllers%3F)
+  * ### [What are DisplayControllers](https://github.com/PZDonny/DisplayEntityUtils/wiki/What-are-DisplayControllers)
 
   * ### [Determining the Correct verticalOffset](https://github.com/PZDonny/DisplayEntityUtils/wiki/Determining-the-correct-verticalOffset)
 
