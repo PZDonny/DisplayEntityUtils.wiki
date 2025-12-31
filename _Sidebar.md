@@ -66,7 +66,7 @@
 <details>
   <summary><h3><u>DisplayControllers (Mounting, Custom Entities & Equipment)</u></h3></summary>
 
-  * ### [What are DisplayControllers?](https://github.com/PZDonny/DisplayEntityUtils/wiki/What-are-DisplayControllers%3F)
+  * ### [What are DisplayControllers](https://github.com/PZDonny/DisplayEntityUtils/wiki/What-are-DisplayControllers%3F)
 
   * ### [Determining the Correct verticalOffset](https://github.com/PZDonny/DisplayEntityUtils/wiki/Determining-the-correct-verticalOffset)
 
@@ -128,7 +128,7 @@
 
   * ### [Integration with MythicMobs (v2.5.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Integration-with-MythicMobs-(-v2.5.7-or-lower))
 
-  * ### [Using DisplayAnimatorStateMachines (v2.5.7 or lower | API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
+  * ### [Using DisplayAnimatorStateMachines (v2.5.7 or lower, for API)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-DisplayAnimatorStateMachines-(v2.5.7-and-lower))
 
   * ### [Using (Spawned)DisplayAnimations and DisplayAnimator (v2.7.7 or lower)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators-(v2.7.7-or-lower-%7C-API))
 </details>
