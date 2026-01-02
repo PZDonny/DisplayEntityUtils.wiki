@@ -4,7 +4,7 @@
 ## Spawning the model
 > [!IMPORTANT]
 > **You should already have a model ready to import from BDEngine's Catalog before proceeding**
-- Execute `/mdis bdengine importmodel <model-id>`
+- Execute `/deu bdengine importmodel <model-id>`
   - The model ID can be found on the page of a model in BDPlace. (Refer to red circled area in the image below, with model-id of `920`)
   - The model will be spawned at your standing location
 - After importing, it is recommended to save the model instead of making frequent requests to BDEngine

@@ -14,7 +14,7 @@
 - Stand near the model’s **true** location  
   *(the location of the actual entity — not its translated display position; use `F3+B` to help)*.
 - Run:  
-  `/mdis group selectnearest <search-distance>`
+  `/deu group selectnearest <search-distance>`
 
 <img src="https://github.com/user-attachments/assets/0a7dac5c-204f-4a62-b0fa-3fa33780fb6c" width="50%" />
 
@@ -24,7 +24,7 @@
 ## **Selecting when near MANY Models (3.2.0+)**
 - Stand near the **true** location of the model you want to select.
 - Run:  
-  `/mdis group select <search-distance>`
+  `/deu group select <search-distance>`
 - Use the chat prompts to choose your desired group.
 
 <img width="854" height="401" alt="image" src="https://github.com/user-attachments/assets/98feff47-bc15-41f7-a172-0d2e51f92733" />
@@ -38,11 +38,11 @@
 ## **Saving Your Group**
 - Tag the group before saving:
 
-  `/mdis group settag <tag>`
+  `/deu group settag <tag>`
 
 - Save using:
 
-  `/mdis group save <local | mongodb | mysql>`
+  `/deu group save <local | mongodb | mysql>`
 
 <img src="https://github.com/user-attachments/assets/f0caf583-6724-431a-bc66-30dbbbe017fc" width="50%" />
 
@@ -51,16 +51,16 @@
 
 ## **Spawn Your Group**
 - **Non-Packet Based:**  
-  `/mdis group spawn <tag> <storage>`
+  `/deu group spawn <tag> <storage>`
 - **Packet-Based:**  
-  `/mdis group spawn <tag> <storage> -packet`
+  `/deu group spawn <tag> <storage> -packet`
 
   > Learn more about [Packet-Based Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Packet%E2%80%90Based-Groups)
 
 ---
 
 ## **Using Your Group**
-- **`/mdis group`** — manipulate or save the entire model.
-- **`/mdis parts`** — manipulate individual entities within the model.
+- **`/deu group`** — manipulate or save the entire model.
+- **`/deu parts`** — manipulate individual entities within the model.
   > [Learn how to select & filter parts](Selecting-Parts-And-Filtering)
   

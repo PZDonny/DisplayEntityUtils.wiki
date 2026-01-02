@@ -19,7 +19,7 @@ This wiki provides everything you need to get started with the plugin and its AP
 
 ## **Getting Started**
 - Start **[here](Overview-Getting-Started)**.
-- Run `/mdis` in-game to view descriptions for all commands.
+- Run `/deu` in-game to view descriptions for all commands.
 - View **[Command Permissions](Permissions)**.
 
 ---

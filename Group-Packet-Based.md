@@ -1,6 +1,6 @@
 > [!IMPORTANT]
 > ### You should already have a packet-based group spawned!
-> **Use `/mdis group spawn <tag> <storage> -packet`**
+> **Use `/deu group spawn <tag> <storage> -packet`**
 
 > [!TIP]
 > Use `F3+G` to view chunk borders
@@ -8,7 +8,7 @@
 ---
 
 ## Selecting a Packet-Based Group
-### Run `/mdis group markpacketgroups`
+### Run `/deu group markpacketgroups`
   - This will create selectable points at every packet-based group in your current chunk
 
   
@@ -20,12 +20,12 @@
 
 ### **`SHIFT + Right-Click`** to **delete** the group
 
-### Run `/mdis hidepoints` to hide the points
+### Run `/deu hidepoints` to hide the points
 
 ---
 
 ## Showing/Hiding a Packet Based Group (for yourself)
 
-- `/mdis group hidepacketgroups` → Hide all packet-based groups in your current chunk
-- `/mdis group showpacketgroups` → Reveal your current chunk's hidden packet-based groups
+- `/deu group hidepacketgroups` → Hide all packet-based groups in your current chunk
+- `/deu group showpacketgroups` → Reveal your current chunk's hidden packet-based groups
 

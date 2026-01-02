@@ -11,7 +11,7 @@
 <img width="242" height="175" alt="image" src="https://github.com/user-attachments/assets/7a7fa8a6-1618-4b2f-ab7f-79ab373e95ca" />
 
 ## `adjustDisplays` *DISABLED*
-- Using `/mdis group ride -target <controller-id>` we can view how the group will look without any adjustments
+- Using `/deu group ride -target <controller-id>` we can view how the group will look without any adjustments
 
 - Zombie at 0 pitch
 > <img width="195" height="223" alt="image" src="https://github.com/user-attachments/assets/ea6d41d5-834c-431e-9c65-24a6cbc48e01" />
@@ -31,8 +31,8 @@
   - It takes trial and error to find the best fitting values
 
 > [!CAUTION]
-> - The group must be dismounted with `/mdis group safedismount` before reloading your controller
-> - Place the group back on the entity with `/mdis group ride -target <controller-id>`
+> - The group must be dismounted with `/deu group safedismount` before reloading your controller
+> - Place the group back on the entity with `/deu group ride -target <controller-id>`
 
 
 - ### Trying different values on `zDisplayAdjustPercentage`

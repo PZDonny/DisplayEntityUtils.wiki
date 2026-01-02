@@ -5,7 +5,7 @@
 > <hr>
 > 
 > ### [Converting Animation Datapacks](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
-> > Command Used: `/mdis bdengine convertanim robot robot robot`
+> > Command Used: `/deu bdengine convertanim robot robot robot`
 
 <img width="288" height="205" alt="image" src="https://github.com/user-attachments/assets/2a0578a0-d6d7-465c-9158-42cb0cf61af0" />
 
