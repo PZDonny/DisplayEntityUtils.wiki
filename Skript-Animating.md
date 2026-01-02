@@ -48,6 +48,22 @@ play frame with id 2 on {_activegroup} from {_animation}
 play frame with id 2 on {_activegroup} from {_animation} with duration 5 seconds and delay 0 ticks
 ```
 
+## Animation Camera
+- Animation cameras exist for animations that had a camera created in its `BDEngine` animation.
+```yaml
+#Make a player follow an animation's animation camera
+play camera on {_activegroup} with {_animator} for {_player}
+
+#Play an animation for a single player on a group and make only that player follow the camera 
+play packet animation on {_activegroup} with {_displayanimator} for {_player} and use camera
+
+#Play an animation for given players on a group and make only those players follow the camera 
+play packet animation on {_activegroup} with {_displayanimator} for {_players::*} and use camera
+
+#Stop a player's animation camera
+stop animation camera for {_player}
+```
+
 ## Using Frame Points
 ### Frame points can only be retrieved from the `on animation frame start` or `on animation frame end` events
 ```yaml

@@ -11,12 +11,12 @@ DisplayAnimation animationFromFile = DisplayAnimationManager.getAnimation(File);
 DisplayAnimation animationFromStorage = DisplayAnimationManager.getAnimation(LoadMethod.LOCAL, "animationTag");
 
 //Get a DisplayAnimation stored in a plugin's resources
-DisplayAnimation animationFromResources = DisplayAnimationManager.getAnimation(MyPlugin.getInstance(), animationTag");
+DisplayAnimation animationFromResources = DisplayAnimationManager.getAnimation(MyPlugin.getInstance(), "animationTag");
 ```
 
 
 ## Getting SpawnedDisplayAnimations (Conversion from DisplayAnimation or get from cache)
-**If you want to use an animation for multiple SpawnedDisplayEntityGroups, you only have to convert a DisplayAnimation to a SpawnedDisplayAnimation ONCE and it can be used repeatedly**
+**If you want to use an animation for multiple ActiveGroups, you only have to convert a DisplayAnimation to a SpawnedDisplayAnimation ONCE and it can be used repeatedly**
 
 ```java
 //After getting your saved DisplayAnimation convert it into a SpawnedDisplayAnimation
@@ -31,15 +31,14 @@ SpawnedDisplayAnimation cachedOnlyAnimation = DisplayAnimationManager.getCachedA
 //Now the SpawnedDisplayAnimation can applied to SpawnedDisplayEntityGroups or be used in DisplayAnimators and/or DisplayAnimatorStateMachines
 ```
 
-## Playing Animations on ActiveGroups ((Spawned/Packet)DisplayEntityGroup)
+## Playing Animations on ActiveGroups
 ```java
+ActiveGroup<?> group = yourMethodToGetAnActiveGroup();
 //This is a quick way to start an animation on an ActiveGroup
 group.animate(spawnedAnimation);
 
 //Starts a looping animation on an ActiveGroup
 group.animateLooping(spawnedAnimation);
-
-group.animate()
 
 //Both #animate() and #animateLooping() return a DisplayAnimator (discussed further in the next section)
 //DisplayAnimators are the object that actually control the animation, and holds what groups are animated by that specific animator
@@ -86,7 +85,6 @@ linearAnimator.stop(player, group);
 
 //Stop all animations using this animator for a specific player
 linearAnimator.stop(player);
-
 
 //Create a looping animator (Plays repeatedly after DisplayAnimator#start() and runs until DisplayAnimator#stop() is called)
 DisplayAnimator loopingAnimator = new DisplayAnimator(savedAnimation, DisplayAnimator.AnimationType.LOOP)

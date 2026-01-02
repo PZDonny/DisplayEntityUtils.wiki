@@ -18,9 +18,9 @@ This wiki provides everything you need to get started with the plugin and its AP
 ---
 
 ## **Getting Started**
-- Start **[here](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)**.
+- Start **[here](Overview-Getting-Started)**.
 - Run `/mdis` in-game to view descriptions for all commands.
-- View **[Command Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)**.
+- View **[Command Permissions](Permissions)**.
 
 ---
 

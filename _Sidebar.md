@@ -5,15 +5,17 @@
 
   * ### [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
 
-  * ### [Using Groups/Models](https://github.com/PZDonny/DisplayEntityUtils/wiki/Getting-Started)
+  * ### [Selecting Entities](Overview-Selecting-Entities)
+
+  * ### [Using Groups/Models](Overview-Getting-Started)
+
+  * ### [Selecting Entities and Filtering](Overview-Selecting-Entities-and-Filtering)
 
   * ### [Commands and Permissions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Permissions)
 
   * ### [Plugin Config](https://github.com/PZDonny/DisplayEntityUtils/blob/master/plugin/src/main/resources/config.yml)
 
 </details>
-
-
 
 <details>
  <summary><h3><u>General Help / Examples</u></h3></summary>
@@ -23,44 +25,49 @@
   * ### [Importing Models from BDPlace (BDEngine's Catalog)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Importing-a-model-from-BDEngine's-Catalog-(Block-Display-Place))
 
   * ### [Using Multi‐Command BDEngine Models (Group Merging)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Multi‐Command-BDEngine-Models-(Group-Merging))
-
-  * ### [Selecting Parts and Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
 </details>
 
 <details>
-  <summary><h3><u>Display Groups</u></h3></summary>
+  <summary><h3><u>Display Groups/Models</u></h3></summary>
 
-  * ### [Using Packet-Based Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Packet‐Based-Groups)
+  * ### [Using Packet-Based Groups](Group-Packet-Based)
 
-  * ### [World Edit Selection to Display Group](https://github.com/PZDonny/DisplayEntityUtils/wiki/World-Edit-Selection-to-Display-Group)
+  * ### [World Edit Selection to Display Group](Group-WorldEdit)
+
+  * ### [Placeable Groups](Group-Placeable)
 
 </details>
 
+
+
 <details>
-  <summary><h3><u>Interaction Entities</u></h3></summary>
+  <summary><h3><u>Interactions & Mannequins</u></h3></summary>
 
   * ### [Spawning and Grouping](https://github.com/PZDonny/DisplayEntityUtils/wiki/Spawning-and-Grouping-Interaction-Entities)
 
   * ### [Interaction Click Commands](https://github.com/PZDonny/DisplayEntityUtils/wiki/Interaction-Click-Commands)
 
-  * ### [Pivot Interactions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Pivot-Interactions)
+  * ### [Using Mannequins](IM-Using-Mannequins)
+
+  * ### [Pivoting](IM-Pivot-Parts)
 </details>
+
 
 <details>
   <summary><h3><u>Animations</u></h3></summary>
 
-  * ### [Using and Converting Animations](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Animations)
+  * ### [Using and Converting Animations](Anim-Usage)
 
-  * ### [Animation Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points)
+  * ### [Animation Frame Points](Anim-Frame-Points)
 
 </details>
 
 <details>
-  <summary><h3><u>Animation Effects (w/ Frame Points)</u></h3></summary>
+  <summary><h3><u>Animation Effects</u></h3></summary>
 
-  * ### [Animation Particles](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Particles)
+  * ### [Animation Particles](AnimEff-Particles)
 
-  * ### [Animation Sounds](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Sounds)
+  * ### [Animation Sounds](AnimEff-Sounds)
 </details>
 
 <details>
@@ -90,7 +97,7 @@
 
   * ### [Using Parts and Filtering](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-Parts-with-Skript)
   
-  * ### [Animations and Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animating-Groups-with-Skript)
+  * ### [Animations](Skript-Animating)
 
   * ### [Conditions](https://github.com/PZDonny/DisplayEntityUtils/wiki/Skript-Conditions)
 
@@ -102,17 +109,19 @@
 <details>
   <summary><h3><u>API Help / Examples</u></h3></summary>
 
-  * ### [Using (Spawned)DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
+  * ### [Using DisplayEntityGroups (Models)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayEntityGroups)
 
-  * ### [Manipulating Group Entities (SpawnedDisplayEntityParts)](https://github.com/PZDonny/DisplayEntityUtils/wiki/Manipulating-Group-Entities-(SpawnedDisplayEntityParts))
+  * ### [Placeable Groups](API-PlaceableGroup)
 
-  * ### [SpawnedPartSelections and Filtering Parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/SpawnedPartSelection-and-Part-Filtering)
+  * ### [Manipulating Group Entities](API-Manipulating-Group-Entities)
 
-  * ### [Using (Spawned)DisplayAnimations and DisplayAnimator](https://github.com/PZDonny/DisplayEntityUtils/wiki/Using-(Spawned)DisplayAnimations-and-DisplayAnimators)
+  * ### [Part Selections and Filters](API-PartSelection-And-PartFilterting)
 
-  * ### [Create Packet Entities and Groups](https://github.com/PZDonny/DisplayEntityUtils/wiki/Create-Packet-Entities-and-Packet-Groups)
+  * ### [Playing Animations, Effects, and Camera](API-Animations)
 
-  * ### [GET Request a Model from BDEngine's Catalog (Block Display Place)](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
+  * ### [Create Packet Entities and Groups](API-Packet-Entities-and-Packet-Groups)
+
+  * ### [GET Request a Model from BDEngine's Catalog](https://github.com/PZDonny/DisplayEntityUtils/wiki/GET-Request-a-Model-from-BDEngine's-Catalog-(Block-Display-Place))
 
   * ### [DisplayUtils and PacketUtils](https://github.com/PZDonny/DisplayEntityUtils/wiki/DisplayUtils-and-PacketUtils)
 </details>

@@ -1,15 +1,15 @@
-### ❗ You should be familiar with [Animation Frame Points](https://github.com/PZDonny/DisplayEntityUtils/wiki/Animation-Frame-Points) ❗
+### ❗ You should be familiar with [Animation Frame Points](Anim-Frame-Points) ❗
 
 
 ## Add Particles Using Chat Prompts
-- Run the command `/mdis anim addparticle` _(on plugin version **2.7.7** or lower, **OR** use newer plugin versions while on a client below **1.21.6**)_
+- Run the command `/deu anim addparticle` _(on plugin version **2.7.7** or lower, **OR** use newer plugin versions while on a client below **1.21.6**)_
 - Follow the instructions provided in chat for your desired particle
 
 ## Add Particles Using the Dialog Menu
-- Run the command `/mdis anim addparticle`
-  > The chat prompt will be used if your client version is below **1.21.6**
+- Run the command `/deu anim addparticle`
+  > Chat prompts will be used if your client version is below **1.21.6** or server version is below **1.21.7**
+
 - Using the dialog menu is much easier and faster than using chat prompts
-- The dialog menu is usable as long as the server's version is **1.21.7+**
 - Select the type of particle you wish to create, then fill in the inputs
 
 <img width="854" height="480" alt="2025-07-20_01 20 16" src="https://github.com/user-attachments/assets/b2c66707-3904-423d-bbce-cfccd7f9ea18" />

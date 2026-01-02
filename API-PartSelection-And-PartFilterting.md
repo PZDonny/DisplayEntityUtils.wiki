@@ -1,21 +1,24 @@
-**SpawnedPartSelection**s are a collection of parts from a SpawnedDisplayEntityGroup. These parts can be filtered down to their tag, part type, block type, or item type.
+**Part Selections** are a collection of parts from an `ActiveGroup`. These parts can be filtered down to their tag, part type, block type, or item type.
 
-## Getting a SpawnedPartSelection
+## Getting a Part Selection
 ```java
-SpawnedDisplayEntityGroup group = yourMethodToGetAGroup();
+ActiveGroup<?> group = yourMethodToGetAGroup();
+SpawnedDisplayEntityGroup spawnedGroup; //subclass of ActiveGroup
+PacketDisplayEntityGroup packetGroup; //subclass of ActiveGroup
 
-//Create a selection that contains ALL of the parts from a SpawnedDisplayEntityGroup
-SpawnedPartSelection selection = new SpawnedPartSelection(group);
+//Create a selection that contains ALL of the parts from an ActiveGroup
+MultiPartSelection<?> selection = group.createPartSelection();
 
-//Create a selection that contains ALL parts with the tag "myTag"
-SpawnedPartSelection selection = new SpawnedPartSelection(group, "myTag");
+//Get a selection from a SpawnedDisplayEntityGroup
+SpawnedPartSelection spawnedSelection = spawnedGroup.createPartSelection();
+PacketPartSelection packetSelection = packetGroup.createPartSelection();
 
-//Create a selection using a PartFilter (discussed in the next section)
+//Create a selection using a PartFilter (explained further in next section)
 PartFilter partFilter = new PartFilter();
-SpawnedPartSelection selection = new SpawnedPartSelection(group, partFilter);
+MultiPartSelection<?> filteredSelection = group.createPartSelection(group, partFilter);
 ```
 
-## Filtering Parts (2.6.2+)
+## Filtering Parts
 To filter parts, we want to use a PartFilter
 ```java
 PartFilter partFilter = new PartFilter()
@@ -44,18 +47,14 @@ partFilter.setItemTypes(blocks, includeItemsInFilter);
 //items, will be filtered in a SpawnedPartSelection
 ```
 
-## Apply a PartFilter (2.6.2+)
+## Apply a PartFilter
 ```java
 //Apply to a selection
 boolean reset = false; //Reset the filters already applied to the selection, instead of adding to it
 selection.applyFilter(filter, reset)
-
-//Create a SpawnedPartSelection from this filter
-SpawnedDisplayEntityGroup group = yourMethodToGetAGroup();
-SpawnedPartSelection selection = partFilter.toSpawnedPartSelection(group);
 ```
 
-## Unfilter (2.6.2+)
+## Unfilter
 Unfiltering removes a filter type from a selection
 ```java
 boolean refresh = true; //Whether the parts in the selection should be updated after the filter change

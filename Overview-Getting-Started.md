@@ -61,6 +61,6 @@
 
 ## **Using Your Group**
 - **`/mdis group`** — manipulate or save the entire model.
-- **`/mdis parts`** — manipulate individual entities within the model.  
-  > [Learn how to select & filter parts](https://github.com/PZDonny/DisplayEntityUtils/wiki/Selecting-Parts-and-Filtering)
+- **`/mdis parts`** — manipulate individual entities within the model.
+  > [Learn how to select & filter parts](Selecting-Parts-And-Filtering)
   

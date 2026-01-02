@@ -1,6 +1,6 @@
 ### <u>Main Plugin Commands</u>
 <details>
-<summary>/mdis ...</summary>
+<summary>/deu ...</summary>
 
 - help → `deu.help`
 - hidepoints → `deu.help`
@@ -12,7 +12,7 @@
 
 ### <u>BDEngine Commands</u>
 <details>
-<summary>/mdis bdengine ...</summary>
+<summary>/deu bdengine ...</summary>
 
 - convertdp → `deu.bdengine.convertdp`
 - convertdpleg → `deu.bdengine.convertdp`
@@ -23,7 +23,7 @@
 
 ### <u>Group Commands</u>
 <details>
-<summary>/mdis group ...</summary>
+<summary>/deu group ...</summary>
 
 - info → `deu.group.info`
 - list → `deu.list`
@@ -34,7 +34,7 @@
 - savejson → `deu.group.save`
 - delete → `deu.group.delete`
 - select → `deu.group.select`
-- selectnearest → deu.group.select
+- selectnearest → `deu.group.select`
 - deselect → `deu.group.deselect`
 - settag → `deu.group.settag`
 - yaw → `deu.group.transform`
@@ -70,10 +70,29 @@
 - removegroup → `deu.group.culling`
 </details>
 
+### <u>Place Commands</u>
+<details>
+<summary>/deu place ...</summary>
+
+- info → `deu.place.info`
+- breakmode → `deu.place.breakmode`
+- set → `deu.place.setitem`
+- unset → `deu.place.setitem`
+- setpermission → `deu.place.setpermission`
+- unsetpermission → `deu.place.unsetpermission`
+- toggleplayerfacing → `deu.place.toggle.playerfacing`
+- toggleblockface → `deu.place.toggle.blockface`
+- toggledropitem → `deu.place.toggle.dropitem`
+- toggleplaceronly → `deu.place.toggle.placeronly`
+- addsound → `deu.place.addsound`
+- whoplace → `deu.place.whoplaced`
+- breakmode → `deu.place.breakmode`
+- getitem → `deu.place.getitem`
+</details>
 
 ### <u>Part Commands</u>
 <details>
-<summary>/mdis parts ...</summary>
+<summary>/deu parts ...</summary>
 
 - info → `deu.parts.info`
 - create  → `deu.parts.create`
@@ -92,22 +111,29 @@
 - remove → `deu.parts.remove`
 - glow → `deu.parts.glow`
 - unglow → `deu.parts.glow`
-- glowcolor → `deu.parts.parts.glow.set`
-- billboard → `deu.parts.billboard`
-- brightness → `deu.parts.brightness`
-- translate → `deu.parts.translate`
 - move → `deu.parts.transform`
 - movehere → `deu.parts.transform`
-- scale → `deu.parts.transform`
 - yaw  → `deu.parts.transform`
 - pitch  → `deu.parts.transform`
-- setblock → `deu.parts.setblock`
-- viewrange → `deu.parts.viewrange`
 </details>
 
 ### <u>Item Display Commands</u>
 <details>
-<summary>/mdis item ...</summary>
+<summary>/deu display ...</summary>
+
+- setblock → `deu.display.setblock`
+- glowcolor → `deu.display.glowcolor`
+- translate → `deu.display.translate`
+- resettranslation → `deu.display.translate`
+- scale → `deu.display.transform`
+- billboard → `deu.display.billboard`
+- brightness → `deu.display.brightness`
+- viewrange → `deu.display.viewrange`
+</details>
+
+### <u>Item Display Commands</u>
+<details>
+<summary>/deu item ...</summary>
 
 - set → `deu.item.setitem`
 - transform → `deu.item.transform`
@@ -117,10 +143,11 @@
 
 ### <u>Text Display Commands</u>
 <details>
-<summary>/mdis text ...</summary>
+<summary>/deu text ...</summary>
 
 - edit → `deu.text.edit`
 - set → `deu.text.set`
+- addline → `deu.text.set`
 - setfont → `deu.text.font`
 - shadow → `deu.text.shadow`
 - seethrough → `deu.text.seethrough`
@@ -133,7 +160,7 @@
 
 ### <u>Interaction Entity Commands</u>
 <details>
-<summary>/mdis interaction ...</summary>
+<summary>/deu interaction ...</summary>
 
 - spawn → `deu.interaction.spawn`
 - spawnhere → `deu.interaction.spawn`
@@ -146,12 +173,30 @@
 - scale → `deu.interaction.dim`
 - responsive → `deu.interaction.responsive`
 - pivot → `deu.interaction.pivot`
-- pivotselection → `deu.interaction.pivot`
+</details>
+
+### <u>Mannequin Entity Commands</u>
+<details>
+<summary>/deu mannequin ...</summary>
+
+- skin → `deu.mannequin.skin`
+- name → `deu.mannequin.name`
+- unname → `deu.mannequin.name`
+- belowname → `deu.mannequin.name`
+- togglenamevisibility → `deu.mannequin.namevisible`
+- skin → `deu.mannequin.skin`
+- togglegravity → `deu.mannequin.gravity`
+- toggleimmovable → `deu.mannequin.immovable`
+- equipment → `deu.mannequin.equipment`
+- mainhand → `deu.mannequin.pose`
+- pose → `deu.mannequin.pose`
+- pivot → `deu.mannequin.pivot`
+- scale → `deu.mannequin.scale`
 </details>
 
 ### <u>Animation Commands</u>
 <details>
-<summary>/mdis anim ...</summary>
+<summary>/deu anim ...</summary>
 
 - new → `deu.anim.new`
 - save → `deu.anim.save`

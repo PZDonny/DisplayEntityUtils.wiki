@@ -14,7 +14,7 @@
 
 ## Start Conversion
 - Run:  
-  `/mdis bdengine convertanim <datapack-file> <desired-group-tag> <desired-animation-tag-prefix>`
+  `/deu bdengine convertanim <datapack-file> <desired-group-tag> <desired-animation-tag-prefix>`
   > Enter `-` for the group tag if you do not want the group saved with the converted animation(s).
 
 - Allow the conversion to finish.  
@@ -25,14 +25,14 @@
 
 ## _Converting Legacy Datapacks_ (Before BDEngine v1.13)
 - *Datapacks created before BDEngine v1.13 (Dec. 8th, 2024) must use:*  
-  `/mdis bdengine convertanimleg`  
+  `/deu bdengine convertanimleg`  
   instead of  
-  `/mdis bdengine convertanim`.
+  `/deu bdengine convertanim`.
 
 - Legacy datapacks produce **one** animation, so `<desired-animation-tag-prefix>` becomes the **exact tag** of the single animation created.
 
 - **Command Format:**  
-  `/mdis bdengine convertanimleg <datapack-file> <desired-group-tag> <desired-animation-tag>`
+  `/deu bdengine convertanimleg <datapack-file> <desired-group-tag> <desired-animation-tag>`
 
 - As with normal conversion, the group tag may be `-` if you do not wish to save a group along with the animation.  
   This is useful when converting multiple animations for an already existing model.
@@ -44,29 +44,39 @@
 Below are several common animation commands:
 
 ### View Animation Commands _(By Page)_:
-- `/mdis anim help [page-number]`
+- `/deu anim help [page-number]`
 
-### Select Group _(Sometimes required depending on the animation command)_:
-- `/mdis group spawn <group-tag> local`
+### Select Group _(Often required for animation commands)_:
+- `/deu group spawn <group-tag> local`
 
 ### Select Animation:
-- `/mdis anim select <animation-tag> local`
+- `/deu anim select <animation-tag> local`
 
 ### Save Animation _(Required after making changes)_:
-- `/mdis anim save <storage-location>`
+- `/deu anim save <storage-location>`
 
 ### Animation Information:
-- `/mdis anim info`
+- `/deu anim info`
 
-### Play Animation _(Optional loop / optional packet mode)_:
-- `/mdis anim play [-loop] [-packet]`
+### Play Animation _(Optionally loop & optionally use packets)_:
+- `/deu anim play [-loop] [-packet] [-camera]`
   > `-packet` available in **`v3.3.4+`**
+  >
+  > `-camera` available in **`3.3.6+`**
+- `-camera` allows the player to view the animation's camera, if one was created when making the `BDEngine` animation
+
+### Play Animation _(Optionally loop & optionally use packets)_:
+- `/deu anim play [-loop] [-packet] [-camera]`
+  > `-packet` available in **`v3.3.4+`**
+  >
+  > `-camera` available in **`3.3.6+`**
+- `-camera` allows the player to view the animation's camera, if one was created when making the `BDEngine` animation
 
 ### Stop Animation:
-- `/mdis anim stop`
+- `/deu anim stop`
 
 ### Toggle Scale Respect _(Respect group's scale multiplier)_:
-- `/mdis anim togglescalerespect`
+- `/deu anim togglescalerespect`
 
 ### Toggle Texture Changes _(Player Head Texture Change, Block/Item Display Type, Text Display Text)_:
-- `/mdis anim toggledatachanges`
+- `/deu anim toggledatachanges`
