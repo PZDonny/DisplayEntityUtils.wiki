@@ -15,7 +15,10 @@
 
 - Left Clicking an entity displays its information, while right clicking selects it
   > ![](images/overview/select-entity-info.png)
+  >
   > Left clicked block display (outlined yellow), showing its information and a clickable text to add it to a player's selected group
+
+<hr>
 
 ## Cycling through group parts (Select a part in your selected group)
 > [!IMPORTANT]

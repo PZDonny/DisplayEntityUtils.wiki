@@ -5,8 +5,6 @@
 
   * ### [Home](https://github.com/PZDonny/DisplayEntityUtils/wiki)
 
-  * ### [Selecting Entities](Overview-Selecting-Entities)
-
   * ### [Using Groups/Models](Overview-Getting-Started)
 
   * ### [Selecting Entities and Filtering](Overview-Selecting-Entities-and-Filtering)
