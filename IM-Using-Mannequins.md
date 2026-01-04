@@ -7,11 +7,13 @@ spawning it at your location, with your skin.
 - ### Change Skin
   - Command: `/deu mannequin skin <player-name>`
     > ![](images/mannequin/changeskin.png)
+    >
     > `/deu mannequin skin hypixel`
 
 - ### Change Pose
   - Command: `/deu mannequin pose <pose>`
     > ![](images/mannequin/changepose.png)
+    >
     > `/deu mannequin pose SWIMMING`
 
 - ### Change Name
@@ -19,11 +21,13 @@ spawning it at your location, with your skin.
   - Unset Name Command: `/deu mannequin unname`
   - Name Visibility Command: `/deu mannequin togglenamevisibility`
     > ![](images/mannequin/changename.png)
+    >
     > `/deu mannequin name Simon Hypixel`
 
 - ### Change Description/Below Name
   - Command: `/deu mannequin belowname`
     > ![](images/mannequin/changedesc.png)
+    >
     > `/deu mannequin belowname &acreated the &6Hypixel Network`
 
 - ### Change Equipment
